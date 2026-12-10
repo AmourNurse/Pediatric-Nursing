@@ -216,7 +216,7 @@ function clearPos(lec){ try{ const p=posAll(); if(p[lec]){ delete p[lec]; localS
 function savePos(){
   if(!S || S.screen!=='quiz' || S.done || !S.lec || !S.queue || !S.queue.length) return;
   if(S.mode==='review') return;
-  setPos({lec:S.lec, mode:S.mode, idx:S.idx, n:S.queue.length, queue:S.queue, picks:S.picks,
+  setPos({lec:S.lec, mode:S.mode, idx:S.idx, n:S.queue.length, queue:S.queue, picks:S.picks, perm:S.perm,
           left:(S.mode==='exam'? Math.max(0, S.endsAt-Date.now()) : 0), ts:Date.now()});
 }
 
@@ -315,7 +315,7 @@ function queueFor(mode, lec){
 function start(mode, lec){
   const q = queueFor(mode, lec);
   if(!q.length){ toast(mode==='retry' ? 'مفيش أسئلة غلطت فيها هنا — كل حاجة صح' : 'Nothing in this lecture for that mode'); return; }
-  S = {screen:'quiz', mode, lec, queue:q.map(i=>i.id), idx:0, picks:{}, reveal:(mode==='reveal'), startedAt:Date.now(), endsAt:(mode==='exam'? Date.now()+ (S.examMinutes||30)*60000 : 0), done:false};
+  S = {screen:'quiz', mode, lec, queue:q.map(i=>i.id), idx:0, picks:{}, perm:{}, reveal:(mode==='reveal'), startedAt:Date.now(), endsAt:(mode==='exam'? Date.now()+ (S.examMinutes||30)*60000 : 0), done:false};
   show('quiz');
   el('timer').classList.toggle('hidden', mode!=='exam');
   el('btnAr').setAttribute('aria-pressed','false');
@@ -340,7 +340,7 @@ function resumeRound(p){
   if(!p || !p.queue || !p.queue.length) return;
   const idx = Math.min(Math.max(0, p.idx), p.queue.length-1);
   S = {screen:'quiz', mode:p.mode, lec:p.lec, queue:p.queue.slice(), idx, picks:Object.assign({}, p.picks||{}),
-      reveal:(p.mode==='reveal'), startedAt:Date.now(),
+      perm:Object.assign({}, p.perm||{}), reveal:(p.mode==='reveal'), startedAt:Date.now(),
       endsAt:(p.mode==='exam'? Date.now()+(p.left||0) : 0), done:false};
   show('quiz');
   el('timer').classList.toggle('hidden', p.mode!=='exam');
@@ -407,11 +407,12 @@ function renderQ(){
   next.focus({preventScroll:true});
 }
 
-function beatsHtml(it, ansHtml){
+function beatsHtml(it, ansHtml, wrongText){
   let h = '<div class="beats">';
   h += `<div class="beat"><b>الإجابة الصحيحة:</b><span class="ansbox">${ansHtml}</span></div>`;
   if(it.why) h += `<div class="beat"><b>ليه دي صح:</b> ${esc(it.why)}</div>`;
-  if(it.wrong) h += `<div class="beat w"><b>أهم خيار غلط:</b> ${esc(fmtWrong(it.wrong))}</div>`;
+  const wt = (wrongText===undefined ? it.wrong : wrongText);
+  if(wt) h += `<div class="beat w"><b>أهم خيار غلط:</b> ${esc(fmtWrong(wt))}</div>`;
   h += '</div>';
   return h;
 }
@@ -419,27 +420,52 @@ function esc(s){ return String(s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;'
 
 function live(){ return S.reveal || S.mode!=='exam'; }
 
+/* ---- option order: shuffled on screen, stable for the whole round ---- */
+function shuffleIdx(n){
+  const a=[]; for(let i=0;i<n;i++) a.push(i);
+  for(let i=n-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); const t=a[i]; a[i]=a[j]; a[j]=t; }
+  return a;
+}
+function orderFor(it){
+  if(!it || !it.opts || !it.opts.length) return [];
+  if(!S.perm) S.perm={};
+  const n=it.opts.length;
+  let o=S.perm[it.id];
+  if(!Array.isArray(o) || o.length!==n){ o=shuffleIdx(n); S.perm[it.id]=o; }
+  return o;
+}
+function dispLetter(it, orig){
+  const d=orderFor(it).indexOf('ABCD'.indexOf(orig));
+  return d<0 ? orig : 'ABCD'[d];
+}
+function dispWrong(it){
+  const w=it.wrong; if(!w) return w;
+  const m=/^([A-D])(\s*«)/.exec(w);
+  return m ? dispLetter(it, m[1])+w.slice(1) : w;
+}
+
 function renderMcq(card, it){
   const picked = S.picks[it.id];
   const answered = live() && (picked!==undefined || S.reveal);
-  it.opts.forEach((o,i)=>{
-    const L='ABCD'[i];
-    const b=document.createElement('button'); b.className='opt'; b.dataset.letter=L;
-    b.innerHTML=`<span class="l">${L}</span><span>${esc(o)}</span>`;
-    if(answered){ if(L===it.ans) b.dataset.state='ok'; else if(L===picked) b.dataset.state='bad'; b.disabled=true; }
-    else if(picked!==undefined){ if(L===picked) b.dataset.state='pick'; b.disabled=true; }
-    else b.onclick=()=>{ S.picks[it.id]=L; const okq=(L===it.ans); beep(live() && okq); markWrong(it, !okq); renderQ(); save(); };
+  orderFor(it).forEach((oi, d)=>{
+    const L='ABCD'[d];   /* letter on screen */
+    const O='ABCD'[oi];  /* letter in the bank: what his pick is stored as */
+    const b=document.createElement('button'); b.className='opt'; b.dataset.letter=L; b.dataset.orig=O;
+    b.innerHTML=`<span class="l">${L}</span><span>${esc(it.opts[oi])}</span>`;
+    if(answered){ if(O===it.ans) b.dataset.state='ok'; else if(O===picked) b.dataset.state='bad'; b.disabled=true; }
+    else if(picked!==undefined){ if(O===picked) b.dataset.state='pick'; b.disabled=true; }
+    else b.onclick=()=>{ S.picks[it.id]=O; const okq=(O===it.ans); beep(live() && okq); markWrong(it, !okq); renderQ(); save(); };
     card.appendChild(b);
   });
   if(answered){
-    const w=document.createElement('div'); w.innerHTML=beatsHtml(it, it.ans); card.appendChild(w);
+    const w=document.createElement('div'); w.innerHTML=beatsHtml(it, dispLetter(it, it.ans), dispWrong(it)); card.appendChild(w);
   }
 }
 
 function renderTf(card, it){
   const picked=S.picks[it.id]; const answered = live() && (picked!==undefined || S.reveal);
   ['T','F'].forEach(v=>{
-    const b=document.createElement('button'); b.className='opt'; b.dataset.letter=v;
+    const b=document.createElement('button'); b.className='opt'; b.dataset.letter=v; b.dataset.orig=v;
     b.innerHTML=`<span class="l">${v==='T'?'✔':'✘'}</span><span>${v==='T'?'True':'False'}</span>`;
     if(answered){ if(v===it.ans) b.dataset.state='ok'; else if(v===picked) b.dataset.state='bad'; b.disabled=true; }
     else if(picked!==undefined){ if(v===picked) b.dataset.state='pick'; b.disabled=true; }
@@ -529,14 +555,14 @@ function finish(){
   S.queue.forEach(id=>{
     const it=DATA.items.find(i=>i.id===id); const p=S.picks[id];
     let bad=false, you='—';
-    if(it.k==='mcq'||it.k==='tf'){ bad = p!==it.ans; you=p||'—'; }
+    if(it.k==='mcq'||it.k==='tf'){ bad = p!==it.ans; you=p?(it.k==='mcq'?dispLetter(it,p):p):'—'; }
     else if(it.k==='ord'){ bad = !(Array.isArray(p)&&p.join(',')===it.ans.map(n=>n-1).join(',')); you=Array.isArray(p)?p.join(','):'—'; }
     else if(it.k==='mat'){ bad = !(p&&it.ans.every((a,i)=>p[i]===a)); you=p?Object.values(p).join(''):'—'; }
     if(bad){
       const d=document.createElement('div'); d.className='wrongitem';
       d.innerHTML = `<div style="color:var(--muted);font-size:12px">${LEC[it.lec].en} · ${KINDNAME[it.k]}</div>`+
         `<div style="margin:4px 0">${esc(it.q)}</div>`+
-        `<div><b>Answer:</b> ${esc(it.k==='ord'?it.ans.join(' ← '):(it.k==='mat'?it.ans.join(' · '):(it.ans==='T'?'True':it.ans==='F'?'False':it.ans)))} · <span style="color:var(--muted)">you: ${esc(you)}</span></div>`;
+        `<div><b>Answer:</b> ${esc(it.k==='ord'?it.ans.join(' ← '):(it.k==='mat'?it.ans.join(' · '):(it.k==='mcq'?dispLetter(it,it.ans):(it.ans==='T'?'True':it.ans==='F'?'False':it.ans))))} · <span style="color:var(--muted)">you: ${esc(you)}</span></div>`;
       wl.appendChild(d);
     }
   });
@@ -612,6 +638,20 @@ function selftest(){
   ok('no empty why on mcq', DATA.items.filter(i=>i.k==='mcq'&&!i.why).length===0);
   ok('no empty wrong', DATA.items.filter(i=>(i.k==='mcq'||i.k==='tf')&&!i.wrong).length===0);
   start('study','pe');
+  /* ---- shuffled option order ---- */
+  const mcqs=DATA.items.filter(i=>i.k==='mcq');
+  const dist={}; let moved=0;
+  mcqs.forEach(i=>{ const L=dispLetter(i,i.ans); dist[L]=(dist[L]||0)+1; if(L!=='B') moved++; });
+  ok('every mcq is a full permutation', mcqs.every(i=>{ const o=orderFor(i); return o.length===i.opts.length && new Set(o).size===o.length; }));
+  ok('correct answer no longer sits on B for most questions', moved>mcqs.length*0.7);
+  ok('correct letter spread over all four options', Object.keys(dist).length===4);
+  const seenOrders=new Set(); for(let i=0;i<60;i++) seenOrders.add(shuffleIdx(4).join(''));
+  ok('shuffle produces many different orders', seenOrders.size>6);
+  const sq=cur(); const ordBefore=orderFor(sq).join('');
+  renderQ();
+  ok('order holds while the same question stays on screen', orderFor(sq).join('')===ordBefore);
+  ok('correct option carries its displayed letter', el('qHost').querySelector('.opt[data-orig="'+sq.ans+'"]').dataset.letter===dispLetter(sq,sq.ans));
+  ok('every displayed option letter is unique', (()=>{ const ls=[...document.querySelectorAll('#qHost .opt')].map(b=>b.dataset.letter); return new Set(ls).size===ls.length && ls.length===sq.opts.length; })());
   ok('quiz shown', !el('screen-quiz').classList.contains('hidden'));
   const firstOpt=document.querySelector('#qHost .opt');
   ok('options render', !!firstOpt);
@@ -643,7 +683,7 @@ function selftest(){
   try{ localStorage.removeItem(LSW); localStorage.removeItem(LSB); localStorage.removeItem(LSP); }catch(e){}
   start('study','out');
   ok('no previous button on the first question', !document.getElementById('btnPrev'));
-  const a1=cur(); el('qHost').querySelector('.opt[data-letter="'+a1.ans+'"]').click();
+  const a1=cur(); el('qHost').querySelector('.opt[data-orig="'+a1.ans+'"]').click();
   el('btnNext').click();
   ok('previous button appears after the first question', !!document.getElementById('btnPrev'));
   el('btnPrev').click();
@@ -675,7 +715,7 @@ function selftest(){
   ok('retry keeps original numbering', el('qHost').querySelector('.qhead .n').textContent===String(origNo(cur())));
   ok('retry shows its chip', !!el('qHost').querySelector('.chip[dir="rtl"]'));
   const r1=cur();
-  el('qHost').querySelector('.opt[data-letter="'+r1.ans+'"]').click();
+  el('qHost').querySelector('.opt[data-orig="'+r1.ans+'"]').click();
   ok('right answer drops out of the wrong list', wrongCount('growth')===1 && S.queue.length===2);
   S.idx=1; renderQ();
   const r2=cur();
