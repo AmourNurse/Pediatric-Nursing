@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amour · Final mock exam</title>
+<style>
+:root{
+  --bg:#f6f5f1; --card:#ffffff; --ink:#17201c; --muted:#6b7a72; --line:#e3e1da;
+  --brand:#1f4d3d; --brand-2:#2f6b53; --ok:#1f6b45; --ok-bg:#e7f2ea; --bad:#a4322a; --bad-bg:#fbeceb;
+  --warn:#b45309; --chip:#efeee8; --shadow:0 1px 2px rgba(20,30,25,.06),0 8px 24px rgba(20,30,25,.05);
+}
+html[data-theme="dark"]{
+  --bg:#101614; --card:#17201d; --ink:#e8eee9; --muted:#93a39a; --line:#26332d;
+  --brand:#7fb59a; --brand-2:#5d9b7e; --ok:#8fd6ae; --ok-bg:#17301f; --bad:#f0a49e; --bad-bg:#33191a;
+  --warn:#e0a15a; --chip:#22302a; --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Naskh Arabic","Segoe UI Arabic",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:18px 16px 96px}
+header.top{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.brand{font-weight:800;letter-spacing:-.4px;font-size:22px}
+.brand span{color:var(--brand)}
+.sub{color:var(--muted);font-size:13px;margin:0 0 18px}
+.iconbtn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 10px;font-size:15px;cursor:pointer;line-height:1}
+.iconbtn[aria-pressed="true"]{border-color:var(--brand);color:var(--brand)}
+.spacer{flex:1}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:22px 0 10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:430px){.grid{grid-template-columns:1fr}}
+.mode{display:flex;flex-direction:column;gap:3px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;cursor:pointer;box-shadow:var(--shadow);color:var(--ink)}
+.mode b{font-size:15px}
+.mode small{color:var(--muted);font-size:12.5px;line-height:1.35}
+.mode:hover{border-color:var(--brand)}
+.lec{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;margin-bottom:8px;color:var(--ink);box-shadow:var(--shadow)}
+.lec .no{width:26px;height:26px;flex:0 0 26px;border-radius:8px;background:var(--brand);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+html[data-theme="dark"] .lec .no{color:#0d1512}
+.lec .t{flex:1;min-width:0}
+.lec .t b{display:block;font-size:14.5px;line-height:1.3}
+.lec .t small{color:var(--muted);font-size:12px}
+.lec .c{font-size:12px;color:var(--muted);white-space:nowrap}
+.lec .pg{font-size:11px;color:var(--brand);background:var(--chip);border-radius:999px;padding:2px 8px;white-space:nowrap}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.bar .meta{font-size:13px;color:var(--muted)}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;color:var(--brand);font-size:14px;background:var(--chip);padding:4px 10px;border-radius:999px}
+.timer[data-low="1"]{color:var(--bad);background:var(--bad-bg)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow)}
+.qhead{display:flex;align-items:center;gap:8px;margin-bottom:10px;font-size:11.5px;color:var(--muted)}
+.qhead .n{background:var(--brand);color:#fff;border-radius:7px;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:11.5px}
+html[data-theme="dark"] .qhead .n{color:#0d1512}
+.chip{background:var(--chip);border-radius:999px;padding:2px 9px}
+.flag{background:#f6e7c8;color:#7a5200;border-radius:999px;padding:2px 9px}
+.qtext{font-size:17px;font-weight:650;line-height:1.4;margin:0 0 12px}
+.arline{margin:0 0 12px;padding:10px 12px;border-radius:12px;background:var(--chip);direction:rtl;text-align:right;font-size:15px;line-height:1.7}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:transparent;border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin-bottom:8px;cursor:pointer;color:var(--ink);font-size:15px;line-height:1.4}
+.opt .l{font-weight:700;color:var(--muted);min-width:14px}
+.opt[data-state="ok"]{background:var(--ok-bg);border-color:var(--ok)}
+.opt[data-state="bad"]{background:var(--bad-bg);border-color:var(--bad)}
+.opt[data-state="pick"]{border-color:var(--brand)}
+.opt:disabled{cursor:default;opacity:.95}
+.btn{border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:12px;padding:11px 16px;font-size:15px;font-weight:600;cursor:pointer}
+html[data-theme="dark"] .btn{color:#0d1512}
+.btn.ghost{background:transparent;color:var(--brand)}
+html[data-theme="dark"] .btn.ghost{color:var(--brand);border-color:var(--brand)}
+.iconbtn svg{width:17px;height:17px;display:block;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:8px;align-items:center;margin-top:12px;flex-wrap:wrap}
+.beats{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);direction:rtl;text-align:right;font-size:14.5px}
+.beat{margin-bottom:7px}
+.beat b{color:var(--brand)}
+.beat.w b{color:var(--warn)}
+.ansbox{display:inline-block;background:var(--brand);color:#fff;border-radius:6px;padding:0 8px;font-weight:700;font-size:13px;margin-inline-start:6px}
+html[data-theme="dark"] .ansbox{color:#0d1512}
+.steps{list-style:none;padding:0;margin:0 0 10px}
+.steps li{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;cursor:pointer;display:flex;gap:10px;font-size:15px}
+.steps li[data-pick="1"]{border-color:var(--brand);background:var(--ok-bg)}
+.steps li .pos{font-weight:700;color:var(--brand);min-width:18px}
+.steps li[data-state="ok"]{background:var(--ok-bg);border-color:var(--ok)}
+.steps li[data-state="bad"]{background:var(--bad-bg);border-color:var(--bad)}
+table.match{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:10px}
+table.match td,table.match th{border:1px solid var(--line);padding:8px;vertical-align:top}
+table.match th{background:var(--chip);font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:14px}
+.essay-en{background:var(--chip);border-inline-start:3px solid var(--brand);border-radius:10px;padding:11px 13px;font-size:15px;margin:10px 0}
+.res{text-align:center;padding:26px 16px}
+.res .big{font-size:46px;font-weight:800;color:var(--brand);line-height:1}
+.res .lbl{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.list{margin-top:16px;text-align:left}
+.wrongitem{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;font-size:14px;background:var(--card)}
+.wrongitem b{color:var(--bad)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:22px;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .25s;z-index:20}
+.toast.show{opacity:1}
+.footnote{color:var(--muted);font-size:12.5px;margin-top:18px;line-height:1.5}
+.hidden{display:none !important}
+.lecwrap{display:flex;gap:8px;align-items:stretch;margin-bottom:8px}
+.lecwrap .lec{margin-bottom:0;flex:1}
+.lecRetry{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;background:var(--card);border:1px solid var(--warn);color:var(--warn);border-radius:14px;padding:8px 12px;cursor:pointer;font-size:12px;font-weight:700;font-family:inherit;box-shadow:var(--shadow);min-width:52px;padding:6px 10px}
+.lecRetry .n{font-size:16px;font-weight:800;line-height:1}
+.lecRetry:hover{background:var(--chip)}
+.lec .best{font-size:11px;color:var(--ok);background:var(--ok-bg);border-radius:999px;padding:2px 8px;white-space:nowrap;font-weight:700}
+.modal{position:fixed;inset:0;background:rgba(10,20,16,.45);display:flex;align-items:center;justify-content:center;padding:18px;z-index:60}
+.modal.hidden{display:none}
+.modalcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 16px;max-width:420px;width:100%;box-shadow:var(--shadow);text-align:center}
+.modalcard b{display:block;font-size:17px;color:var(--brand);margin-bottom:6px}
+.modalcard .meta{color:var(--muted);font-size:13px;line-height:1.6;margin-bottom:14px}
+.modalcard .row{margin-top:0;flex-direction:column;align-items:stretch}
+.retrycard{margin-top:14px;border:1px solid var(--brand);background:var(--card);border-radius:16px;padding:14px;text-align:center;box-shadow:var(--shadow)}
+.retrycard b{display:block;font-size:16px;color:var(--brand);margin-bottom:4px}
+.retrycard .meta{color:var(--muted);font-size:13px;margin-bottom:8px}
+.retrycard .btn{font-size:15.5px;padding:12px 20px}
+.ayahcard{position:relative;margin-top:14px;padding:22px 20px 15px;border:1px solid var(--line);border-radius:16px;background:var(--card);text-align:center;box-shadow:var(--shadow)}
+.ayahcard::before{content:"";position:absolute;inset:5px;border:1px solid var(--warn);border-radius:11px;opacity:.4;pointer-events:none}
+.ayahcard .verse{position:relative;direction:rtl;font-family:"Noto Naskh Arabic","Traditional Arabic","Segoe UI Arabic",Georgia,serif;font-size:21px;line-height:2.1;font-weight:600;color:var(--brand);padding:0 6px}
+.ayahcard .cite{position:relative;display:inline-block;margin-top:10px;padding-top:8px;border-top:1px solid var(--line);direction:rtl;font-size:12.5px;color:var(--muted)}
+
+.mockhead{display:flex;flex-direction:column;gap:2px;margin:6px 0 14px}
+.mockhead b{font-size:24px;letter-spacing:-.4px}
+.mockhead small{color:var(--muted);font-size:13px}
+.pill{display:inline-block;background:var(--chip);border-radius:999px;padding:3px 10px;font-size:12px;color:var(--muted);margin:0 6px 6px 0}
+.rulebox{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card);margin-bottom:12px;direction:rtl;text-align:right;font-size:14.5px;line-height:1.8;box-shadow:var(--shadow)}
+.rulebox b{color:var(--brand)}
+.answerline{margin:12px 0 4px;font-size:15px;font-weight:700;line-height:1.45}
+.answerline .ok{color:var(--ok)}
+.answerline .bad{color:var(--bad)}
+.explain{direction:rtl;text-align:right;border-top:1px dashed var(--line);margin-top:10px;padding-top:10px;font-size:14.5px;line-height:1.75}
+.explain .lab{display:block;font-weight:700;color:var(--brand);font-size:13px;margin-bottom:2px}
+.explain .lab.w{color:var(--warn)}
+.explain .lab.b{color:var(--muted)}
+.lectag{font-size:11.5px;color:var(--brand);background:var(--chip);border-radius:999px;padding:2px 9px}
+.pbar{height:5px;background:var(--chip);border-radius:999px;overflow:hidden;margin:2px 0 12px}
+.pbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .2s}
+.bigscore{font-size:46px;font-weight:800;color:var(--brand);line-height:1}
+.brk{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:10px}
+.brk span{background:var(--chip);border-radius:999px;padding:4px 12px;font-size:13px;color:var(--muted)}
+.wrongitem .qq{font-weight:650;margin-bottom:2px}
+.wrongitem .aa{color:var(--ok);font-weight:700;margin-bottom:2px}
+.wrongitem .pp{color:var(--muted);font-size:12.5px}
+select{font-family:inherit}
+td.sel{padding:6px}
+tr[data-res="ok"] td{background:var(--ok-bg)}
+tr[data-res="bad"] td{background:var(--bad-bg)}
+.arabtn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:9px 12px;font-size:14px;cursor:pointer;font-weight:700}
+.arabtn[aria-pressed="true"]{border-color:var(--brand);color:var(--brand)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="iconbtn" href="./" title="Back to the bank" aria-label="Back to the bank" style="text-decoration:none">←</a>
+    <div class="brand">Amour</div>
+    <div class="spacer"></div>
+    <button class="iconbtn" id="btnTheme" title="Dark mode" aria-pressed="false">◐</button>
+  </header>
+  <p dir="rtl" style="text-align:center;color:var(--brand);font-size:15px;margin:4px 0 10px;font-family:'Noto Naskh Arabic',system-ui,sans-serif">صلّوا على النبي ﷺ</p>
+
+  <section id="screen-intro">
+    <div class="mockhead">
+      <b>Final mock exam</b>
+      <small>Pediatric Practical Nursing · محاكاة الفاينل على كل المحاضرات</small>
+    </div>
+    <div class="rulebox">
+      <b>62 سؤال على كل المحاضرات</b><br>
+      30 اختيار من متعدد + 30 صح / غلط + 2 توصيل. <b>مفيش أسئلة مقالي.</b><br>
+      الأسئلة بالإنجليزي زي الامتحان، والإجابة والشرح بالمصري بيظهروا بعد ما تجاوب كل سؤال.<br>
+      زر <b>«ع»</b> جنب السؤال بترجمته للعربي لو احتجت.<br>
+      الإجابات قصيرة زي ما الدكاترة بيكتبوا، وكل سؤال غلط بيوريك صفحة الكتاب ترجع لها.
+    </div>
+    <div style="margin-bottom:12px">
+      <span class="pill">30 Multiple choice</span>
+      <span class="pill">30 True / false</span>
+      <span class="pill">2 Matching</span>
+      <span class="pill">0 Essay</span>
+      <span class="pill">All lectures</span>
+    </div>
+    <div class="row">
+      <button class="btn" id="btnStart">ابدأ الامتحان</button>
+      <button class="btn ghost hidden" id="btnRetryWrong">حل الأسئلة اللي غلطت فيها</button>
+    </div>
+    <p class="footnote" id="bestLine"></p>
+  </section>
+
+  <section id="screen-exam" class="hidden">
+    <div class="bar">
+      <button class="iconbtn" id="btnQuit" title="خروج" aria-label="خروج">←</button>
+      <span class="meta" id="qMeta"></span>
+      <div class="spacer"></div>
+      <span class="timer" id="timer">00:00</span>
+    </div>
+    <div class="pbar"><i id="pbar"></i></div>
+    <div id="qHost"></div>
+  </section>
+
+  <section id="screen-result" class="hidden">
+    <div class="card res">
+      <div class="lbl">Score</div>
+      <div class="bigscore" id="scoreBig">0%</div>
+      <div id="scoreSub" class="meta" style="color:var(--muted);margin-top:6px"></div>
+      <div class="brk" id="breakdown"></div>
+      <div class="row" style="justify-content:center">
+        <button class="btn" id="btnRetry">حل الأسئلة اللي غلطت فيها</button>
+        <button class="btn ghost" id="btnAgain">أعد الامتحان</button>
+        <a class="btn ghost" href="./" style="text-decoration:none;display:inline-block">رجوع للبنك</a>
+      </div>
+    </div>
+    <div id="ayahCard" class="ayahcard hidden">
+      <div class="verse" id="ayahText"></div>
+      <div class="cite" id="ayahCite"></div>
+    </div>
+    <div class="list" id="wrongList"></div>
+  </section>
+
+  <footer style="margin-top:34px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;text-align:center">
+    <b style="color:var(--ink);font-weight:700">Amour</b> · Pediatric Practical Nursing · Final mock exam<br>
+    Made by Amour for the Pediatric Practical Nursing exam.
+  </footer>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const EX = [{"k": "mcq", "lec": "Physical examination", "lecAr": "الفحص الجسدي", "page": "قبل صفحة 5", "q": "During the first year of life, how frequently should a child undergo a physical examination?", "ar": "خلال السنة الأولى من العمر، كم مرة يُفحص الطفل جسمانياً؟", "opts": ["Every month", "Once yearly", "Every 6 months", "Every 3 months"], "ans": "A", "why": "في السنة الأولى من العمر يُفحص الطفل جسمانياً كل شهر لمتابعة النمو والتطور السريع في هذه المرحلة.", "wrong": "«كل 3 شهور» — دي قاعدة السنة التانية والتالتة، والسنة الأولى بيتفحص فيها الطفل كل شهر لأن النمو والتطور سريع جداً فيها.", "id": "mx1"}, {"k": "mcq", "lec": "Physical examination", "lecAr": "الفحص الجسدي", "page": "قبل صفحة 5", "q": "During an ear examination of a child under 3 years of age, how should the nurse pull the pinna to straighten the ear canal?", "ar": "أثناء فحص أذن طفل أقل من ٣ سنوات، كيف تسحب الممرضة الصيوان لتقويم قناة الأذن؟", "opts": ["Up and back", "Straight outward without pulling", "Up and forward", "Down and back"], "ans": "D", "why": "في الطفل أقل من 3 سنوات تُسحب صيوان الأذن إلى أسفل والخلف لتقويم قناة الأذن قبل الفحص.", "wrong": "«لأعلى وللخلف» — دي طريقة الطفل أكبر من 3 سنين؛ أقل من 3 سنين بنسحب شحمة الأذن لتحت وللخلف عشان القناة عندهم لسه مايلة.", "id": "mx2"}, {"k": "mcq", "lec": "Growth measurements", "lecAr": "قياسات النمو", "page": "5-12", "q": "Until what age is a child's linear growth measured as recumbent length rather than standing height?", "ar": "حتى أي عمر يُقاس النمو الطولي للطفل كطول مستلقي بدلاً من قامة واقفاً؟", "opts": ["Until 6 months of age", "Until 36 months of age", "Until 24 months of age", "Until 12 months of age"], "ans": "C", "why": "يُقاس الطول مستلقياً (Recumbent length) حتى عمر 24 شهراً، ثم يقاس واقفاً بعد ذلك.", "wrong": "«لحد 12 شهر» — الطول المستلقي بيتقاس لحد 24 شهر (سنتين)، وبعد كده الطول واقف.", "id": "mx3"}, {"k": "mcq", "lec": "Growth measurements", "lecAr": "قياسات النمو", "page": "5-12", "q": "To what unit of precision are length and stature measured?", "ar": "بأي وحدة دقة يُقاس الطول والقامة؟", "opts": ["Nearest 0.1 mm", "Nearest 5 cm", "Nearest cm", "Nearest 10 cm"], "ans": "C", "why": "يُسجل الطول والقامة لأقرب سنتيمتر.", "wrong": "«لأقرب 0.1 مم» — دقة غير عملية؛ الطول والقوام بيتقاسوا لأقرب سنتيمتر.", "id": "mx4"}, {"k": "mcq", "lec": "Vital signs", "lecAr": "العلامات الحيوية", "page": "13-21", "q": "How long should an oral mercury glass thermometer be held in place under the tongue, and how long must the nurse wait if the child recently ate or drank?", "ar": "كم مدة تثبيت الترمومتر الزئبقي الفموي تحت اللسان، وكم تنتظر الممرضة إذا كان الطفل قد أكل أو شرب مؤخراً؟", "opts": ["Hold for 1 minute; wait 5 minutes", "Hold for 60 seconds; wait 10 minutes", "Hold for 3 minutes; wait 15 minutes", "Hold for 5 minutes; wait 30 minutes"], "ans": "C", "why": "يُترك الترمومتر الفموي 3 دقائق، وإذا أكل الطفل أو شرب حديثاً يُنتظر 15 دقيقة.", "wrong": "«دقيقة واحدة واستنى 5 دقائق» — الزمن الصح 3 دقائق تحت اللسان، والانتظار 15 دقيقة بعد الأكل أو الشرب.", "id": "mx5"}, {"k": "mcq", "lec": "Vital signs", "lecAr": "العلامات الحيوية", "page": "13-21", "q": "How far should a lubricated rectal thermometer be inserted into a child's rectum, and for how long should it be held?", "ar": "إلى أي عمق يُدخل الترمومتر المستقيمي المزلق في مستقيم الطفل، وكم مدة تثبيته؟", "opts": ["1 cm; hold for 3 minutes", "5 cm; hold for 5 minutes", "1.5 cm; hold for 30 seconds", "2.5 cm; hold for 1 minute"], "ans": "D", "why": "يُدخل الترمومتر المستقيمي المزلق 2.5 سم ويُترك دقيقة واحدة.", "wrong": "«1 سم و3 دقائق» — الإدخال 2.5 سم والمدة دقيقة واحدة.", "id": "mx6"}, {"k": "mcq", "lec": "Vital signs", "lecAr": "العلامات الحيوية", "page": "13-21", "q": "For how long should both apical and radial pulses be counted in children?", "ar": "كم مدة عدّ النبض القمي والكعبري عند الأطفال؟", "opts": ["6 seconds multiplied by 10", "15 seconds multiplied by 4", "One full minute", "30 seconds multiplied by 2"], "ans": "C", "why": "يُعد النبض القمي والكعبري لمدة دقيقة كاملة في الأطفال.", "wrong": "«15 ثانية × 4» — في الأطفال لازم دقيقة كاملة لأن النبض عندهم ممكن يكون غير منتظم.", "id": "mx7"}, {"k": "mcq", "lec": "Baby bath & cord care", "lecAr": "حمام الرضيع ورعاية السرة", "page": "22-30", "q": "What is the normal anatomical composition of the umbilical cord, and within how many days should separation occur?", "ar": "ما التركيب التشريحي الطبيعي للحبل السري، وفي خلال كم يوم يجب أن ينفصل؟", "opts": ["Two arteries and one vein; separates within 5-15 days", "One artery and two veins; separates within 24-48 hours", "Two arteries and two veins; separates within 21-30 days", "One artery and one vein; separates within 2-4 days"], "ans": "A", "why": "الحبل السري الطبيعي يتكون من شريانين ووريد واحد، وينفصل عادة خلال 5-15 يوماً بعد الولادة.", "wrong": "«شريان واحد ووريدين وينفصل في 24-48 ساعة» — العكس؛ شريانين وريد واحد، والانفصال بين 5 و15 يوم.", "id": "mx8"}, {"k": "mcq", "lec": "Baby bath & cord care", "lecAr": "حمام الرضيع ورعاية السرة", "page": "22-30", "q": "Which signs must the nurse observe for during umbilical cord assessment as indicators of infection?", "ar": "أي علامات يجب أن تراقبها الممرضة أثناء تقييم الحبل السري كمؤشرات للعدوى؟", "opts": ["Slight darkening of the clamp", "Oozing, redness, or malodor", "Dry, hard, black cord stump", "Separation on day 10"], "ans": "B", "why": "علامات العدوى في السرة: إفرازات (رشح) واحمرار ورائحة كريهة.", "wrong": "«حبل جاف وصلب وأسود» — ده علامة التئام طبيعي؛ علامات العدوى: إفرازات أو احمرار أو رائحة كريهة.", "id": "mx9"}, {"k": "mcq", "lec": "Baby bath & cord care", "lecAr": "حمام الرضيع ورعاية السرة", "page": "22-30", "q": "What are the recommended bath water temperature, room temperature, and bath duration for an infant bath?", "ar": "ما درجة حرارة ماء الحمام والغرفة والمدة الموصى بها لحمام الرضيع؟", "opts": ["Water 35-36°C, room 24-25°C, duration 10 minutes", "Water 32-34°C, room 18-20°C, duration 15 minutes", "Water 37-38°C, room 21-22°C, duration 5 minutes", "Water 40-42°C, room 26-28°C, duration 20 minutes"], "ans": "C", "why": "حرارة الماء 37-38 درجة، وحرارة الغرفة 21-22 درجة، ومدة الحمام 5 دقائق.", "wrong": "«ماء 32-34 وغرفة 18-20 و15 دقيقة» — ده ماء بارد وغرفة باردة؛ الصح ماء 37-38 وغرفة 21-22 والمدة 5 دقائق.", "id": "mx10"}, {"k": "mcq", "lec": "Medications", "lecAr": "إعطاء الأدوية", "page": "31-61", "q": "Using Young's rule, what is the correct dose for a 7-year-old child if the adult dose is 200 mg?", "ar": "باستخدام قاعدة يونج، ما الجرعة الصحيحة لطفل عمره ٧ سنوات إذا كانت جرعة البالغ ٢٠٠ مجم؟", "opts": ["140 mg", "116 mg", "64.9 mg", "73 mg"], "ans": "D", "why": "قاعدة يونج: (عمر الطفل ÷ (العمر + 12)) × جرعة الكبير = (7 ÷ 19) × 200 ≈ 73 ملغ.", "wrong": "«64.9 مجم» — ده ناتج قاعدة كلارك؛ يونج: 7 ÷ (7 + 12) × 200 = 73.6 يعني 73 مجم تقريباً.", "id": "mx11"}, {"k": "mcq", "lec": "Medications", "lecAr": "إعطاء الأدوية", "page": "31-61", "q": "Why should the nurse NEVER hold a child's nose to force oral medication administration?", "ar": "لماذا يجب على الممرضة ألا تقفل أنف الطفل أبداً لإجباره على تناول الدواء الفموي؟", "opts": ["It damages the nasal septum", "There is a danger of aspiration", "It causes epistaxis", "It alters the drug's chemical pH"], "ans": "B", "why": "لا يجوز سد أنف الطفل لإجباره على البلع لخطورة استنشاق الدواء في مجرى الهواء.", "wrong": "«بيسبب رعاف» — الخطر الأساسي مش الرعاف، الخطر إن الطفل بيشفط الدواء لمجرى الهوا (aspiration).", "id": "mx12"}, {"k": "mcq", "lec": "Medications", "lecAr": "إعطاء الأدوية", "page": "31-61", "q": "When both eye drops and eye ointment are ordered for a child, which is administered first?", "ar": "عندما يُطلب قطرة العين والمرهم معاً للطفل، أيهما يُعطى أولاً؟", "opts": ["Eye ointment first, then drops", "Eye drops first, then ointment", "Both mixed together in the conjunctival sac", "Order does not matter"], "ans": "B", "why": "عند وصف القطرات والمرهم معاً تُعطى القطرات أولاً ثم المرهم لأن المرهم يمنع امتصاص القطرات.", "wrong": "«المرهم الأول ثم القطرة» — القطرة الأول، لأن المرهم بيعمل طبقة على سطح العين تمنع امتصاص القطرة.", "id": "mx13"}, {"k": "mcq", "lec": "Medications", "lecAr": "إعطاء الأدوية", "page": "31-61", "q": "What is the preferred IM injection site for infants from birth to 12 months of age?", "ar": "ما الموضع المفضل للحقن العضلي للرضع من الولادة حتى ١٢ شهراً؟", "opts": ["Vastus lateralis (anterolateral thigh)", "Dorsogluteal muscle (upper outer buttock)", "Deltoid muscle", "Medial forearm"], "ans": "A", "why": "الموضع العضلي المفضل للرضيع من الولادة حتى 12 شهراً هو العضلة الفخذية الوحشية الأمامية.", "wrong": "«العضلة الأليوية» — ممنوعة في الرضع؛ الموضع المفضل من الولادة لـ12 شهر هو العضلة الفخذية الوحشية الأمامية.", "id": "mx14"}, {"k": "mcq", "lec": "Formula feeding", "lecAr": "التغذية باللبن الصناعي", "page": "62-66", "q": "Where should sterile nipples be stored after boiling them for 3 minutes?", "ar": "أين تُحفظ الحلمات المعقمة بعد غليها ثلاث دقائق؟", "opts": ["Submerged in tap water", "Loose in a kitchen drawer", "Inside the refrigerator door shelf unwrapped", "In a small, sterile jar with a tight cover"], "ans": "D", "why": "تُحفظ الحلمات المعقمة بعد الغلي 3 دقائق في برطمان صغير معقم محكم الغطاء.", "wrong": "«مرمية في درج المطبخ» — كده بتتلوث؛ الحلمات المعقمة بتتحفظ في برطمان معقم صغير بغطاء محكم.", "id": "mx15"}, {"k": "mcq", "lec": "Formula feeding", "lecAr": "التغذية باللبن الصناعي", "page": "62-66", "q": "How many holes should a formula feeding nipple (teat) have, and what is the expected drip rate when the bottle is held upside down?", "ar": "كم ثقباً يجب أن تحتوي حلمة الببرونة، وما معدل التنقيط المتوقع عند قلب الببرونة؟", "opts": ["1 large hole; 60 drops/minute", "3 small holes; 16 drops/min", "5 holes; continuous stream", "2 holes; 5 drops/minute"], "ans": "B", "why": "حلمة الببرونة يجب أن يكون بها 3 ثقوب صغيرة، ومعدل التنقيط حوالي 16 نقطة في الدقيقة عند قلبها.", "wrong": "«ثقب واحد كبير و60 نقطة/دقيقة» — ده تدفق سريع بيسبب شرقة؛ 3 ثقوب صغيرة وحوالي 16 نقطة في الدقيقة.", "id": "mx16"}, {"k": "mcq", "lec": "Gavage feeding", "lecAr": "التغذية بالأنبوبة", "page": "67-77", "q": "What French (Fr) gavage tube size is appropriate for an infant weighing 2 kg vs. a child weighing 10-20 kg?", "ar": "أي مقاس فرنش لأنبوبة التغذية يناسب رضيعاً وزنه ٢ كجم مقابل طفل وزنه ١٠-٢٠ كجم؟", "opts": ["8 Fr for 2 kg; 6 Fr for 10-20 kg", "14 Fr for 2 kg; 8 Fr for 10-20 kg", "6 Fr for 2 kg; 10 Fr for 10-20 kg", "12 Fr for 2 kg; 16 Fr for 10-20 kg"], "ans": "C", "why": "مقاس الأنبوبة: 6 فرنش لطفل وزنه 2 كجم، و10 فرنش لطفل وزنه 10-20 كجم.", "wrong": "«12 فرنس للطفل 2 كجم و16 للـ10-20 كجم» — مقاسات كبيرة جداً؛ 6 فرنس للـ2 كجم و10 فرنس للـ10-20 كجم.", "id": "mx17"}, {"k": "mcq", "lec": "Gavage feeding", "lecAr": "التغذية بالأنبوبة", "page": "67-77", "q": "Which gastric aspirate pH value suggests correct gastric placement of a feeding tube?", "ar": "أي قيمة لأس هيدروجيني للرشافة المعدية توحي بالموضع المعدي الصحيح للأنبوبة؟", "opts": ["pH 8 or higher", "pH 9.0", "pH 5 or less", "pH 7.4 exactly"], "ans": "C", "why": "الرقم الهيدروجيني 5 أو أقل في الرشافة المعدية يوحي بوجود الأنبوبة في المعدة.", "wrong": "«رقم هيدروجيني 8 أو أعلى» — ده قلوي مش معدي؛ المحتوى المعدي حمضي فالقيمة 5 أو أقل بتدل على الموضع المعدي.", "id": "mx18"}, {"k": "mcq", "lec": "Gavage feeding", "lecAr": "التغذية بالأنبوبة", "page": "67-77", "q": "Why should aspirated gastric residual fluid be returned (refed) to the stomach?", "ar": "لماذا تُعاد الكمية المتبقية المسحوبة من المعدة إلى المعدة؟", "opts": ["To prevent electrolyte imbalance", "To speed up the gravity flow rate", "To increase stomach acidity to pH 1", "To sterilize the feeding tube"], "ans": "A", "why": "إعادة السائل المتبقي إلى المعدة تمنع اختلال توازن الشوارد (الأملاح) الذي يحدث إذا تكرر التخلص منه.", "wrong": "«عشان نزود حمضية المعدة» — السبب إن إرجاع المتبقي بيمنع اختلال الأملاح والسوائل.", "id": "mx19"}, {"k": "mcq", "lec": "Oxygen therapy", "lecAr": "العلاج بالأكسجين", "page": "116-124", "q": "What oxygen concentration and flow rate are delivered by a nasal cannula?", "ar": "ما تركيز الأكسجين ومعدل التدفق اللذان تعطيهما الكانيولا الأنفية؟", "opts": ["24-44% oxygen at 2-6 L/min", "40-60% oxygen at 6-10 L/min", "95-100% oxygen at 6-15 L/min", "21-24% oxygen at 0.5-1 L/min"], "ans": "A", "why": "الكانيولا الأنفية تعطي تركيز 24-44% أكسجين بمعدل 2-6 لتر/دقيقة.", "wrong": "«40-60% بمعدل 6-10 لتر/دقيقة» — دي تركيبة أقنعة تانية؛ القنية الأنفية 24-44% بمعدل 2-6 لتر/دقيقة.", "id": "mx20"}, {"k": "mcq", "lec": "Oxygen therapy", "lecAr": "العلاج بالأكسجين", "page": "116-124", "q": "What oxygen concentration and flow rate are delivered by a non-rebreather mask?", "ar": "ما تركيز الأكسجين ومعدل التدفق اللذان يعطيهما القناع غير المرجعي؟", "opts": ["95-100% O2 at 6-15 L/min", "20-40% oxygen at 6-10 L/min", "24-44% oxygen at 2-6 L/min", "50-60% oxygen at 4-6 L/min"], "ans": "A", "why": "قناع إعادة التنفس غير المتصل يعطي 95-100% أكسجين بمعدل 6-15 لتر/دقيقة.", "wrong": "«24-44% بمعدل 2-6 لتر» — دي القنية الأنفية؛ القناع غير معيد التنفس 95-100% بمعدل 6-15 لتر/دقيقة.", "id": "mx21"}, {"k": "mcq", "lec": "Oxygen therapy", "lecAr": "العلاج بالأكسجين", "page": "116-124", "q": "What fluid should be used to fill the oxygen humidifier bottle?", "ar": "أي سائل يُستخدم لملء زجاجة ترطيب الأكسجين؟", "opts": ["Sterile 5% dextrose", "Normal saline", "Distilled water", "Tap water"], "ans": "C", "why": "تُملأ زجاجة ترطيب الأكسجين بالماء المقطر.", "wrong": "«ماء الحنفية» — بيترك أملاح في المرطب؛ بنستخدم ماء مقطر.", "id": "mx22"}, {"k": "mcq", "lec": "Suctioning", "lecAr": "الشفط", "page": "125-136", "q": "What is the recommended negative suction pressure for an infant versus a young child?", "ar": "ما الضغط السلبي الموصى به للشفط عند الرضيع مقابل الطفل الصغير؟", "opts": ["Infant: 60 mmHg; young child: 60-80 mmHg", "Infant: 20-40 mmHg; young child: 40-60 mmHg", "Infant: 100 mmHg; young child: 120 mmHg", "Infant: 80-120 mmHg; young child: 120-150 mmHg"], "ans": "A", "why": "ضغط الشفط السلبي حسب الكتاب صفحة 127: الرضيع 60 ملم زئبق، والطفل الصغير (3-5 سنوات) 60-80 ملم زئبق، والطفل الأكبر (6-12 سنة) 80-120 ملم زئبق.", "wrong": "«الرضيع 80-120 والطفل الصغير 120-150» — دي أرقام قريبة من الطفل الأكبر والبالغ؛ الكتاب بيقول الرضيع 60 ملم زئبق والطفل الصغير 60-80 (صفحة 127).", "id": "mx23"}, {"k": "mcq", "lec": "Suctioning", "lecAr": "الشفط", "page": "125-136", "q": "What is the maximum recommended duration for each suctioning attempt (catheter insertion and suctioning)?", "ar": "ما أقصى مدة موصى بها لكل محاولة شفط، أي إدخال القسطرة والشفط؟", "opts": ["2 seconds", "15 seconds", "30 seconds", "5 seconds"], "ans": "D", "why": "كل محاولة شفط يجب ألا تتجاوز 5 ثوانٍ لتقليل نقص الأكسجين وإصابة الغشاء المخاطي.", "wrong": "«15 ثانية» — الحد الأقصى 5 ثوانٍ لكل محاولة عشان نمنع نقص الأكسجين. (ملاحظة: بعض المراجع بتسمح بـ10 ثوانٍ — الورق بيقول 5.)", "id": "mx24"}, {"k": "mcq", "lec": "Suctioning", "lecAr": "الشفط", "page": "125-136", "q": "Which suction catheter sizes (French) are appropriate for a neonate versus a 1-2-year-old child?", "ar": "أي مقاسات قسطرة شفط بالفرنش تناسب الوليد مقابل طفل عمره سنة إلى سنتين؟", "opts": ["Neonate: 8-10 Fr; 1-2 years: 5-8 Fr", "Neonate: 12-18 Fr; 1-2 years: 8-10 Fr", "Neonate: 5-8 Fr; 1-2 years: 10 Fr", "Neonate: 10 Fr; 1-2 years: 14 Fr"], "ans": "C", "why": "مقاس القسطرة المناسب: 5-8 فرنش للوليد و10 فرنش للطفل من 1-2 سنة.", "wrong": "«10 فرنس للمولود و14 للـ1-2 سنة» — كبيرة؛ المولود 5-8 فرنس والـ1-2 سنة 10 فرنس.", "id": "mx25"}, {"k": "mcq", "lec": "Chest physiotherapy", "lecAr": "العلاج الطبيعي للصدر", "page": "137-147", "q": "How long after feeding or meals should chest physiotherapy be avoided, and why?", "ar": "كم يجب تأخير العلاج الطبيعي للصدر بعد الرضاعة أو الوجبة، ولماذا؟", "opts": ["Only 5 minutes; to allow bronchodilator absorption", "At least 4 hours; to prevent hypoglycemia", "At least 1 hour; to prevent vomiting", "At least 15 minutes; to prevent hiccups"], "ans": "C", "why": "يُمنع العلاج الطبيعي للصدر لمدة ساعة على الأقل بعد الأكل لمنع القيء والاستنشاق.", "wrong": "«15 دقيقة عشان الزغطة» — المدة ساعة كاملة بعد الأكل عشان نمنع القيء والشرقة.", "id": "mx26"}, {"k": "mcq", "lec": "Chest physiotherapy", "lecAr": "العلاج الطبيعي للصدر", "page": "137-147", "q": "How frequently should a bedridden child be turned from side to side to promote lung expansion?", "ar": "كم مرة يُقلَّب الطفل الملازم للسرير من جانب لجانب لتشجيع توسع الرئة؟", "opts": ["Once per 12-hour shift", "Every 6 hours", "Every 30 minutes around the clock", "At a minimum of every 2 hours"], "ans": "D", "why": "الطفل الملازم للفراش يُقلَّب من جانب لآخر كل ساعتين على الأقل لتعزيز توسع الرئة ومنع الاحتقان.", "wrong": "«كل 30 دقيقة» — تقليب مفرط بيتعب الطفل؛ الحد الأدنى الموصى به كل ساعتين.", "id": "mx27"}, {"k": "mcq", "lec": "Immunizations", "lecAr": "التحصينات", "page": "153-166", "q": "Which vaccine is classified as a live (unattenuated) vaccine?", "ar": "أي لقاح يُصنَّف كلقاح حي غير مضعف؟", "opts": ["Smallpox vaccine", "Hepatitis B vaccine", "Inactivated polio (Salk) vaccine", "Oral polio (Sabin) vaccine"], "ans": "A", "why": "لقاح الجدري (Smallpox) هو اللقاح الحي غير المضعَّف، أما شلل الأطفال الفموي فمضعَّف والسالك والالتهاب الكبدي B فقتيلة.", "wrong": "«لقاح شلل الأطفال الفموي سابين» — ده حي موهّن (attenuated)؛ الحي غير الموهّن هو لقاح الجدري.", "id": "mx28"}, {"k": "mcq", "lec": "Immunizations", "lecAr": "التحصينات", "page": "153-166", "q": "What is the correct dose, route, and anatomical site for the birth dose of Hepatitis B vaccine in Egypt's schedule?", "ar": "ما الجرعة والطريق والموضع التشريحي الصحيح لجرعة الولادة من لقاح الالتهاب الكبدي B في جدول مصر؟", "opts": ["2 drops orally on the tongue", "0.5 ml intramuscularly in the right thigh", "0.05 ml intradermally in the left shoulder", "0.5 ml subcutaneously in the right upper arm"], "ans": "B", "why": "جرعة الولادة من الالتهاب الكبدي B هي 0.5 مل عضلياً في الفخذ الأيمن.", "wrong": "«0.05 مل داخل الأدمة في الكتف الشمال» — ده وصف BCG؛ التهاب الكبد B: 0.5 مل عضلي في الفخذ الأيمن.", "id": "mx29"}, {"k": "mcq", "lec": "Immunizations", "lecAr": "التحصينات", "page": "153-166", "q": "Which vaccine is specifically noted as the only vaccine that must NOT be administered to children with clinically apparent immune deficiency diseases?", "ar": "أي لقاح يُذكر تحديداً بأنه الوحيد الذي يجب ألا يُعطى للأطفال المصابين بأمراض نقص مناعة ظاهرة سريرياً؟", "opts": ["Salk (IPV) vaccine", "DPT vaccine", "Hepatitis B vaccine", "BCG vaccine"], "ans": "D", "why": "BCG هو اللقاح الوحيد الممنوع إعطاؤه للأطفال المصابين بأمراض نقص المناعة الظاهرة.", "wrong": "«لقاح التهاب الكبد B» — مقتول وآمن؛ اللي ممنوع في نقص المناعة الظاهر إكلينيكياً هو BCG لأنه حي.", "id": "mx30"}, {"k": "tf", "lec": "Physical examination", "lecAr": "الفحص الجسدي", "page": "قبل صفحة 5", "q": "Under Past Medical History, \"known allergies\" refers exclusively to drug allergies.", "ar": "تحت التاريخ المرضي السابق، تعني «الحساسية المعروفة» الحساسية للأدوية فقط.", "ans": "F", "why": "الحساسية في التاريخ المرضي تشمل كل أنواع الحساسية وليست الأدوية فقط.", "wrong": "لو قلت «صح» تبقى حصرت الحساسية في الأدوية بس؛ الكتاب بيقول «known allergies» بمعنى الحساسية لأي حاجة مش الأدوية فقط.", "id": "mx31"}, {"k": "tf", "lec": "Physical examination", "lecAr": "الفحص الجسدي", "page": "قبل صفحة 5", "q": "A bulging fontanel may indicate increased intracranial pressure or may occur during coughing, vomiting, and crying.", "ar": "اليافوخ البارز قد يدل على ارتفاع الضغط داخل الجمجمة أو قد يحدث أثناء الكحة والقيء والبكاء.", "ans": "T", "why": "انتفاخ اليافوخ قد يدل على ارتفاع الضغط داخل الجمجمة أو يحدث مع السعال والقيء والبكاء.", "wrong": "لو قلت «غلط» تبقى نسيت إن انتفاخ اليافوخ ممكن يكون طبيعي أثناء الكحة أو القيء أو العياط، ومش دايماً علامة ضغط.", "id": "mx32"}, {"k": "tf", "lec": "Growth measurements", "lecAr": "قياسات النمو", "page": "5-12", "q": "When measuring standing height, the child's line of vision should be parallel to the floor or ceiling.", "ar": "عند قياس القامة واقفاً، يجب أن يكون خط نظر الطفل موازياً للأرض أو للسقف.", "ans": "T", "why": "خط النظر يكون موازياً للأرض أو السقف أثناء قياس الطول واقفاً.", "wrong": "لو قلت «غلط» تبقى سبت قاعدة وضع الرأس: خط النظر لازم يكون موازي للأرض.", "id": "mx33"}, {"k": "tf", "lec": "Growth measurements", "lecAr": "قياسات النمو", "page": "5-12", "q": "Head circumference is measured just below the eyebrows and over the tip of the nose.", "ar": "يُقاس محيط الرأس أسفل الحواجب مباشرةً وفوق طرف الأنف.", "ans": "F", "why": "محيط الرأس يُقاس فوق الحاجبين بقليل وحول النتوء القذالي، وليس على طرف الأنف.", "wrong": "لو قلت «صح» تبقى حطيت الشريط في مكان غلط؛ محيط الرأس فوق الحواجب بقليل وحول صيوان الأذنين والنتوء القذالي.", "id": "mx34"}, {"k": "tf", "lec": "Growth measurements", "lecAr": "قياسات النمو", "page": "5-12", "q": "After age 2, chest circumference should always be larger than head circumference.", "ar": "بعد سنتين، يجب أن يكون محيط الصدر دائماً أكبر من محيط الرأس.", "ans": "T", "why": "بعد سنتين يصبح محيط الصدر أكبر من محيط الرأس.", "wrong": "لو قلت «غلط» تبقى عكست القاعدة بعد سنتين: الصدر بيبقى أكبر من الرأس.", "id": "mx35"}, {"k": "tf", "lec": "Vital signs", "lecAr": "العلامات الحيوية", "page": "13-21", "q": "An axillary temperature is measured by holding the child's arm firmly against their side for 5 minutes.", "ar": "تُقاس الحرارة بالإبط بتثبيت ذراع الطفل على جانبه خمس دقائق.", "ans": "T", "why": "الترمومتر الإبطي يُترك 5 دقائق مع ضم الذراع بقوة على الجانب.", "wrong": "لو قلت «غلط» تبقى سبت قاعدة المدة والوضعية: الإبط 5 دقائق والذراع ملزوقة في الجنب.", "id": "mx36"}, {"k": "tf", "lec": "Vital signs", "lecAr": "العلامات الحيوية", "page": "13-21", "q": "Respiratory rate should be counted for 30 seconds and multiplied by 2 in infants.", "ar": "يُعدّ معدل التنفس ٣٠ ثانية ويُضرب في ٢ عند الرضع.", "ans": "F", "why": "يُعد التنفس في الرضع دقيقة كاملة وليس 30 ثانية مضروبة في 2.", "wrong": "لو قلت «صح» تبقى هتقيس نص دقيقة؛ معدل التنفس في الرضع بيتعد دقيقة كاملة.", "id": "mx37"}, {"k": "tf", "lec": "Vital signs", "lecAr": "العلامات الحيوية", "page": "13-21", "q": "Before auscultating blood pressure, the nurse inflates the cuff until the brachial pulse disappears on the stethoscope.", "ar": "قبل سماع ضغط الدم، تنفخ الممرضة الكفة حتى يختفي النبض العضدي على السماعة.", "ans": "T", "why": "قبل السمع يُنفخ الكف حتى يختفي النبض العضدي على السماعة.", "wrong": "لو قلت «غلط» تبقى سبت خطوة تحديد أقصى ضغط: النفخ لحد اختفاء النبض العضدي بالسماعة.", "id": "mx38"}, {"k": "tf", "lec": "Baby bath & cord care", "lecAr": "حمام الرضيع ورعاية السرة", "page": "22-30", "q": "An infant's first bath should be delayed for at least 6 hours of age until vital signs and temperature stabilize.", "ar": "يجب تأجيل أول حمام للرضيع ست ساعات على الأقل بعد الولادة حتى تستقر العلامات الحيوية والحرارة.", "ans": "T", "why": "يُؤجل أول حمام للرضيع 6 ساعات على الأقل حتى تستقر العلامات الحيوية والحرارة.", "wrong": "لو قلت «غلط» تبقى حمّمت الوليد بدري قبل استقرار الحرارة والعلامات الحيوية.", "id": "mx39"}, {"k": "tf", "lec": "Baby bath & cord care", "lecAr": "حمام الرضيع ورعاية السرة", "page": "22-30", "q": "During an infant bath, each eye is wiped from the outer corner toward the inner corner using mild soap.", "ar": "أثناء حمام الرضيع، تُمسح كل عين من الطرف الخارجي نحو الداخلي بصابون لطيف.", "ans": "F", "why": "تُمسح كل عين من الداخل للخارج بالماء فقط دون صابون.", "wrong": "لو قلت «صح» تبقى عكست اتجاه تنظيف العين ومش لازم صابون؛ من الداخل للخارج وبماء بس.", "id": "mx40"}, {"k": "tf", "lec": "Baby bath & cord care", "lecAr": "حمام الرضيع ورعاية السرة", "page": "22-30", "q": "The purpose of umbilical cord care is to keep the cord clean and dry and to detect early signs of infection and hemorrhage.", "ar": "الغرض من رعاية الحبل السري هو الحفاظ عليه نظيفاً وجافاً والكشف المبكر عن علامات العدوى والنزف.", "ans": "T", "why": "الهدف من رعاية السرة الحفاظ عليها نظيفة وجافة والكشف المبكر عن العدوى والنزف.", "wrong": "لو قلت «غلط» تبقى نسيت الغرض الثاني؛ رعاية السرة بتهدف للنظافة والجفاف وللكشف المبكر عن العدوى والنزيف.", "id": "mx41"}, {"k": "tf", "lec": "Medications", "lecAr": "إعطاء الأدوية", "page": "31-61", "q": "When offering oral medication to a child, the nurse should ask, \"Do you want to take your medicine now?\" to promote autonomy.", "ar": "عند تقديم الدواء الفموي للطفل، تسأل الممرضة: «تحب تاخد دواءك دلوقتي؟» لتشجيع الاستقلالية.", "ans": "F", "why": "لا يُسأل الطفل إن كان يريد تناول الدواء، بل يُعطى بأسلوب لطيف وحازم.", "wrong": "لو قلت «صح» تبقى بتفتح باب الرفض؛ الأسلوب الصح لطيف وحازم من غير سؤال «عايز تاخد الدوا؟».", "id": "mx42"}, {"k": "tf", "lec": "Medications", "lecAr": "إعطاء الأدوية", "page": "31-61", "q": "For a subcutaneous injection, the needle is inserted at a 45-degree angle.", "ar": "في الحقن تحت الجلد، تُدخل الإبرة بزاوية ٤٥ درجة.", "ans": "T", "why": "الحقن تحت الجلد بزاوية 45 درجة.", "wrong": "لو قلت «غلط» تبقى خلطت الزوايا؛ تحت الجلد 45 درجة، والـ90 للعضلي والـ10-15 لداخل الأدمة.", "id": "mx43"}, {"k": "tf", "lec": "Medications", "lecAr": "إعطاء الأدوية", "page": "31-61", "q": "After opening an ampoule, the nurse must be careful not to touch the edge of the glass with the needle when withdrawing medication.", "ar": "بعد فتح الأمبولة، يجب الحذر من ملامسة حافة الزجاج بالإبرة أثناء سحب الدواء.", "ans": "T", "why": "بعد فتح الأمبولة يجب الحذر من لمس حافة الزجاج بالإبرة عند سحب الدواء.", "wrong": "لو قلت «غلط» تبقى نسيت قاعدة الأمبول: الإبرة ما تلمسش حافة الزجاج عشان ما تتقطعش.", "id": "mx44"}, {"k": "tf", "lec": "Formula feeding", "lecAr": "التغذية باللبن الصناعي", "page": "62-66", "q": "Before feeding formula to an infant, the nurse may test the milk temperature by putting the nipple to their own mouth.", "ar": "قبل إرضاع الرضيع اللبن الصناعي، يمكن للممرضة اختبار حرارة اللبن بوضع الحلمة في فمها.", "ans": "F", "why": "تُختبر حرارة اللبن على السطح الداخلي للرسغ وليس بفم الشخص.", "wrong": "لو قلت «صح» تبقى بتذوق من الحلمة وده غير آمن؛ الاختبار بنقط على الوجه الداخلي للرسغ.", "id": "mx45"}, {"k": "tf", "lec": "Formula feeding", "lecAr": "التغذية باللبن الصناعي", "page": "62-66", "q": "After formula feeding, the infant should be placed in the crib on the right side (or with head elevated 20 cm).", "ar": "بعد الرضاعة باللبن الصناعي، يُوضع الرضيع في السرير على الجانب الأيمن أو برفع الرأس ٢٠ سم.", "ans": "T", "why": "بعد الرضعة يُوضع الرضيع على الجانب الأيمن أو برفع الرأس 20 سم.", "wrong": "لو قلت «غلط» تبقى نسيت وضعية ما بعد الرضعة: على الجانب الأيمن أو الرأس مرفوع 20 سم.", "id": "mx46"}, {"k": "tf", "lec": "Gavage feeding", "lecAr": "التغذية بالأنبوبة", "page": "67-77", "q": "If the patient begins gasping or coughing during NG tube insertion, the nurse should advance the tube faster to pass the larynx.", "ar": "إذا بدأ المريض الشهق أو الكحة أثناء إدخال الأنبوبة، تدفع الممرضة الأنبوبة بسرعة أكبر لتجاوز الحنجرة.", "ans": "F", "why": "عند الشهق أو السعال يجب التوقف وسحب الأنبوب فوراً وليس الدفع بسرعة.", "wrong": "لو قلت «صح» تبقى خطر؛ اللهاث والكحة علامة إن الأنبوبة في المجرى الغلط، ولازم تسحب فوراً.", "id": "mx47"}, {"k": "tf", "lec": "Gavage feeding", "lecAr": "التغذية بالأنبوبة", "page": "67-77", "q": "Taping an NG tube to the forehead can injure the infant's nostril.", "ar": "تثبيت أنبوبة الأنف المعدية على الجبهة قد يؤذي فتحة أنف الرضيع.", "ans": "T", "why": "تثبيت الأنبوبة على الجبهة قد يؤذي فتحة الأنف.", "wrong": "لو قلت «غلط» تبقى نسيت إن اللصق على الجبهة بيشد الأنبوبة ويأذي فتحة الأنف، عشان كده بتتلزق على الخد.", "id": "mx48"}, {"k": "tf", "lec": "Gavage feeding", "lecAr": "التغذية بالأنبوبة", "page": "67-77", "q": "Raising the syringe barrel increases the gravity flow rate during gavage feeding, while lowering it slows the rate.", "ar": "رفع مكبس الحقنة يزيد سرعة التدفق بالجاذبية أثناء التغذية بالأنبوبة، وخفضه يقلل السرعة.", "ans": "T", "why": "رفع حقنة التغذية يزيد سرعة التدفق بالجاذبية وخفضها يبطئه.", "wrong": "لو قلت «غلط» تبقى عكست قاعدة الجاذبية: رفع السرنجة بيزوّد السرعة وخفضها بيقللها.", "id": "mx49"}, {"k": "tf", "lec": "Oxygen therapy", "lecAr": "العلاج بالأكسجين", "page": "116-124", "q": "FiO2 stands for the partial pressure of carbon dioxide in arterial blood.", "ar": "تعني FiO2 الضغط الجزئي لثاني أكسيد الكربون في الدم الشرياني.", "ans": "F", "why": "FiO2 هو نسبة الأكسجين المستنشق وليس ضغط ثاني أكسيد الكربون.", "wrong": "لو قلت «صح» تبقى خلطت بين FiO2 وPaCO2؛ FiO2 هي نسبة الأكسجين في الهوا المستنشق.", "id": "mx50"}, {"k": "tf", "lec": "Oxygen therapy", "lecAr": "العلاج بالأكسجين", "page": "116-124", "q": "When using a simple oxygen mask, the flow rate must be 5 L/min or higher to prevent rebreathing of exhaled gases.", "ar": "عند استخدام القناع البسيط، يجب أن يكون التدفق ٥ لتر/دقيقة أو أكثر لمنع إعادة استنشاق الغازات الزفيرية.", "ans": "T", "why": "معدل تدفق القناع البسيط 5 لتر/دقيقة أو أكثر لمنع إعادة استنشاق الغازات.", "wrong": "لو قلت «غلط» تبقى نسيت قاعدة الـ5 لتر لمنع إعادة استنشاق الغازات الزفيرية.", "id": "mx51"}, {"k": "tf", "lec": "Oxygen therapy", "lecAr": "العلاج بالأكسجين", "page": "116-124", "q": "Retrolental fibroplasia is a potential ocular complication of oxygen therapy in neonates.", "ar": "التليف خلف العدسة من المضاعفات المحتملة على عين الوليد في العلاج بالأكسجين.", "ans": "T", "why": "التليف خلف العدسة من مضاعفات الأكسجين العينية في الوليد.", "wrong": "لو قلت «غلط» تبقى نسيت أخطر مضاعفة عينية للأكسجين في المواليد: التليف خلف العدسة.", "id": "mx52"}, {"k": "tf", "lec": "Suctioning", "lecAr": "الشفط", "page": "125-136", "q": "Using a fat-soluble lubricant on a suction catheter is safe and prevents mucosal drying.", "ar": "استخدام مزلق يذوب في الدهون على قسطرة الشفط آمن ويمنع جفاف الغشاء المخاطي.", "ans": "F", "why": "المزلق الدهني ممنوع في الشفط لخطورة التهاب الرئة الدهني.", "wrong": "لو قلت «صح» تبقى بتستخدم مادة دهنية ممكن تعمل التهاب رئوي دهني؛ المزلق ماء أو محلول ملحي.", "id": "mx53"}, {"k": "tf", "lec": "Suctioning", "lecAr": "الشفط", "page": "125-136", "q": "During endotracheal suctioning, the nurse wears sterile gloves on the dominant hand and disposable gloves on the non-dominant hand.", "ar": "أثناء شفط الرغامى، تلبس الممرضة قفازاً معقماً في اليد المسيطرة وقفازاً عادياً في اليد الأخرى.", "ans": "T", "why": "قفاز معقم لليد المسيطرة وقفاز عادي لليد الأخرى في الشفط الرغامي.", "wrong": "لو قلت «غلط» تبقى نسيت قاعدة التعقيم: معقم لليد المسيطرة وعادي لغير المسيطرة.", "id": "mx54"}, {"k": "tf", "lec": "Suctioning", "lecAr": "الشفط", "page": "125-136", "q": "Routine normal saline instillation into the endotracheal tube is recommended before every suction pass.", "ar": "يُنصح بإدخال محلول ملحي طبيعي روتينياً في أنبوبة الرغامى قبل كل محاولة شفط.", "ans": "F", "why": "لا يُوصى بإدخال المحلول الملحي روتينياً قبل كل محاولة شفط.", "wrong": "لو قلت «صح» تبقى بتضيف إجراء غير موصى به؛ حقن المحلول الروتيني ممنوع لأنه بيزود المضاعفات.", "id": "mx55"}, {"k": "tf", "lec": "Chest physiotherapy", "lecAr": "العلاج الطبيعي للصدر", "page": "137-147", "q": "Postural drainage uses the force of gravity to move secretions from central airways into smaller peripheral airways.", "ar": "التصريف الوضعي يستخدم قوة الجاذبية لنقل الإفرازات من المجاري الهوائية المركزية إلى المجاري الطرفية الأصغر.", "ans": "F", "why": "التصريف الوضعي ينقل الإفرازات من الممرات الصغيرة إلى الممرات المركزية وليس العكس.", "wrong": "لو قلت «صح» تبقى عكست الاتجاه؛ التصريف الوضعي بينقل الإفرازات من الشعب الصغيرة للكبيرة مش العكس.", "id": "mx56"}, {"k": "tf", "lec": "Chest physiotherapy", "lecAr": "العلاج الطبيعي للصدر", "page": "137-147", "q": "Acute asthma, tuberculosis, and increased intracranial pressure are contraindications to chest physiotherapy.", "ar": "الربو الحاد والسل وارتفاع الضغط داخل الجمجمة من موانع العلاج الطبيعي للصدر.", "ans": "T", "why": "الحالات دي بتزود خطر نقص الأكسجين أو النزف مع تغيير الوضع والإيقاع، فبتتأجل لحد ما تستقر.", "wrong": "لو قلت «غلط» تبقى فاتك الموانع: الربو الحاد والسل وارتفاع الضغط داخل الجمجمة موانع للعلاج الطبيعي للصدر.", "id": "mx57"}, {"k": "tf", "lec": "Immunizations", "lecAr": "التحصينات", "page": "153-166", "q": "The Pertussis vaccine is a live attenuated vaccine, whereas the BCG vaccine is a killed vaccine.", "ar": "لقاح السعال الديكي حي مضعف، بينما لقاح BCG ميت.", "ans": "F", "why": "العكس: لقاح السعال الديكي مقتول وBCG حي مضعف.", "wrong": "لو قلت «صح» تبقى عكست التصنيف؛ السعال الديكي مقتول وBCG حي موهّن.", "id": "mx58"}, {"k": "tf", "lec": "Immunizations", "lecAr": "التحصينات", "page": "153-166", "q": "After BCG vaccination, a small red spot appears at 2-4 weeks, converts into an ulcer, and heals spontaneously after 6 weeks.", "ar": "بعد تطعيم BCG، تظهر نقطة حمراء صغيرة عند أسبوعين إلى أربعة أسابيع، تتحول إلى قرحة وتُشفى تلقائياً بعد ستة أسابيع.", "ans": "T", "why": "بعد BCG تظهر بقعة حمراء في 2-4 أسابيع تتحول لقرحة وتشفى بعد 6 أسابيع.", "wrong": "لو قلت «غلط» تبقى فاتك التسلسل الطبيعي لتفاعل BCG: بقعة حمراء في 2-4 أسابيع ثم تقرح ثم التئام في 6 أسابيع.", "id": "mx59"}, {"k": "tf", "lec": "Immunizations", "lecAr": "التحصينات", "page": "153-166", "q": "If no scar is present 3 months after BCG vaccination, the vaccination must be repeated.", "ar": "إذا لم يوجد أثر بعد ثلاثة أشهر من تطعيم BCG، يجب إعادة التطعيم.", "ans": "T", "why": "إذا لم تظهر ندبة بعد 3 أشهر من BCG تُعاد الجرعة.", "wrong": "لو قلت «غلط» تبقى سبت قاعدة الأثر: مفيش أثر بعد 3 شهور معناه إعادة التطعيم.", "id": "mx60"}, {"k": "mat", "lec": "Growth measurements", "lecAr": "قياسات النمو", "page": "5-12", "q": "Growth Measurement & Vital Signs", "instr": "Match each clinical measurement or milestone in Column A with its correct standard value or technique in Column B.", "colA": ["Normal newborn head circumference", "Normal newborn chest circumference", "Head vs. chest circumference (6-24 months)", "Apical pulse age group", "Tympanic temperature rule"], "colB": ["30.5-33 cm", "33-35 cm", "Head and chest circumferences should be equal", "Children <3 years", "Take 3 readings and record the highest", "Children >3 years; hold for 5 minutes"], "ans": ["B", "A", "C", "D", "E"], "why": "القيم المعيارية في الكتاب: محيط الرأس 33-35 سم والصدر 30.5-33 سم، والتعادل بين 6 و24 شهر، والنبض القمي أقل من 3 سنين، وحرارة الأذن 3 قراءات للصغير وسحب الصيوان للأكبر.", "wrong": "", "ar": "قياسات النمو والعلامات الحيوية", "id": "mx61"}, {"k": "mat", "lec": "Immunizations", "lecAr": "التحصينات", "page": "153-166", "q": "Immunization", "instr": "Match each vaccine in Column A with its correct type, route, or key nursing rule in Column B.", "colA": ["BCG", "Sabin (OPV)", "Salk (IPV)", "DPT", "MMR"], "colB": ["Killed IM polio vaccine given at 4 months", "Live attenuated ID vaccine; apply dry gauze to ulcer", "Live attenuated oral drops; produces local intestinal immunity", "Switch to DT if convulsions or shock occur within 3 days", "Subcutaneous vaccine at 12 & 18 months; contraindicated in seizure history", "Must be stored frozen at -20 degrees C at all times"], "ans": ["B", "C", "A", "D", "E"], "why": "BCG حي داخل الأدمة، وسابين حي فموي بيدي مناعة معوية، وسالك مقتول عضلي في الشهر الرابع، والثلاثي البكتيري بيتحول لـDT لو حصل تشنج أو صدمة، وMMR تحت الجلد في 12 و18 شهر وممنوع مع تاريخ تشنجات.", "wrong": "", "ar": "التحصين", "id": "mx62"}];
+const AYAT = [{"t":"\u0648\u064e\u0642\u064f\u0644 \u0631\u064e\u0651\u0628\u0650\u0651 \u0632\u0650\u062f\u0652\u0646\u0650\u064a \u0639\u0650\u0644\u0652\u0645\u064b\u0627","c":"\u0633\u0648\u0631\u0629 \u0637\u0647 \u00b7 \u0627\u0644\u0622\u064a\u0629 \u0661\u0661\u0664"},{"t":"\u064a\u064e\u0631\u0652\u0641\u064e\u0639\u0650 \u0627\u0644\u0644\u064e\u0651\u0647\u064f \u0627\u0644\u064e\u0651\u0630\u0650\u064a\u0646\u064e \u0622\u0645\u064e\u0646\u064f\u0648\u0627 \u0645\u0650\u0646\u0643\u064f\u0645\u0652 \u0648\u064e\u0627\u0644\u064e\u0651\u0630\u0650\u064a\u0646\u064e \u0623\u064f\u0648\u062a\u064f\u0648\u0627 \u0627\u0644\u0652\u0639\u0650\u0644\u0652\u0645\u064e \u062f\u064e\u0631\u064e\u062c\u064e\u0627\u062a\u064d","c":"\u0633\u0648\u0631\u0629 \u0627\u0644\u0645\u062c\u0627\u062f\u0644\u0629 \u00b7 \u0627\u0644\u0622\u064a\u0629 \u0661\u0661"},{"t":"\u0641\u064e\u0625\u0650\u0646\u064e\u0651 \u0645\u064e\u0639\u064e \u0627\u0644\u0652\u0639\u064f\u0633\u0652\u0631\u0650 \u064a\u064f\u0633\u0652\u0631\u064b\u0627 \u06de \u0625\u0650\u0646\u064e\u0651 \u0645\u064e\u0639\u064e \u0627\u0644\u0652\u0639\u064f\u0633\u0652\u0631\u0650 \u064a\u064f\u0633\u0652\u0631\u064b\u0627","c":"\u0633\u0648\u0631\u0629 \u0627\u0644\u0634\u0631\u062d \u00b7 \u0627\u0644\u0622\u064a\u062a\u0627\u0646 \u0665-\u0666"},{"t":"\u0648\u064e\u0645\u064e\u0646 \u064a\u064e\u062a\u064e\u0651\u0642\u0650 \u0627\u0644\u0644\u064e\u0651\u0647\u064e \u064a\u064e\u062c\u0652\u0639\u064e\u0644 \u0644\u064e\u0651\u0647\u064f \u0645\u064e\u062e\u0652\u0631\u064e\u062c\u064b\u0627","c":"\u0633\u0648\u0631\u0629 \u0627\u0644\u0637\u0644\u0627\u0642 \u00b7 \u0627\u0644\u0622\u064a\u062a\u0627\u0646 \u0662-\u0663"}];
+const LS = 'amour.mock.v1';
+const el = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const LABELS = ['A','B','C','D','E','F'];
+const KINDNAME = {mcq:'Multiple choice', tf:'True / false', mat:'Matching'};
+
+let store = {};
+try { store = JSON.parse(localStorage.getItem(LS) || '{}') || {}; } catch(e){ store = {}; }
+function save(){ try { localStorage.setItem(LS, JSON.stringify(store)); } catch(e){} }
+
+let S = {mode:'full', queue:[], idx:0, picks:{}, done:false, startedAt:0, timerId:0, arOn:false};
+
+function toast(msg){ const t=el('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove('show'),1800); }
+function show(id){ ['screen-intro','screen-exam','screen-result'].forEach(s=>el(s).classList.toggle('hidden', s!==id)); window.scrollTo(0,0); }
+
+function bestLine(){
+  const b = store.best;
+  el('bestLine').textContent = b ? ('أفضل نتيجة لحد دلوقتي: ' + b.pct + '% · ' + b.date) : '';
+  const w = (store.wrong||[]).length;
+  el('btnRetryWrong').classList.toggle('hidden', !w);
+  if(w) el('btnRetryWrong').textContent = 'حل الأسئلة اللي غلطت فيها (' + w + ')';
+}
+
+function startTimer(){
+  S.startedAt = Date.now();
+  clearInterval(S.timerId);
+  const tick = ()=>{
+    const s = Math.floor((Date.now()-S.startedAt)/1000);
+    el('timer').textContent = String(Math.floor(s/60)).padStart(2,'0') + ':' + String(s%60).padStart(2,'0');
+  };
+  tick(); S.timerId = setInterval(tick, 1000);
+}
+function elapsedText(){
+  const s = Math.floor((Date.now()-S.startedAt)/1000);
+  return Math.floor(s/60) + ' د ' + (s%60) + ' ث';
+}
+
+function start(mode){
+  S.mode = mode;
+  S.queue = EX.map((_,i)=>i);
+  if(mode==='retry') S.queue = (store.wrong||[]).map(id=>EX.findIndex(x=>x.id===id)).filter(i=>i>=0);
+  if(!S.queue.length){ toast('مفيش أسئلة غلط محفوظة'); return; }
+  S.idx = 0; S.picks = {}; S.done=false; S.arOn=false;
+  show('screen-exam'); startTimer(); renderQ();
+}
+
+function renderQ(){
+  const gi = S.queue[S.idx], q = EX[gi];
+  const total = S.queue.length;
+  el('qMeta').textContent = 'Question ' + (S.idx+1) + ' / ' + total + ' · ' + KINDNAME[q.k];
+  el('pbar').style.width = (S.idx/total*100).toFixed(1) + '%';
+  const picked = S.picks[gi];
+  const answered = picked !== undefined;
+  let h = '<div class="card">';
+  h += '<div class="qhead"><span class="n">' + (S.idx+1) + '</span><span class="chip">' + KINDNAME[q.k] + '</span><span class="lectag">' + esc(q.lec) + (q.page?(' · pp. ' + esc(q.page)):'') + '</span></div>';
+  h += '<p class="qtext">' + esc(q.q) + '</p>';
+  if(q.k==='mat') h += '<p class="meta" style="color:var(--muted);font-size:14px;margin:-6px 0 10px">' + esc(q.instr) + '</p>';
+  if(S.arOn) h += '<div class="arline">' + esc(q.ar) + '</div>';
+
+  if(q.k==='mcq'){
+    q.opts.forEach((o,i)=>{
+      const L = LABELS[i];
+      let st = '';
+      if(answered){ if(L===q.ans) st='ok'; else if(L===picked) st='bad'; }
+      h += '<button class="opt" data-l="' + L + '" data-state="' + st + '"' + (answered?' disabled':'') + '><span class="l">' + L + '</span><span>' + esc(o) + '</span></button>';
+    });
+  } else if(q.k==='tf'){
+    [['T','True'],['F','False']].forEach(([L,txt])=>{
+      let st='';
+      if(answered){ if(L===q.ans) st='ok'; else if(L===picked) st='bad'; }
+      h += '<button class="opt" data-l="' + L + '" data-state="' + st + '"' + (answered?' disabled':'') + '><span class="l">' + L + '</span><span>' + txt + '</span></button>';
+    });
+  } else if(q.k==='mat'){
+    h += '<table class="match"><tr><th style="width:46%">Column A</th><th>Column B</th></tr>';
+    q.colA.forEach((a,i)=>{
+      const p = picked ? picked[i] : '';
+      const res = answered ? (p===q.ans[i] ? 'ok' : 'bad') : '';
+      h += '<tr data-res="' + res + '"><td>' + esc(a) + '</td><td class="sel"><select data-i="' + i + '"' + (answered?' disabled':'') + '>';
+      h += '<option value="">—</option>';
+      q.colB.forEach((b,j)=>{
+        const L=LABELS[j];
+        h += '<option value="' + L + '"' + (p===L?' selected':'') + '>' + L + '. ' + esc(b) + '</option>';
+      });
+      h += '</select></td></tr>';
+    });
+    h += '</table>';
+    if(!answered) h += '<div class="row"><button class="btn" id="btnCheckMatch">تحقق من التوصيل</button></div>';
+  }
+
+  if(answered){
+    h += '<div class="answerline">';
+    if(q.k==='mat'){
+      const right = picked.filter((p,i)=>p===q.ans[i]).length;
+      h += 'Correct answers: ' + q.ans.join(' · ') + ' <span class="' + (right===q.colA.length?'ok':'bad') + '">(' + right + '/' + q.colA.length + ')</span>';
+    } else if(q.k==='tf'){
+      h += 'Answer: <span class="' + (picked===q.ans?'ok':'bad') + '">' + (q.ans==='T'?'True':'False') + '</span>';
+    } else {
+      h += 'Answer: <span class="' + (picked===q.ans?'ok':'bad') + '">' + q.ans + '. ' + esc(q.opts[LABELS.indexOf(q.ans)]) + '</span>';
+    }
+    h += '</div>';
+    h += '<div class="explain">';
+    h += '<span class="lab">ليه دي صح</span>' + esc(q.why);
+    if(q.wrong) h += '<div style="margin-top:8px"><span class="lab w">أهم خيار غلط</span>' + esc(q.wrong) + '</div>';
+    h += '<div style="margin-top:8px"><span class="lab b">ارجع للكتاب</span>' + esc(q.lecAr) + (q.page?(' · صفحة ' + esc(q.page)):'') + '</div>';
+    h += '</div>';
+  }
+
+  h += '<div class="row">';
+  if(S.idx>0) h += '<button class="btn ghost" id="btnPrev">← Previous</button>';
+  if(answered){
+    if(S.idx < total-1) h += '<button class="btn" id="btnNext">Next question →</button>';
+    else h += '<button class="btn" id="btnFinish">خلصت · شوف النتيجة</button>';
+  }
+  h += '<button class="arabtn" id="btnAr" aria-pressed="' + (S.arOn?'true':'false') + '" title="ترجمة السؤال للعربي">ع</button>';
+  h += '</div></div>';
+  el('qHost').innerHTML = h;
+
+  el('qHost').querySelectorAll('.opt').forEach(b=>{
+    b.onclick = ()=>{ if(S.picks[gi]!==undefined) return; S.picks[gi] = b.dataset.l; renderQ(); };
+  });
+  const check = el('btnCheckMatch');
+  if(check) check.onclick = ()=>{
+    const vals = Array.from(el('qHost').querySelectorAll('select')).map(s=>s.value);
+    if(vals.some(v=>!v)){ toast('وصّل كل العناصر الأول'); return; }
+    S.picks[gi] = vals; renderQ();
+  };
+  if(el('btnAr')) el('btnAr').onclick = ()=>{ S.arOn = !S.arOn; renderQ(); };
+  if(el('btnPrev')) el('btnPrev').onclick = ()=>{ S.idx--; renderQ(); };
+  if(el('btnNext')) el('btnNext').onclick = ()=>{ S.idx++; renderQ(); };
+  if(el('btnFinish')) el('btnFinish').onclick = finish;
+}
+
+function isRight(q, p){
+  if(p===undefined) return false;
+  if(q.k==='mat') return p.length===q.ans.length && p.every((v,i)=>v===q.ans[i]);
+  return p===q.ans;
+}
+function ansText(q){
+  if(q.k==='mat') return q.ans.join(' · ');
+  if(q.k==='tf') return q.ans==='T' ? 'True' : 'False';
+  return q.ans + '. ' + q.opts[LABELS.indexOf(q.ans)];
+}
+
+function finish(){
+  clearInterval(S.timerId);
+  const total = S.queue.length;
+  let right = 0;
+  const wrongIds = [];
+  const brk = {mcq:[0,0], tf:[0,0], mat:[0,0]};
+  S.queue.forEach(gi=>{
+    const q = EX[gi];
+    brk[q.k][1]++;
+    if(isRight(q, S.picks[gi])){ right++; brk[q.k][0]++; } else { wrongIds.push(q.id); }
+  });
+  const pct = Math.round(right/total*100);
+  el('scoreBig').textContent = pct + '%';
+  el('scoreSub').textContent = right + ' / ' + total + ' صح · الوقت ' + elapsedText();
+  el('breakdown').innerHTML = '<span>MCQ ' + brk.mcq[0] + '/' + brk.mcq[1] + '</span><span>True / false ' + brk.tf[0] + '/' + brk.tf[1] + '</span><span>Matching ' + brk.mat[0] + '/' + brk.mat[1] + '</span>';
+  const prevBest = (store.best && store.best.pct) || 0;
+  if(pct >= prevBest) store.best = {pct: pct, date: new Date().toLocaleDateString('en-GB')};
+  store.wrong = (store.wrong||[]).filter(id=>!wrongIds.includes(id)).concat(wrongIds);
+  save();
+  const a = AYAT[Math.floor(Math.random()*AYAT.length)];
+  el('ayahText').textContent = a.t; el('ayahCite').textContent = a.c;
+  el('ayahCard').classList.remove('hidden');
+  const wl = el('wrongList'); wl.innerHTML='';
+  if(!wrongIds.length){
+    wl.innerHTML = '<div class="wrongitem" dir="rtl"><b style="color:var(--ok)">كله صح، ربنا يوفقك في الامتحان</b></div>';
+  } else {
+    const h = document.createElement('h2'); h.textContent = 'الأسئلة اللي غلطت فيها (' + wrongIds.length + ')'; wl.appendChild(h);
+    S.queue.forEach((gi,pos)=>{
+      const q = EX[gi];
+      if(isRight(q, S.picks[gi])) return;
+      const div = document.createElement('div'); div.className='wrongitem';
+      div.innerHTML = '<div class="qq">Q' + (pos+1) + ' · ' + esc(q.q) + '</div><div class="aa">' + esc(ansText(q)) + '</div><div class="pp">' + esc(q.lec) + (q.page?(' · pp. ' + esc(q.page)):'') + '</div>';
+      wl.appendChild(div);
+    });
+  }
+  el('btnRetry').classList.toggle('hidden', !wrongIds.length);
+  show('screen-result');
+  bestLine();
+}
+
+el('btnStart').onclick = ()=> start('full');
+el('btnRetryWrong').onclick = ()=> start('retry');
+el('btnAgain').onclick = ()=> start('full');
+el('btnRetry').onclick = ()=> start('retry');
+el('btnQuit').onclick = ()=>{ clearInterval(S.timerId); show('screen-intro'); bestLine(); };
+el('btnTheme').onclick = ()=>{
+  const d = document.documentElement.getAttribute('data-theme')==='dark';
+  document.documentElement.setAttribute('data-theme', d?'light':'dark');
+  el('btnTheme').setAttribute('aria-pressed', d?'false':'true');
+};
+try { if(window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches){ document.documentElement.setAttribute('data-theme','dark'); el('btnTheme').setAttribute('aria-pressed','true'); } } catch(e){}
+bestLine();
+</script>
+</body>
+</html>
