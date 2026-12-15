@@ -12,7 +12,7 @@
    "num": 1,
    "q": "A high-risk neonate is defined as:",
    "opts": [
-    "Any baby born by cesarean section",
+    "Any baby born by cesarean section after a prolonged second stage of labor",
     "Any baby exposed to a condition that endangers the survival rate",
     "Any baby weighing less than 4 kg",
     "Any baby admitted to a nursery"
@@ -29,7 +29,7 @@
    "num": 2,
    "q": "Which maternal condition is listed as a cause of high-risk pregnancy?",
    "opts": [
-    "Exclusive breastfeeding",
+    "Exclusive breastfeeding during the first six months of life",
     "Maternal age of 25 years",
     "Normal vaginal delivery",
     "Toxemias and placental insufficiency"
@@ -47,7 +47,7 @@
    "q": "Premature rupture of membranes, obstructed labor and cesarean section are examples of:",
    "opts": [
     "Complications of labor leading to a high-risk neonate",
-    "Maternal medical illnesses",
+    "Maternal medical illnesses such as diabetes and heart disease",
     "Neonatal factors",
     "Congenital anomalies"
    ],
@@ -80,7 +80,7 @@
    "num": 5,
    "q": "An infant born before completion of 37 weeks of gestation, regardless of birth weight, is called:",
    "opts": [
-    "Small for gestational age",
+    "Small for gestational age with a birth weight below the tenth centile",
     "Post-term infant",
     "Full-term infant",
     "Preterm (premature) infant"
@@ -97,7 +97,7 @@
    "num": 6,
    "q": "Which of the following is one of the common neonatal respiratory disorders?",
    "opts": [
-    "Meconium aspiration syndrome",
+    "Meconium aspiration syndrome with respiratory distress after birth",
     "Necrotizing enterocolitis",
     "Pyloric stenosis",
     "Kernicterus"
@@ -117,7 +117,7 @@
     "Meconium in the airways",
     "Excess surfactant production",
     "A low level or absence of surfactant",
-    "An immature respiratory center only"
+    "An immature respiratory center that causes periodic breathing only"
    ],
    "ans": "C",
    "why": "الـ RDS (المعروفة أيضًا بمرض الغشاء الهياليني HMD) سببها نقص أو غياب مادة السرفكتانت المسؤولة عن خفض التوتر السطحي والحفاظ على انتفاخ الحويصلات.",
@@ -131,7 +131,7 @@
    "num": 8,
    "q": "In grade II respiratory distress of the newborn you expect:",
    "opts": [
-    "Central cyanosis and disturbed consciousness",
+    "Central cyanosis with disturbed consciousness and poor perfusion",
     "Nasal flaring plus intercostal and substernal retractions",
     "Expiratory grunting alone",
     "No signs at all"
@@ -168,7 +168,7 @@
     "Room air only",
     "100% cold oxygen by mask",
     "30 to 40% heated and humidified oxygen by head box",
-    "Oxygen only after surfactant fails"
+    "Oxygen only after surfactant replacement therapy has failed"
    ],
    "ans": "C",
    "why": "بيتعطى أكسجين مُدفأ ومرطّب بنسبة 30–40% عن طريق صندوق الرأس (head box)، ومعاه دعم حراري وتغذية وريدية، والعلاج النوعي استبدال السرفكتانت عن طريق الأنبوبة الرغامية.",
@@ -182,7 +182,7 @@
    "num": 11,
    "q": "Surfactant replacement therapy in RDS is given:",
    "opts": [
-    "By intramuscular injection",
+    "By intramuscular injection into the thigh after birth",
     "Orally with feeds",
     "Subcutaneously",
     "Through an endotracheal tube"
@@ -233,7 +233,7 @@
    "num": 14,
    "q": "Unconjugated (indirect) bilirubin is:",
    "opts": [
-    "Water soluble and easily excreted",
+    "Water soluble and easily excreted in the urine without treatment",
     "Fat soluble and potentially more toxic",
     "Excreted directly in urine",
     "Always harmless"
@@ -250,7 +250,7 @@
    "num": 15,
    "q": "Physiological jaundice in a healthy full-term infant appears at day 2-3 and usually disappears by:",
    "opts": [
-    "2 months",
+    "By the end of the second month of life",
     "24 hours",
     "4 weeks",
     "6 to 8 days, possibly up to 14 days"
@@ -284,7 +284,7 @@
    "num": 17,
    "q": "Which finding suggests pathological rather than physiological jaundice?",
    "opts": [
-    "Jaundice on the third day with a good suck",
+    "Jaundice on the third day with a good suck and normal stool color",
     "Jaundice appearing within the first 24 hours of life",
     "Bilirubin rising less than 5 mg/dl per day",
     "Jaundice that fades by the seventh day"
@@ -318,7 +318,7 @@
    "num": 19,
    "q": "Breast milk associated jaundice is characterized by:",
    "opts": [
-    "Immediate need for exchange transfusion",
+    "Immediate need for exchange transfusion because of the high bilirubin",
     "Severe dehydration with poor feeding",
     "Appearance within the first 24 hours",
     "No dehydration and a bilirubin that continues to rise after day 4"
@@ -335,7 +335,7 @@
    "num": 20,
    "q": "The only definitive diagnostic test for breast milk jaundice is:",
    "opts": [
-    "An abdominal ultrasound",
+    "An abdominal ultrasound to exclude biliary atresia in the neonate",
     "A blood culture",
     "A rapid fall in serum bilirubin within 48 hours of stopping breast milk",
     "A liver biopsy"
@@ -370,7 +370,7 @@
    "q": "In stage II of kernicterus you expect:",
    "opts": [
     "Long-term deafness only",
-    "Poor Moro reflex and lethargy only",
+    "Poor Moro reflex, vomiting and lethargy without any spasticity",
     "Complete disappearance of all signs",
     "Spasticity, seizures and fever with high mortality"
    ],
