@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amour · Pediatric Theory Nursing</title>
+<style>
+:root{
+  --bg:#f6f5f1; --card:#ffffff; --ink:#17201c; --muted:#6b7a72; --line:#e3e1da;
+  --brand:#1f4d3d; --brand-2:#2f6b53; --ok:#1f6b45; --ok-bg:#e7f2ea; --bad:#a4322a; --bad-bg:#fbeceb;
+  --warn:#b45309; --chip:#efeee8; --shadow:0 1px 2px rgba(20,30,25,.06),0 8px 24px rgba(20,30,25,.05);
+}
+html[data-theme="dark"]{
+  --bg:#101614; --card:#17201d; --ink:#e8eee9; --muted:#93a39a; --line:#26332d;
+  --brand:#7fb59a; --brand-2:#5d9b7e; --ok:#8fd6ae; --ok-bg:#17301f; --bad:#f0a49e; --bad-bg:#33191a;
+  --warn:#e0a15a; --chip:#22302a; --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Naskh Arabic","Segoe UI Arabic",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:18px 16px 96px}
+header.top{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.brand{font-weight:800;letter-spacing:-.4px;font-size:22px}
+.brand span{color:var(--brand)}
+.sub{color:var(--muted);font-size:13px;margin:0 0 18px}
+.iconbtn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 10px;font-size:15px;cursor:pointer;line-height:1}
+.iconbtn[aria-pressed="true"]{border-color:var(--brand);color:var(--brand)}
+.spacer{flex:1}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:22px 0 10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:430px){.grid{grid-template-columns:1fr}}
+.mode{display:flex;flex-direction:column;gap:3px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;cursor:pointer;box-shadow:var(--shadow);color:var(--ink)}
+.mode b{font-size:15px}
+.mode small{color:var(--muted);font-size:12.5px;line-height:1.35}
+.mode:hover{border-color:var(--brand)}
+.lec{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;margin-bottom:8px;color:var(--ink);box-shadow:var(--shadow)}
+.lec .no{width:26px;height:26px;flex:0 0 26px;border-radius:8px;background:var(--brand);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+html[data-theme="dark"] .lec .no{color:#0d1512}
+.lec .t{flex:1;min-width:0}
+.lec .t b{display:block;font-size:14.5px;line-height:1.3}
+.lec .t small{color:var(--muted);font-size:12px}
+.lec .c{font-size:12px;color:var(--muted);white-space:nowrap}
+.lec .pg{font-size:11px;color:var(--brand);background:var(--chip);border-radius:999px;padding:2px 8px;white-space:nowrap}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.bar .meta{font-size:13px;color:var(--muted)}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;color:var(--brand);font-size:14px;background:var(--chip);padding:4px 10px;border-radius:999px}
+.timer[data-low="1"]{color:var(--bad);background:var(--bad-bg)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow)}
+.qhead{display:flex;align-items:center;gap:8px;margin-bottom:10px;font-size:11.5px;color:var(--muted)}
+.qhead .n{background:var(--brand);color:#fff;border-radius:7px;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:11.5px}
+html[data-theme="dark"] .qhead .n{color:#0d1512}
+.chip{background:var(--chip);border-radius:999px;padding:2px 9px}
+.flag{background:#f6e7c8;color:#7a5200;border-radius:999px;padding:2px 9px}
+.qtext{font-size:17px;font-weight:650;line-height:1.4;margin:0 0 12px}
+.arline{margin:0 0 12px;padding:10px 12px;border-radius:12px;background:var(--chip);direction:rtl;text-align:right;font-size:15px;line-height:1.7}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:transparent;border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin-bottom:8px;cursor:pointer;color:var(--ink);font-size:15px;line-height:1.4}
+.opt .l{font-weight:700;color:var(--muted);min-width:14px}
+.opt[data-state="ok"]{background:var(--ok-bg);border-color:var(--ok)}
+.opt[data-state="bad"]{background:var(--bad-bg);border-color:var(--bad)}
+.opt[data-state="pick"]{border-color:var(--brand)}
+.opt:disabled{cursor:default;opacity:.95}
+.btn{border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:12px;padding:11px 16px;font-size:15px;font-weight:600;cursor:pointer}
+html[data-theme="dark"] .btn{color:#0d1512}
+.btn.ghost{background:transparent;color:var(--brand)}
+html[data-theme="dark"] .btn.ghost{color:var(--brand);border-color:var(--brand)}
+.iconbtn svg{width:17px;height:17px;display:block;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:8px;align-items:center;margin-top:12px;flex-wrap:wrap}
+.beats{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);direction:rtl;text-align:right;font-size:14.5px}
+.beat{margin-bottom:7px}
+.beat b{color:var(--brand)}
+.beat.w b{color:var(--warn)}
+.ansbox{display:inline-block;background:var(--brand);color:#fff;border-radius:6px;padding:0 8px;font-weight:700;font-size:13px;margin-inline-start:6px}
+html[data-theme="dark"] .ansbox{color:#0d1512}
+.steps{list-style:none;padding:0;margin:0 0 10px}
+.steps li{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;cursor:pointer;display:flex;gap:10px;font-size:15px}
+.steps li[data-pick="1"]{border-color:var(--brand);background:var(--ok-bg)}
+.steps li .pos{font-weight:700;color:var(--brand);min-width:18px}
+.steps li[data-state="ok"]{background:var(--ok-bg);border-color:var(--ok)}
+.steps li[data-state="bad"]{background:var(--bad-bg);border-color:var(--bad)}
+table.match{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:10px}
+table.match td,table.match th{border:1px solid var(--line);padding:8px;vertical-align:top}
+table.match th{background:var(--chip);font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:14px}
+.essay-en{background:var(--chip);border-inline-start:3px solid var(--brand);border-radius:10px;padding:11px 13px;font-size:15px;margin:10px 0}
+.res{text-align:center;padding:26px 16px}
+.res .big{font-size:46px;font-weight:800;color:var(--brand);line-height:1}
+.res .lbl{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.list{margin-top:16px;text-align:left}
+.wrongitem{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;font-size:14px;background:var(--card)}
+.wrongitem b{color:var(--bad)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:22px;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .25s;z-index:20}
+.toast.show{opacity:1}
+.footnote{color:var(--muted);font-size:12.5px;margin-top:18px;line-height:1.5}
+.hidden{display:none !important}
+.lecwrap{display:flex;gap:8px;align-items:stretch;margin-bottom:8px}
+.lecwrap .lec{margin-bottom:0;flex:1}
+.lecRetry{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;background:var(--card);border:1px solid var(--warn);color:var(--warn);border-radius:14px;padding:8px 12px;cursor:pointer;font-size:12px;font-weight:700;font-family:inherit;box-shadow:var(--shadow);min-width:52px;padding:6px 10px}
+.lecRetry .n{font-size:16px;font-weight:800;line-height:1}
+.lecRetry:hover{background:var(--chip)}
+.lec .best{font-size:11px;color:var(--ok);background:var(--ok-bg);border-radius:999px;padding:2px 8px;white-space:nowrap;font-weight:700}
+.modal{position:fixed;inset:0;background:rgba(10,20,16,.45);display:flex;align-items:center;justify-content:center;padding:18px;z-index:60}
+.modal.hidden{display:none}
+.modalcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 16px;max-width:420px;width:100%;box-shadow:var(--shadow);text-align:center}
+.modalcard b{display:block;font-size:17px;color:var(--brand);margin-bottom:6px}
+.modalcard .meta{color:var(--muted);font-size:13px;line-height:1.6;margin-bottom:14px}
+.modalcard .row{margin-top:0;flex-direction:column;align-items:stretch}
+.retrycard{margin-top:14px;border:1px solid var(--brand);background:var(--card);border-radius:16px;padding:14px;text-align:center;box-shadow:var(--shadow)}
+.retrycard b{display:block;font-size:16px;color:var(--brand);margin-bottom:4px}
+.retrycard .meta{color:var(--muted);font-size:13px;margin-bottom:8px}
+.retrycard .btn{font-size:15.5px;padding:12px 20px}
+.ayahcard{position:relative;margin-top:14px;padding:22px 20px 15px;border:1px solid var(--line);border-radius:16px;background:var(--card);text-align:center;box-shadow:var(--shadow)}
+.ayahcard::before{content:"";position:absolute;inset:5px;border:1px solid var(--warn);border-radius:11px;opacity:.4;pointer-events:none}
+.ayahcard .verse{position:relative;direction:rtl;font-family:"Noto Naskh Arabic","Traditional Arabic","Segoe UI Arabic",Georgia,serif;font-size:21px;line-height:2.1;font-weight:600;color:var(--brand);padding:0 6px}
+.ayahcard .cite{position:relative;display:inline-block;margin-top:10px;padding-top:8px;border-top:1px solid var(--line);direction:rtl;font-size:12.5px;color:var(--muted)}
+.lec.locked{opacity:.5;cursor:default;box-shadow:none}
+.lec.locked:hover{border-color:var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">Amour</div>
+    <div class="spacer"></div>
+    <a class="iconbtn" href="index.html" title="البنك العملي" style="text-decoration:none;font-size:13px" dir="rtl">عملي</a>
+    <button class="iconbtn" id="btnSound" title="Sound" aria-pressed="true"><//button>
+    <button class="iconbtn" id="btnTheme" title="Dark mode" aria-pressed="false"><//button>
+  </header>
+  <p dir="rtl" style="text-align:center;color:#1f4d3d;font-size:15px;margin:4px 0 8px;font-family:'Noto Naskh Arabic',system-ui,sans-serif">صلّوا على النبي ﷺ</p>
+  <p class="sub">Pediatric Theory Nursing · <span dir="rtl">أسئلة كل محاضرة بترتيب الكتاب</span></p>
+  <p style="font-weight:700;color:#1f4d3d;font-size:15px;margin:-2px 0 12px">Amour Theory Pediatric</p>
+
+  <section id="screen-home">
+    <h2>Choose a mode</h2>
+    <div class="grid">
+      <button class="mode" data-mode="study"><b>Study</b><small>Answer, then see the reason straight away. Arabic translation on tap.</small></button>
+      <button class="mode" data-mode="exam"><b>Exam</b><small>Timer running, nothing revealed until you finish.</small></button>
+      <button class="mode" data-mode="reveal"><b>Reveal</b><small>The answer and the explanation are shown from the start.</small></button>
+      <button class="mode" data-mode="review"><b>Review flagged</b><small>Only the questions marked «راجعها» or «ناقص في الورق».</small></button>
+    </div>
+    <h2>Pick a lecture</h2>
+    <div id="lecList"></div>
+    <p class="footnote">Theory lectures in the book's table of contents order. Every question is built on the doctor's own lecture, with the correct answer, «ليه دي صح» and «أهم خيار غلط» in Egyptian Arabic, and the Arabic translation of the question on the «ع» button.</p>
+  </section>
+
+  <section id="screen-quiz" class="hidden">
+    <div class="bar">
+      <button class="iconbtn" id="btnBack" title="رجوع للرئيسية" aria-label="رجوع للرئيسية">←</button>
+      <span class="meta" id="qMeta"></span>
+      <div class="spacer"></div>
+      <span class="timer hidden" id="timer">30:00</span>
+      <button class="iconbtn" id="btnAr" aria-pressed="false" title="Arabic translation">ع</button>
+    </div>
+    <div id="qHost"></div>
+  </section>
+
+  <section id="screen-result" class="hidden">
+    <div class="card res">
+      <div class="lbl">Score</div>
+      <div class="big" id="scoreBig">0%</div>
+      <div id="scoreSub" class="meta" style="color:var(--muted);margin-top:6px"></div>
+      <div class="row" style="justify-content:center">
+        <button class="btn" id="btnAgain">Try again</button>
+        <button class="btn ghost" id="btnHome">Home</button>
+        <button class="btn ghost" id="btnSaveImg">Save as image</button>
+      </div>
+    </div>
+    <div id="retryCard" class="retrycard hidden" dir="rtl">
+      <b>الأسئلة اللي غلطت فيها</b>
+      <div class="meta" id="retrySub"></div>
+      <div class="row" style="justify-content:center"><button class="btn" id="btnRetry">حل الأسئلة اللي غلطت فيها</button></div>
+    </div>
+    <div id="ayahCard" class="ayahcard hidden" dir="rtl">
+      <div class="verse" id="ayahText"></div>
+      <div class="cite" id="ayahCite"></div>
+    </div>
+    <div class="list" id="wrongList"></div>
+  </section>
+
+  <footer style="margin-top:34px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;text-align:center">
+    <b style="color:var(--ink);font-weight:700">Amour</b> &middot; Pediatric Theory Nursing &middot; <span id="footCount">0</span> questions<br>
+    Made by Amour for the Pediatric Theory Nursing exam.
+  </footer>
+</div>
+<div class="modal hidden" id="resumeModal">
+  <div class="modalcard" dir="rtl">
+    <b>عندك تقدم محفوظ</b>
+    <div class="meta" id="resumeSub"></div>
+    <div class="row">
+      <button class="btn" id="btnResumeGo">كمّل من حيث وقفت</button>
+      <button class="btn ghost" id="btnResumeNew">ابدأ من جديد</button>
+      <button class="btn ghost" id="btnResumeBack">رجوع</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const TOC = [
+ {id:'lec1', no:'1', en:'Growth & development: newborn and infant', ar:'النمو والتطور: المولود والرضيع', page:'3-10'},
+ {id:'lec2', no:'2', en:'Toddler, preschool, school age & adolescent', ar:'الطودلر وما قبل المدرسة وسن المدرسة والمراهق', page:'11-18'},
+ {id:'lec3', no:'3', en:'Normal newborn', ar:'المولود الطبيعي', page:'19-25'},
+ {id:'lec4', no:'4', en:'High-risk neonates', ar:'المواليد عالية الخطورة', page:'26-34'},
+ {id:'lec5', no:'5', en:'Gastrointestinal disorders', ar:'اضطرابات الجهاز الهضمي', page:'35-41'},
+ {id:'lec6', no:'6', en:'Respiratory system disorders', ar:'اضطرابات الجهاز التنفسي', page:'42-53'},
+ {id:'lec7', no:'7', en:'Urinary system disorders', ar:'اضطرابات الجهاز البولي', page:'54-61'},
+ {id:'lec8', no:'8', en:'Blood disorders', ar:'أمراض الدم', page:'62-70'},
+ {id:'lec9', no:'9', en:'Cardiovascular disorders', ar:'اضطرابات القلب والأوعية', page:'71-82'},
+ {id:'lec10', no:'10', en:'Nervous system disorders', ar:'اضطرابات الجهاز العصبي', page:'83-97'}
+];
+const DATA = {lectures: [], items: []};
+
+let LEC = {}, BY = {};
+function buildIndex(){ LEC = {}; BY = {}; DATA.lectures.forEach(l => LEC[l.id] = l); DATA.items.forEach(i => (BY[i.lec] = BY[i.lec] || []).push(i)); }
+const KINDNAME = {mcq:'Multiple choice', tf:'True / false', ord:'Ordering', mat:'Matching', essay:'Essay'};
+const LS = 'amour.theory.v1';
+
+let S = {screen:'home', mode:null, lec:null, queue:[], idx:0, picks:{}, reveal:false, startedAt:0, endsAt:0, done:false};
+let settings = {theme:'light', sound:true};
+
+function save(){ try{ localStorage.setItem(LS, JSON.stringify({S, settings, scores: scores()})); }catch(e){} savePos(); }
+function scores(){ try{ return JSON.parse(localStorage.getItem(LS+'.scores')||'{}'); }catch(e){ return {}; } }
+function setScore(k,v){ try{ const s=scores(); if(!s[k]||v>s[k]) { s[k]=v; localStorage.setItem(LS+'.scores', JSON.stringify(s)); } }catch(e){} }
+
+/* ---- best score and where he stopped, per lecture ---- */
+const LSB = LS + '.best', LSP = LS + '.pos';
+function bestAll(){ try{ return JSON.parse(localStorage.getItem(LSB)||'{}')||{}; }catch(e){ return {}; } }
+function bestOf(lec){ return bestAll()[lec]||0; }
+function setBest(lec,pct){ try{ const b=bestAll(); if(!b[lec]||pct>b[lec]){ b[lec]=pct; localStorage.setItem(LSB, JSON.stringify(b)); } }catch(e){} }
+function posAll(){ try{ return JSON.parse(localStorage.getItem(LSP)||'{}')||{}; }catch(e){ return {}; } }
+function posOf(lec){ return posAll()[lec]||null; }
+function setPos(o){ try{ const p=posAll(); p[o.lec]=o; localStorage.setItem(LSP, JSON.stringify(p)); }catch(e){} }
+function clearPos(lec){ try{ const p=posAll(); if(p[lec]){ delete p[lec]; localStorage.setItem(LSP, JSON.stringify(p)); } }catch(e){} }
+function savePos(){
+  if(!S || S.screen!=='quiz' || S.done || !S.lec || !S.queue || !S.queue.length) return;
+  if(S.mode==='review') return;
+  setPos({lec:S.lec, mode:S.mode, idx:S.idx, n:S.queue.length, queue:S.queue, picks:S.picks, perm:S.perm,
+          left:(S.mode==='exam'? Math.max(0, S.endsAt-Date.now()) : 0), ts:Date.now()});
+}
+
+/* ---- per-question wrong record, per lecture ---- */
+const AYAT = [{"t": "﴿وَقُل رَّبِّ زِدْنِي عِلْمًا﴾", "c": "سورة طه · الآية ١١٤"}, {"t": "﴿يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ﴾", "c": "سورة المجادلة · الآية ١١"}, {"t": "﴿فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۞ إِنَّ مَعَ الْعُسْرِ يُسْرًا﴾", "c": "سورة الشرح · الآيتان ٥-٦"}, {"t": "﴿وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا ۞ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ﴾", "c": "سورة الطلاق · الآيتان ٢-٣"}];
+const LSW = LS + '.wrong';
+function wrongAll(){ try{ return JSON.parse(localStorage.getItem(LSW)||'{}') || {}; }catch(e){ return {}; } }
+function markWrong(it, isWrong){
+  if(!it || it.k==='essay') return;
+  const w = wrongAll();
+  const set = w[it.lec] || (w[it.lec] = {});
+  if(isWrong) set[it.id] = 1; else delete set[it.id];
+  if(!Object.keys(set).length) delete w[it.lec];
+  try{ localStorage.setItem(LSW, JSON.stringify(w)); }catch(e){}
+}
+function isRight(it, p){
+  if(!it) return false;
+  if(it.k==='mcq'||it.k==='tf') return p===it.ans;
+  if(it.k==='ord') return Array.isArray(p) && p.length===it.steps.length && p.join(',')===it.ans.map(n=>n-1).join(',');
+  if(it.k==='mat') return !!p && Object.keys(p).length===it.colA.length && it.ans.every((a,i)=>p[i]===a);
+  return true;
+}
+function wrongIds(lec){
+  const w = wrongAll();
+  const keys = lec==='all' ? Object.keys(w).reduce((a,k)=>a.concat(Object.keys(w[k]||{})),[]) : Object.keys(w[lec]||{});
+  const set = new Set(keys);
+  return DATA.items.filter(i=>set.has(i.id) && i.k!=='essay' && (lec==='all'||i.lec===lec)).map(i=>i.id);
+}
+function wrongCount(lec){ return wrongIds(lec).length; }
+function origNo(it){ return (BY[it.lec]||[]).findIndex(x=>x.id===it.id)+1; }
+function load(){ try{ const raw=JSON.parse(localStorage.getItem(LS)||'null'); if(!raw) return; if(raw.settings){ settings=Object.assign(settings,raw.settings); } if(raw.S && !raw.S.done && raw.S.screen==='quiz' && raw.S.queue.length){ window.__saved = raw.S; } }catch(e){} }
+
+function el(id){ return document.getElementById(id); }
+function show(name){ S.screen=name; ['home','quiz','result'].forEach(n=>el('screen-'+n).classList.toggle('hidden', n!==name)); window.scrollTo(0,0); }
+function toast(msg){ const t=el('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove('show'),1800); }
+function beep(ok){
+  if(!settings.sound) return;
+  try{
+    const ctx = beep.ctx || (beep.ctx = new (window.AudioContext||window.webkitAudioContext)());
+    const o=ctx.createOscillator(), g=ctx.createGain();
+    o.connect(g); g.connect(ctx.destination);
+    o.type='sine'; o.frequency.value = ok?660:220; g.gain.value=.06;
+    o.start(); o.stop(ctx.currentTime + (ok?.12:.2));
+  }catch(e){}
+}
+
+function pageLabel(p){
+  const t = String(p).trim();
+  if(t.startsWith('قبل صفحة')) return 'before p. ' + t.replace('قبل صفحة','').trim();
+  return 'pp. ' + t;
+}
+
+function renderHome(){
+  const list = el('lecList'); list.innerHTML='';
+  TOC.forEach(t=>{
+    const l = LEC[t.id];
+    const wrap=document.createElement('div'); wrap.className='lecwrap';
+    const b=document.createElement('button'); b.className='lec'; b.dataset.lec=t.id;
+    if(!l || !l.count){
+      b.classList.add('locked');
+      b.innerHTML = `<span class="no">${t.no}</span><span class="t"><b>${t.en}</b><small dir="rtl">${t.ar}</small></span>`+
+        `<span class="pg">${pageLabel(t.page)}</span><span class="c" dir="rtl" style="color:var(--warn)">قريبًا</span>`;
+      b.disabled=true;
+      wrap.appendChild(b); list.appendChild(wrap); return;
+    }
+    const bp = bestOf(t.id);
+    b.innerHTML = `<span class="no">${t.no}</span><span class="t"><b>${t.en}</b><small dir="rtl">${t.ar}</small></span>`+
+      (t.page?`<span class="pg">${pageLabel(t.page)}</span>`:'')+
+      (bp?`<span class="best" dir="rtl">أفضل ${bp}%</span>`:'')+`<span class="c">${l.count}</span>`;
+    b.onclick = ()=> openLecture(activeMode, t.id);
+    wrap.appendChild(b);
+    const wc = wrongCount(t.id);
+    if(wc){
+      const rb=document.createElement('button'); rb.className='lecRetry'; rb.dataset.retry=t.id;
+      rb.title='حل الأسئلة اللي غلطت فيها في المحاضرة دي';
+      rb.innerHTML = `<span class="n">${wc}</span><span dir="rtl">غلط</span>`;
+      rb.onclick = ()=>{ start('retry', t.id); };
+      wrap.appendChild(rb);
+    }
+    list.appendChild(wrap);
+  });
+  const all=document.createElement('button'); all.className='lec'; all.dataset.lec='all';
+  const bpa = bestOf('all');
+  all.innerHTML = `<span class="no">Σ</span><span class="t"><b>All lectures</b><small>every theory lecture that is ready, in book order</small></span>`+
+    (bpa?`<span class="best" dir="rtl">أفضل ${bpa}%</span>`:'')+`<span class="c">${DATA.items.length}</span>`;
+  all.onclick = ()=> openLecture(activeMode, 'all');
+  list.appendChild(all);
+  const fc=el('footCount'); if(fc) fc.textContent=DATA.items.length;
+}
+let activeMode='study';
+document.querySelectorAll('.mode').forEach(b=>{
+  b.onclick = ()=>{ activeMode=b.dataset.mode; document.querySelectorAll('.mode').forEach(x=>x.style.borderColor=''); b.style.borderColor='var(--brand)'; if(activeMode==='review'){ start('review','all'); } else { toast('Now pick a lecture'); } };
+});
+
+function queueFor(mode, lec){
+  let items = lec==='all' ? DATA.items.slice() : (BY[lec]||[]).slice();
+  if(mode==='review') items = DATA.items.filter(i=>i.flag||i.gap);
+  if(mode==='retry'){ const ids=wrongIds(lec); items = ids.map(id=>DATA.items.find(i=>i.id===id)).filter(Boolean); }
+  if(mode==='ordering') items = items.filter(i=>i.k==='ord');
+  if(mode!=='exam' && mode!=='review') items = items.filter(i=>i.k!=='essay' || mode==='reveal');
+  return items;
+}
+
+function start(mode, lec){
+  const q = queueFor(mode, lec);
+  if(!q.length){ toast(mode==='retry' ? 'مفيش أسئلة غلطت فيها هنا — كل حاجة صح' : 'Nothing in this lecture for that mode'); return; }
+  S = {screen:'quiz', mode, lec, queue:q.map(i=>i.id), idx:0, picks:{}, perm:{}, reveal:(mode==='reveal'), startedAt:Date.now(), endsAt:(mode==='exam'? Date.now()+ (S.examMinutes||30)*60000 : 0), done:false};
+  show('quiz');
+  el('timer').classList.toggle('hidden', mode!=='exam');
+  el('btnAr').setAttribute('aria-pressed','false');
+  renderQ();
+  if(mode==='exam') startTimer();
+  save();
+}
+
+function openLecture(mode, lec){
+  const p = posOf(lec);
+  if(p && p.queue && p.queue.length && p.idx < p.queue.length){ showResumePrompt(mode, p); return; }
+  start(mode, lec);
+}
+let pendResume = null;
+function showResumePrompt(mode, p){
+  pendResume = {mode, p};
+  const name = (LEC[p.lec] && LEC[p.lec].ar) || 'كل المحاضرات';
+  el('resumeSub').textContent = name + ' · وقفت عند سؤال ' + (p.idx+1) + ' من ' + p.n + ' · ' + p.mode;
+  el('resumeModal').classList.remove('hidden');
+}
+function resumeRound(p){
+  if(!p || !p.queue || !p.queue.length) return;
+  const idx = Math.min(Math.max(0, p.idx), p.queue.length-1);
+  S = {screen:'quiz', mode:p.mode, lec:p.lec, queue:p.queue.slice(), idx, picks:Object.assign({}, p.picks||{}),
+      perm:Object.assign({}, p.perm||{}), reveal:(p.mode==='reveal'), startedAt:Date.now(),
+      endsAt:(p.mode==='exam'? Date.now()+(p.left||0) : 0), done:false};
+  show('quiz');
+  el('timer').classList.toggle('hidden', p.mode!=='exam');
+  el('btnAr').setAttribute('aria-pressed','false');
+  renderQ();
+  if(p.mode==='exam') startTimer();
+  save();
+}
+
+let timerH=null;
+function startTimer(){
+  clearInterval(timerH);
+  const tick=()=>{
+    const left = Math.max(0, S.endsAt - Date.now());
+    const m = Math.floor(left/60000), s = Math.floor(left%60000/1000);
+    const t = el('timer');
+    t.textContent = String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
+    t.dataset.low = left < 60000 ? '1':'0';
+    if(left<=0){ clearInterval(timerH); finish(); }
+  };
+  tick(); timerH = setInterval(tick, 500);
+}
+
+function cur(){ return DATA.items.find(i=>i.id===S.queue[S.idx]); }
+
+function renderQ(){
+  const it = cur(); if(!it){ finish(); return; }
+  const host = el('qHost'); host.innerHTML='';
+  const lec = LEC[it.lec];
+  el('qMeta').innerHTML = (S.mode==='retry'? '<span dir="rtl">إعادة</span> · ' : '') + `<span dir="ltr">${S.idx+1} / ${S.queue.length}</span> · ${lec.en}`;
+
+  const head = document.createElement('div'); head.className='qhead';
+  const shownNo = S.mode==='retry' ? origNo(it) : S.idx+1;
+  head.innerHTML = `<span class="n">${shownNo}</span><span class="chip">${KINDNAME[it.k]}</span>`+
+    (S.mode==='retry'?`<span class="chip" dir="rtl" style="color:var(--warn)">إعادة الغلط</span>`:'')+
+    (lec.page?`<span class="chip">${pageLabel(lec.page)}</span>`:'')+
+    (it.flag?`<span class="flag" dir="rtl">راجعها</span>`:'')+
+    (it.gap?`<span class="flag" dir="rtl">ناقص في الورق</span>`:'');
+  const card = document.createElement('div'); card.className='card';
+  card.appendChild(head);
+
+  const q = document.createElement('p'); q.className='qtext'; q.textContent=it.q; card.appendChild(q);
+  if(it.gap){ const g=document.createElement('p'); g.className='arline'; g.dir='ltr'; g.style.textAlign='left'; g.textContent='Note: '+it.gap; card.appendChild(g); } if(it.srcnote){ const n=document.createElement('p'); n.className='arline'; n.dir='ltr'; n.style.textAlign='left'; n.textContent='Note: '+it.srcnote; card.appendChild(n); }
+  const ar = document.createElement('p'); ar.className='arline'; ar.dir='rtl'; ar.textContent=it.ar||'—'; ar.classList.toggle('hidden', el('btnAr').getAttribute('aria-pressed')!=='true'); card.appendChild(ar);
+
+  if(it.k==='mcq') renderMcq(card, it);
+  else if(it.k==='tf') renderTf(card, it);
+  else if(it.k==='ord') renderOrd(card, it);
+  else if(it.k==='mat') renderMat(card, it);
+  else renderEssay(card, it);
+
+  host.appendChild(card);
+  const row=document.createElement('div'); row.className='row';
+  if(S.idx>0){
+    const prev=document.createElement('button'); prev.className='btn ghost'; prev.id='btnPrev';
+    prev.setAttribute('aria-label','السؤال السابق'); prev.innerHTML='<span dir="rtl">السابق</span>';
+    prev.onclick=()=>{ S.idx--; renderQ(); save(); };
+    row.appendChild(prev);
+  }
+  const next=document.createElement('button'); next.className='btn'; next.id='btnNext'; next.textContent = S.idx+1<S.queue.length?'Next':'Finish';
+  next.onclick=()=>{ if(S.idx+1<S.queue.length){ S.idx++; renderQ(); save(); } else finish(); };
+  row.appendChild(next);
+  host.appendChild(row);
+  next.focus({preventScroll:true});
+}
+
+function beatsHtml(it, ansHtml, wrongText){
+  let h = '<div class="beats">';
+  h += `<div class="beat"><b>الإجابة الصحيحة:</b><span class="ansbox">${ansHtml}</span></div>`;
+  if(it.why) h += `<div class="beat"><b>ليه دي صح:</b> ${esc(it.why)}</div>`;
+  const wt = (wrongText===undefined ? it.wrong : wrongText);
+  if(wt) h += `<div class="beat w"><b>أهم خيار غلط:</b> ${esc(fmtWrong(wt))}</div>`;
+  h += '</div>';
+  return h;
+}
+function esc(s){ return String(s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+function live(){ return S.reveal || S.mode!=='exam'; }
+
+/* ---- option order: shuffled on screen, stable for the whole round ---- */
+function shuffleIdx(n){
+  const a=[]; for(let i=0;i<n;i++) a.push(i);
+  for(let i=n-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); const t=a[i]; a[i]=a[j]; a[j]=t; }
+  return a;
+}
+function orderFor(it){
+  if(!it || !it.opts || !it.opts.length) return [];
+  if(!S.perm) S.perm={};
+  const n=it.opts.length;
+  let o=S.perm[it.id];
+  if(!Array.isArray(o) || o.length!==n){ o=shuffleIdx(n); S.perm[it.id]=o; }
+  return o;
+}
+function dispLetter(it, orig){
+  const d=orderFor(it).indexOf('ABCD'.indexOf(orig));
+  return d<0 ? orig : 'ABCD'[d];
+}
+function dispWrong(it){
+  const w=it.wrong; if(!w) return w;
+  const m=/^([A-D])(\s*«)/.exec(w);
+  return m ? dispLetter(it, m[1])+w.slice(1) : w;
+}
+
+function renderMcq(card, it){
+  const picked = S.picks[it.id];
+  const answered = live() && (picked!==undefined || S.reveal);
+  orderFor(it).forEach((oi, d)=>{
+    const L='ABCD'[d];   /* letter on screen */
+    const O='ABCD'[oi];  /* letter in the bank: what his pick is stored as */
+    const b=document.createElement('button'); b.className='opt'; b.dataset.letter=L; b.dataset.orig=O;
+    b.innerHTML=`<span class="l">${L}</span><span>${esc(it.opts[oi])}</span>`;
+    if(answered){ if(O===it.ans) b.dataset.state='ok'; else if(O===picked) b.dataset.state='bad'; b.disabled=true; }
+    else if(picked!==undefined){ if(O===picked) b.dataset.state='pick'; b.disabled=true; }
+    else b.onclick=()=>{ S.picks[it.id]=O; const okq=(O===it.ans); beep(live() && okq); markWrong(it, !okq); renderQ(); save(); };
+    card.appendChild(b);
+  });
+  if(answered){
+    const w=document.createElement('div'); w.innerHTML=beatsHtml(it, dispLetter(it, it.ans), dispWrong(it)); card.appendChild(w);
+  }
+}
+
+function renderTf(card, it){
+  const picked=S.picks[it.id]; const answered = live() && (picked!==undefined || S.reveal);
+  ['T','F'].forEach(v=>{
+    const b=document.createElement('button'); b.className='opt'; b.dataset.letter=v; b.dataset.orig=v;
+    b.innerHTML=`<span class="l">${v==='T'?'✔':'✘'}</span><span>${v==='T'?'True':'False'}</span>`;
+    if(answered){ if(v===it.ans) b.dataset.state='ok'; else if(v===picked) b.dataset.state='bad'; b.disabled=true; }
+    else if(picked!==undefined){ if(v===picked) b.dataset.state='pick'; b.disabled=true; }
+    else b.onclick=()=>{ S.picks[it.id]=v; const okq=(v===it.ans); beep(live() && okq); markWrong(it, !okq); renderQ(); save(); };
+    card.appendChild(b);
+  });
+  if(answered){ const w=document.createElement('div'); w.innerHTML=beatsHtml(it, it.ans==='T'?'صح':'غلط'); card.appendChild(w); }
+}
+
+function renderOrd(card, it){
+  const key = it.id; const picks = S.picks[key] = S.picks[key] || [];
+  const answered = live() && (picks.length===it.steps.length || S.reveal);
+  const wanted = it.ans.map(n=>n-1);
+  const ul=document.createElement('ul'); ul.className='steps';
+  it.steps.forEach((s,i)=>{
+    const li=document.createElement('li'); li.dataset.idx=i;
+    const pos = picks.indexOf(i);
+    li.innerHTML = `<span class="pos">${pos>=0?pos+1:'·'}</span><span>${esc(s)}</span>`;
+    if(answered){
+      const correctPos = wanted.indexOf(i);
+      li.dataset.state = (correctPos===pos)?'ok':'bad';
+    } else if(pos>=0) li.dataset.pick='1';
+    li.onclick=()=>{ if(answered) return; const at=picks.indexOf(i); if(at>=0) picks.splice(at,1); else picks.push(i); if(picks.length===it.steps.length) markWrong(it, !isRight(it, picks)); beep(true); renderQ(); save(); };
+    ul.appendChild(li);
+  });
+  card.appendChild(ul);
+  if(answered){ const w=document.createElement('div'); w.innerHTML=beatsHtml(it, it.ans.join(' ← ')); card.appendChild(w); }
+}
+
+function renderMat(card, it){
+  const key=it.id; const picks = S.picks[key] = S.picks[key] || {};
+  const answered = live() && (Object.keys(picks).length===it.colA.length || S.reveal);
+  const t=document.createElement('table'); t.className='match';
+  t.innerHTML='<thead><tr><th>Column A</th><th>Match</th></tr></thead>';
+  const tb=document.createElement('tbody');
+  it.colA.forEach((a,i)=>{
+    const tr=document.createElement('tr');
+    const td1=document.createElement('td'); td1.textContent=`${i+1}. ${a}`;
+    const td2=document.createElement('td');
+    if(answered){
+      const correct=it.ans[i];
+      const pickedL=picks[i];
+      td2.innerHTML = `<b style="color:var(--ok)">${correct}</b> ${esc(it.colB[correct.charCodeAt(0)-65])}` + (pickedL && pickedL!==correct ? ` <span style="color:var(--bad)">(you: ${pickedL})</span>`:'');
+    } else {
+      const sel=document.createElement('select'); sel.dataset.row=i;
+      sel.innerHTML='<option value="">—</option>'+it.colB.map((o,j)=>`<option value="${'ABCDEFGH'[j]}">${'ABCDEFGH'[j]} · ${esc(o)}</option>`).join('');
+      sel.value = picks[i]||'';
+      sel.onchange=()=>{ picks[i]=sel.value; if(Object.keys(picks).length===it.colA.length) markWrong(it, !isRight(it, picks)); beep(true); renderQ(); save(); };
+      td2.appendChild(sel);
+    }
+    tr.appendChild(td1); tr.appendChild(td2); tb.appendChild(tr);
+  });
+  t.appendChild(tb); card.appendChild(t);
+  if(answered){ const w=document.createElement('div'); w.innerHTML=beatsHtml(it, it.ans.join(' · ')); card.appendChild(w); }
+}
+
+function renderEssay(card, it){
+  const open = live() && (S.picks[it.id]==='open' || S.reveal);
+  const box=document.createElement('div');
+  if(open){
+    box.innerHTML = `<div class="essay-en"><b>Model answer</b><br>${esc(it.en)}</div>`+
+      `<div class="beats"><div class="beat"><b>المعنى بالعربي:</b> ${esc(it.ans)}</div></div>`;
+  } else {
+    const b=document.createElement('button'); b.className='btn ghost'; b.textContent='Show the model answer';
+    b.onclick=()=>{ S.picks[it.id]='open'; renderQ(); save(); };
+    box.appendChild(b);
+  }
+  card.appendChild(box);
+}
+
+function finish(){
+  clearInterval(timerH);
+  S.done=true;
+  const total=S.queue.length;
+  let correct=0;
+  S.queue.forEach(id=>{
+    const it=DATA.items.find(i=>i.id===id); const p=S.picks[id];
+    if(it.k==='mcq'||it.k==='tf'){ if(p===it.ans) correct++; }
+    else if(it.k==='ord'){ if(Array.isArray(p)&&p.join(',')===it.ans.map(n=>n-1).join(',')) correct++; }
+    else if(it.k==='mat'){ if(p&&Object.keys(p).length===it.colA.length&&it.ans.every((a,i)=>p[i]===a)) correct++; }
+    else correct++; // essay is self-assessed
+  });
+  const pct = Math.round(correct/total*100);
+  el('scoreBig').textContent = pct+'%';
+  el('scoreSub').textContent = `${correct} of ${total} correct · ${S.mode} mode`;
+  const wl=el('wrongList'); wl.innerHTML='';
+  S.queue.forEach(id=>{
+    const it=DATA.items.find(i=>i.id===id); const p=S.picks[id];
+    let bad=false, you='—';
+    if(it.k==='mcq'||it.k==='tf'){ bad = p!==it.ans; you=p?(it.k==='mcq'?dispLetter(it,p):p):'—'; }
+    else if(it.k==='ord'){ bad = !(Array.isArray(p)&&p.join(',')===it.ans.map(n=>n-1).join(',')); you=Array.isArray(p)?p.join(','):'—'; }
+    else if(it.k==='mat'){ bad = !(p&&it.ans.every((a,i)=>p[i]===a)); you=p?Object.values(p).join(''):'—'; }
+    if(bad){
+      const d=document.createElement('div'); d.className='wrongitem';
+      d.innerHTML = `<div style="color:var(--muted);font-size:12px">${LEC[it.lec].en} · ${KINDNAME[it.k]}</div>`+
+        `<div style="margin:4px 0">${esc(it.q)}</div>`+
+        `<div><b>Answer:</b> ${esc(it.k==='ord'?it.ans.join(' ← '):(it.k==='mat'?it.ans.join(' · '):(it.k==='mcq'?dispLetter(it,it.ans):(it.ans==='T'?'True':it.ans==='F'?'False':it.ans))))} · <span style="color:var(--muted)">you: ${esc(you)}</span></div>`;
+      wl.appendChild(d);
+    }
+  });
+  if(S.mode!=='exam') setScore(S.mode+':'+S.lec, pct);
+
+  const rc=el('retryCard'), rbtn=el('btnRetry'), rs=el('retrySub');
+  const wn = wrongCount(S.lec);
+  rc.classList.remove('hidden');
+  if(wn){
+    rbtn.disabled=false;
+    rbtn.textContent = `حل الأسئلة اللي غلطت فيها (${wn})`;
+    rs.textContent = S.lec==='all' ? 'من كل المحاضرات اللي حليتها' : 'من محاضرة ' + LEC[S.lec].ar;
+    rbtn.onclick = ()=> start('retry', S.lec);
+  } else {
+    rbtn.disabled=true;
+    rbtn.textContent = 'مفيش أسئلة غلطت فيها';
+    rs.textContent = 'كل اللي حليته هنا صح — مفيش حاجة تتكرر.';
+    rbtn.onclick = null;
+  }
+  const ac=el('ayahCard');
+  if(ac){
+    const li=DATA.lectures.findIndex(l=>l.id===S.lec);
+    const ay=AYAT[(li<0?0:li)%AYAT.length];
+    el('ayahText').textContent=ay.t; el('ayahCite').textContent=ay.c;
+    ac.classList.remove('hidden');
+  }
+  setBest(S.lec, pct); clearPos(S.lec);
+  show('result'); save();
+}
+
+el('btnBack').onclick=()=>{ clearInterval(timerH); show('home'); S.screen='home'; save(); };
+el('btnHome').onclick=()=>{ show('home'); renderHome(); };
+el('btnAgain').onclick=()=> start(S.mode, S.lec);
+el('btnAr').onclick=()=>{ const b=el('btnAr'); b.setAttribute('aria-pressed', b.getAttribute('aria-pressed')==='true'?'false':'true'); renderQ(); };
+el('btnTheme').onclick=()=>{ settings.theme = settings.theme==='dark'?'light':'dark'; applyTheme(); save(); };
+el('btnSound').onclick=()=>{ settings.sound=!settings.sound; el('btnSound').setAttribute('aria-pressed', settings.sound?'true':'false'); setSoundIcon(); save(); };
+
+const ICON = {
+  soundOn: '<svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L13 19V5L7.5 9.5H4z"/><path d="M16.5 8.8a4.6 4.6 0 0 1 0 6.4"/><path d="M19 6.3a8 8 0 0 1 0 11.4"/></svg>',
+  soundOff:'<svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L13 19V5L7.5 9.5H4z"/><path d="M17 9.5l5 5M22 9.5l-5 5"/></svg>',
+  moon:    '<svg viewBox="0 0 24 24"><path d="M20.5 13.2A8.3 8.3 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"/></svg>',
+  sun:     '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>'
+};
+function setSoundIcon(){ el('btnSound').innerHTML = settings.sound ? ICON.soundOn : ICON.soundOff; }
+function fmtWrong(w){ return String(w).replace(/^([A-D])\s+«/, 'الخيار $1: «'); }
+
+function applyTheme(){ document.documentElement.dataset.theme = settings.theme; el('btnTheme').setAttribute('aria-pressed', settings.theme==='dark'?'true':'false'); el('btnTheme').innerHTML = settings.theme==='dark'? ICON.sun : ICON.moon; }
+el('btnResumeGo').onclick=()=>{ el('resumeModal').classList.add('hidden'); const r=pendResume; pendResume=null; if(r) resumeRound(r.p); };
+el('btnResumeNew').onclick=()=>{ el('resumeModal').classList.add('hidden'); const r=pendResume; pendResume=null; if(r){ clearPos(r.p.lec); start(r.mode, r.p.lec); } };
+el('btnResumeBack').onclick=()=>{ el('resumeModal').classList.add('hidden'); pendResume=null; };
+el('btnSaveImg').onclick=()=>{
+  const c=document.createElement('canvas'); c.width=1080; c.height=1080; const x=c.getContext('2d');
+  x.fillStyle='#1f4d3d'; x.fillRect(0,0,1080,1080);
+  x.fillStyle='#fff'; x.font='700 54px system-ui,sans-serif'; x.fillText('Amour', 70, 120);
+  x.font='400 30px system-ui,sans-serif'; x.fillText('Pediatric Practical Nursing', 70, 175);
+  x.font='800 190px system-ui,sans-serif'; x.fillText(el('scoreBig').textContent, 70, 480);
+  x.font='400 34px system-ui,sans-serif'; x.fillText(el('scoreSub').textContent, 70, 560);
+  x.fillStyle='rgba(255,255,255,.75)'; x.font='400 26px system-ui,sans-serif';
+  x.fillText(new Date().toLocaleDateString(), 70, 980);
+  const a=document.createElement('a'); a.download='amoura-result.png'; a.href=c.toDataURL('image/png'); a.click();
+};
+
+load(); applyTheme(); setSoundIcon(); buildIndex(); renderHome();
+async function boot(){
+  const res = await Promise.all(TOC.map(async t=>{
+    try{
+      const r = await fetch(t.id.replace('lec','t')+'.json', {cache:'no-store'});
+      if(!r.ok) return null;
+      const d = await r.json();
+      const items = (d.items||[]).map(i=>Object.assign({}, i, {lec:t.id}));
+      if(!items.length) return null;
+      return {id:t.id, no:t.no, en:t.en, ar:t.ar, page:t.page, count:items.length, items};
+    }catch(e){ return null; }
+  }));
+  res.filter(Boolean).forEach(x=>{ DATA.lectures.push({id:x.id,no:x.no,en:x.en,ar:x.ar,page:x.page,count:x.count}); DATA.items.push(...x.items); });
+  DATA.lectures.sort((a,b)=>Number(a.no)-Number(b.no));
+  buildIndex(); renderHome();
+}
+boot();
+
+function selftest(){
+  const out=[];
+  const ok=(name,cond)=>out.push((cond?'PASS ':'FAIL ')+name);
+  ok('items 562', DATA.items.length===562);
+  ok('lectures 12', DATA.lectures.filter(l=>l.count).length===12);
+  ok('thermometer types opens vital signs', (BY['vitals'][0]||{}).id==='m61');
+  ok('lecture counts follow the move', BY['vitals'].length===50 && BY['growth'].length===45 && LEC['vitals'].count===50 && LEC['growth'].count===45);
+  ok('no empty why on mcq', DATA.items.filter(i=>i.k==='mcq'&&!i.why).length===0);
+  ok('no empty wrong', DATA.items.filter(i=>(i.k==='mcq'||i.k==='tf')&&!i.wrong).length===0);
+  start('study','pe');
+  /* ---- shuffled option order ---- */
+  const mcqs=DATA.items.filter(i=>i.k==='mcq');
+  const dist={}; let moved=0;
+  mcqs.forEach(i=>{ const L=dispLetter(i,i.ans); dist[L]=(dist[L]||0)+1; if(L!=='B') moved++; });
+  ok('every mcq is a full permutation', mcqs.every(i=>{ const o=orderFor(i); return o.length===i.opts.length && new Set(o).size===o.length; }));
+  ok('correct answer no longer sits on B for most questions', moved>mcqs.length*0.7);
+  ok('correct letter spread over all four options', Object.keys(dist).length===4);
+  const seenOrders=new Set(); for(let i=0;i<60;i++) seenOrders.add(shuffleIdx(4).join(''));
+  ok('shuffle produces many different orders', seenOrders.size>6);
+  const sq=cur(); const ordBefore=orderFor(sq).join('');
+  renderQ();
+  ok('order holds while the same question stays on screen', orderFor(sq).join('')===ordBefore);
+  ok('correct option carries its displayed letter', el('qHost').querySelector('.opt[data-orig="'+sq.ans+'"]').dataset.letter===dispLetter(sq,sq.ans));
+  ok('every displayed option letter is unique', (()=>{ const ls=[...document.querySelectorAll('#qHost .opt')].map(b=>b.dataset.letter); return new Set(ls).size===ls.length && ls.length===sq.opts.length; })());
+  ok('quiz shown', !el('screen-quiz').classList.contains('hidden'));
+  const firstOpt=document.querySelector('#qHost .opt');
+  ok('options render', !!firstOpt);
+  firstOpt.click();
+  ok('feedback after pick', !!document.querySelector('#qHost .beats'));
+  ok('answer box', !!document.querySelector('#qHost .ansbox'));
+  el('btnAr').click();
+  ok('arabic visible', !document.querySelector('#qHost .arline').classList.contains('hidden'));
+  el('btnAr').click();
+  ok('arabic hidden again', document.querySelector('#qHost .arline').classList.contains('hidden'));
+  start('exam','pe');
+  ok('timer shown', !el('timer').classList.contains('hidden'));
+  ok('timer text', /\d\d:\d\d/.test(el('timer').textContent));
+  ok('no reveal in exam', !document.querySelector('#qHost .beats'));
+  document.querySelector('#qHost .opt').click();
+  ok('still no reveal after pick', !document.querySelector('#qHost .beats'));
+  start('reveal','growth');
+  ok('reveal mode shows answer', !!document.querySelector('#qHost .beats'));
+  start('review','all');
+  ok('review queue = flagged', S.queue.length===DATA.items.filter(i=>i.flag||i.gap).length);
+  start('study','all');
+  const ordId = DATA.items.find(i=>i.k==='ord'&&i.lec==='pe').id;
+  S.queue=[ordId]; S.idx=0; renderQ();
+  ok('ordering renders steps', document.querySelectorAll('#qHost .steps li').length>1);
+  el('btnTheme').click();
+  ok('dark theme', document.documentElement.dataset.theme==='dark');
+  el('btnTheme').click();
+  /* ---- previous question, best score, resume ---- */
+  try{ localStorage.removeItem(LSW); localStorage.removeItem(LSB); localStorage.removeItem(LSP); }catch(e){}
+  start('study','out');
+  ok('no previous button on the first question', !document.getElementById('btnPrev'));
+  const a1=cur(); el('qHost').querySelector('.opt[data-orig="'+a1.ans+'"]').click();
+  el('btnNext').click();
+  ok('previous button appears after the first question', !!document.getElementById('btnPrev'));
+  el('btnPrev').click();
+  ok('going back returns to the same question', cur().id===a1.id && S.idx===0);
+  ok('going back keeps his answer and the reason', !!el('qHost').querySelector('.opt[data-state="ok"]') && !!el('qHost').querySelector('.beats'));
+  el('btnNext').click();
+  ok('saved position follows him', (posOf('out')||{}).idx===1);
+  finish();
+  ok('best score recorded for the lecture', bestOf('out')>0);
+  ok('finishing clears the saved position', posOf('out')===null);
+  start('study','out'); el('btnNext').click(); save();
+  openLecture('study','out');
+  ok('coming back offers to continue', !el('resumeModal').classList.contains('hidden') && /وقفت عند سؤال/.test(el('resumeSub').textContent));
+  el('btnResumeGo').click();
+  ok('continue restores where he stopped', S.idx===1 && S.mode==='study' && S.screen==='quiz');
+  el('btnBack').click();
+  openLecture('study','out'); el('btnResumeNew').click();
+  ok('start over begins at the first question', S.idx===0 && (posOf('out')||{}).idx===0);
+  try{ localStorage.removeItem(LSB); localStorage.removeItem(LSP); }catch(e){}
+  start('study','pe');
+
+  /* ---- wrong-answer retry round ---- */
+  try{ localStorage.removeItem(LSW); }catch(e){}
+  markWrong({id:'tf16',k:'tf',lec:'growth'}, true);
+  markWrong({id:'tf17',k:'tf',lec:'growth'}, true);
+  ok('wrong recorded per lecture', wrongCount('growth')===2 && wrongCount('vitals')===0);
+  start('retry','growth');
+  ok('retry queue = wrong items in paper order', S.queue.join(',')==='tf16,tf17');
+  ok('retry keeps original numbering', el('qHost').querySelector('.qhead .n').textContent===String(origNo(cur())));
+  ok('retry shows its chip', !!el('qHost').querySelector('.chip[dir="rtl"]'));
+  const r1=cur();
+  el('qHost').querySelector('.opt[data-orig="'+r1.ans+'"]').click();
+  ok('right answer drops out of the wrong list', wrongCount('growth')===1 && S.queue.length===2);
+  S.idx=1; renderQ();
+  const r2=cur();
+  el('qHost').querySelector('.opt[data-letter="'+(r2.ans==='T'?'F':'T')+'"]').click();
+  ok('wrong answer stays in the wrong list', wrongCount('growth')===1);
+  finish();
+  ok('result offers the retry with its count', el('btnRetry').disabled===false && el('btnRetry').textContent.indexOf('(1)')>=0);
+  ok('ayah line shown with its citation', el('ayahCard').classList.contains('hidden')===false && el('ayahText').textContent.length>10 && el('ayahCite').textContent.indexOf('سورة')===0);
+  try{ localStorage.removeItem(LSW); }catch(e){}
+  start('study','growth'); finish();
+  ok('retry button disabled when nothing is wrong', el('btnRetry').disabled===true);
+  try{ localStorage.removeItem(LSW); }catch(e){}
+  start('study','pe');
+  const d=document.createElement('div'); d.id='selftest-out'; d.textContent=out.join(' | ');
+  document.body.appendChild(d);
+  document.title='SELFTEST '+(out.filter(x=>x.startsWith('FAIL')).length?'FAIL':'OK');
+}
+</script>
+</body>
+    </html>
