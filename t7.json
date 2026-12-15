@@ -1,0 +1,662 @@
+{
+ "id": "lec7",
+ "no": "7",
+ "en": "Urinary system disorders",
+ "ar": "اضطرابات الجهاز البولي",
+ "page": "54-61",
+ "items": [
+  {
+   "id": "lec7-m1",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 1,
+   "q": "Post-streptococcal acute glomerulonephritis is best described as:",
+   "opts": [
+    "A congenital anomaly of the renal pelvis present from birth",
+    "The primary noninfectious renal disease of childhood",
+    "A hospital-acquired urinary tract infection of the bladder",
+    "An inherited metabolic disorder of the kidney tubules"
+   ],
+   "ans": "B",
+   "why": "التهاب الكلية الحاد بعد العدوى العقدية هو أشهر مرض كلوي غير معدٍ في الطفولة، وبييجي بعد عدوى سابقة بالمكور العقدي بيتا الانحلالي في البلعوم أو الجلد.",
+   "wrong": "الخيار «عدوى مكتسبة للمثانة من المستشفى» — المرض مش معدٍ، وهو التهاب كبيبات بعد عدوى سابقة.",
+   "ar": "يُوصف التهاب الكلية الحاد بعد العدوى العقدية بأنه:"
+  },
+  {
+   "id": "lec7-m2",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 2,
+   "q": "The peak age range for PSAGN is:",
+   "opts": [
+    "Under 1 year",
+    "1 to 3 years",
+    "12 to 16 years",
+    "5 to 10 years"
+   ],
+   "ans": "D",
+   "why": "أعلى معدل إصابة بين 5 و10 سنين، ونسبة الذكور للإناث 2:1.",
+   "wrong": "الخيار «من سنة لـ 3 سنين» — السن ده بيغلب فيه التهاب الكلية بالمتلازمة الكلوية مش PSAGN.",
+   "ar": "فئة العمر الأكثر إصابة بالتهاب الكلية الحاد بعد العدوى العقدية هي:"
+  },
+  {
+   "id": "lec7-m3",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 3,
+   "q": "PSAGN develops after a pharyngeal GABHS infection within:",
+   "opts": [
+    "1 to 2 weeks",
+    "3 to 6 weeks",
+    "24 to 48 hours",
+    "2 to 3 months"
+   ],
+   "ans": "A",
+   "why": "بعد عدوى البلعوم بيتطور المرض في 1–2 أسبوع، أما بعد عدوى الجلد فبيتطور في 3–6 أسابيع، وكثير من الحالات بدون أعراض وبيتكتشف صدفة في تحليل بول.",
+   "wrong": "الخيار «3–6 أسابيع» — دي المدة بعد عدوى الجلد مش البلعوم.",
+   "ar": "يتطور التهاب الكلية بعد عدوى البلعوم العقدية خلال:"
+  },
+  {
+   "id": "lec7-m4",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 4,
+   "q": "The characteristic urine appearance in PSAGN is:",
+   "opts": [
+    "Pale and dilute as in diabetes insipidus",
+    "Bright yellow and clear",
+    "Dark, tea or cola colored",
+    "Cloudy white with pus"
+   ],
+   "ans": "C",
+   "why": "البول في PSAGN بيبقى غامق بلون الشاي أو الكولا (بيلة دموية عيانية) وحجمه بيقل.",
+   "wrong": "الخيار «أصفر فاتح وصافي» — ده بول طبيعي، عكس البيلة الدموية.",
+   "ar": "لون البول المميز في التهاب الكلية الحاد بعد العدوى العقدية هو:"
+  },
+  {
+   "id": "lec7-m5",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 5,
+   "q": "The initial edema of PSAGN is typically:",
+   "opts": [
+    "Edema limited to the feet only",
+    "Ascites with scrotal swelling",
+    "Severe generalized edema from the start",
+    "Periorbital puffiness"
+   ],
+   "ans": "D",
+   "why": "الوذمة في PSAGN بتبدأ خفيفة حول العينين (periorbital) وفي الوش، وممكن توصل لمتوسطة مع وذمة الأطراف، ونادرًا وذمة معممة شديدة.",
+   "wrong": "الخيار «استسقاء مع تورم الصفن» — ده من صور المتلازمة الكلوية.",
+   "ar": "تبدأ وذمة التهاب الكلية الحاد عادةً بـ:"
+  },
+  {
+   "id": "lec7-m6",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 6,
+   "q": "The temperature in PSAGN initially rises to 40 °C and then:",
+   "opts": [
+    "Falls to 37.5 °C within one week",
+    "Remains above 39 °C for more than a month",
+    "Falls to normal within two hours",
+    "Rises further every day"
+   ],
+   "ans": "A",
+   "why": "الحرارة بتبدأ مرتفعة لحد 40 درجة، وبعدها بترجع عادةً لـ 37.5 خلال أسبوع.",
+   "wrong": "الخيار «تفضل فوق 39 شهر» — النمط المذكور هو الرجوع لأسبوع.",
+   "ar": "ترتفع الحرارة في التهاب الكلية الحاد إلى 40 درجة ثم:"
+  },
+  {
+   "id": "lec7-m7",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 7,
+   "q": "Cerebral symptoms in PSAGN usually disappear when:",
+   "opts": [
+    "The child is given antibiotics",
+    "Urine output increases only",
+    "Blood pressure is reduced",
+    "The child starts a low protein diet"
+   ],
+   "ans": "C",
+   "why": "الأعراض المخية ممكن تحصل وتختفي لما ضغط الدم ينزل، لأنها مرتبطة بارتفاع الضغط.",
+   "wrong": "الخيار «زيادة إدرار البول بس» — الأعراض المخية مرتبطة بالضغط.",
+   "ar": "تختفي الأعراض المخية في التهاب الكلية الحاد عادةً عندما:"
+  },
+  {
+   "id": "lec7-m8",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 8,
+   "q": "Standard urinalysis in PSAGN consistently shows:",
+   "opts": [
+    "Glucose and ketones",
+    "Albumin and red blood cells",
+    "Bilirubin and urobilinogen in the urine",
+    "Nitrites and casts only"
+   ],
+   "ans": "B",
+   "why": "تحليل البول بيظهر زلال وكريات دم حمراء بشكل ثابت، ومع الحالات الشديدة: صداع وتوعك وحرارة عالية وارتفاع ضغط شديد وقلة أو انقطاع البول وهبوط قلبي.",
+   "wrong": "الخيار «جلوكوز وأجسام كيتونية» — دي بتدل على مشاكل تانية زي السكر أو المجاعة.",
+   "ar": "يُظهر تحليل البول في التهاب الكلية الحاد بشكل ثابت:"
+  },
+  {
+   "id": "lec7-m9",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 9,
+   "q": "Which is a complication of PSAGN?",
+   "opts": [
+    "Hypertensive encephalopathy",
+    "Nephrotic syndrome with massive protein loss",
+    "Diabetes insipidus",
+    "Renal rickets"
+   ],
+   "ans": "A",
+   "why": "من مضاعفات PSAGN: اعتلال الدماغ بارتفاع الضغط، وهبوط القلب والوذمة الرئوية، والفشل الكلوي الحاد.",
+   "wrong": "الخيار «المتلازمة الكلوية» — دي مرض منفصل مش مضاعفة لـ PSAGN.",
+   "ar": "أي مما يلي يُعد من مضاعفات التهاب الكلية الحاد بعد العدوى العقدية؟"
+  },
+  {
+   "id": "lec7-m10",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 10,
+   "q": "The prognosis of PSAGN is that about 95% of children:",
+   "opts": [
+    "Need dialysis for life",
+    "Develop chronic renal failure",
+    "Recover completely",
+    "Develop hypertension permanently"
+   ],
+   "ans": "C",
+   "why": "أكتر من 95% بيشفوا تمامًا، لكن التهاب الكلية المتكرر ممكن يؤدي لفشل كلوي مزمن، والوفاة ممكنة في المرحلة الحادة لو ما اتعالجتش كويس.",
+   "wrong": "الخيار «يفضلوا محتاجين غسيل طول العمر» — ده نادر جدًا وليس القاعدة.",
+   "ar": "يشفى حوالي 95% من أطفال التهاب الكلية الحاد شفاءً:"
+  },
+  {
+   "id": "lec7-m11",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 11,
+   "q": "The treatment of PSAGN is primarily:",
+   "opts": [
+    "Long-term antibiotics",
+    "High-dose corticosteroids",
+    "Immediate dialysis in the first 24 hours",
+    "Supportive and symptomatic"
+   ],
+   "ans": "D",
+   "why": "مفيش علاج دوائي نوعي لـ PSAGN؛ الإدارة داعمة وعلاج للأعراض، مع حجز ومتابعة الوزن والضغط وإدرار البول ووظائف الكلى، وعلاج العدوى العقدية.",
+   "wrong": "الخيار «كورتيزون بجرعات عالية» — الكورتيزون هو علاج المتلازمة الكلوية مش PSAGN.",
+   "ar": "علاج التهاب الكلية الحاد بعد العدوى العقدية أساسًا:"
+  },
+  {
+   "id": "lec7-m12",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 12,
+   "q": "A decrease in urinary output in PSAGN is an early sign of:",
+   "opts": [
+    "Improved hydration",
+    "Acute renal failure",
+    "Recovery of the glomeruli",
+    "Overhydration"
+   ],
+   "ans": "B",
+   "why": "قلة إدرار البول من أوائل علامات الفشل الكلوي الحاد، عشان كده لازم متابعة الوزن والضغط والإدرار ووظائف الكلى.",
+   "wrong": "الخيار «تحسن الترطيب» — العكس؛ قلة الإدرار علامة إنذار.",
+   "ar": "قلة إدرار البول في التهاب الكلية الحاد علامة مبكرة على:"
+  },
+  {
+   "id": "lec7-m13",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 13,
+   "q": "Bed rest in acute glomerulonephritis is essential until:",
+   "opts": [
+    "The blood pressure is normal for one day",
+    "The edema disappears completely",
+    "The urine is free of blood cells",
+    "The child asks to play again"
+   ],
+   "ans": "C",
+   "why": "الراحة في السرير ضرورية في المرحلة الحادة ولحد ما البول يبقى خاليًا نسبيًا من كريات الدم، مع منع التعرض للبرد وتهوية الغرفة جيدًا.",
+   "wrong": "الخيار «اختفاء الوذمة تمامًا» — المعيار هو البول مش الوذمة.",
+   "ar": "الراحة في السرير في التهاب الكلية الحاد ضرورية حتى:"
+  },
+  {
+   "id": "lec7-m14",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 14,
+   "q": "When fluid intake is restricted in PSAGN, the allowed 24-hour amount should be:",
+   "opts": [
+    "Given mostly at night before sleep",
+    "Mostly given in the daytime hours",
+    "Given all at once early in the morning",
+    "Given only with meals"
+   ],
+   "ans": "B",
+   "why": "لو السوائل محسوبة، الكمية المسموحة على 24 ساعة بتتقسم على اليوم، وأغلبها بالنهار عشان الطفل ينام بالليل، مع شارت المدخول والمخرج.",
+   "wrong": "الخيار «تُعطى معظمها ليلًا» — ده بيقطع نوم الطفل وبيتعارض مع الراحة.",
+   "ar": "عند تقييد السوائل في التهاب الكلية الحاد، تُقسم الكمية المسموحة على 24 ساعة بحيث:"
+  },
+  {
+   "id": "lec7-m15",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 15,
+   "q": "The diet permitted in mild PSAGN is:",
+   "opts": [
+    "A fluid-only diet",
+    "A strict salt-free diet",
+    "A protein-free diet",
+    "A regular diet"
+   ],
+   "ans": "D",
+   "why": "النظام العادي مسموح في الحالات الخفيفة، ومع ارتفاع الضغط والوذمة بيبقى فيه تقييد متوسط للملح والبروتين.",
+   "wrong": "الخيار «نظام خالي الملح تمامًا» — التقييد متوسط ومش مطلق في كل الحالات.",
+   "ar": "النظام الغذائي المسموح في حالات التهاب الكلية الخفيفة هو:"
+  },
+  {
+   "id": "lec7-m16",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 16,
+   "q": "If cerebral manifestations appear in PSAGN, the nurse should:",
+   "opts": [
+    "A crib with raised sides",
+    "Put the child in a prone position",
+    "Restrict all fluids immediately",
+    "Stop monitoring the blood pressure"
+   ],
+   "ans": "A",
+   "why": "لو ظهرت أعراض مخية من ارتفاع الضغط، الطفل بيتحط في سرير بحواجز مرفوعة لحمايته، مع متابعة العلامات الحيوية وخصوصًا الضغط.",
+   "wrong": "الخيار «وقف متابعة الضغط» — ده عكس المطلوب؛ الضغط هو المفتاح.",
+   "ar": "إذا ظهرت أعراض مخية في التهاب الكلية الحاد يجب على التمريض:"
+  },
+  {
+   "id": "lec7-m17",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 17,
+   "q": "Nephrotic syndrome is characterized biochemically by:",
+   "opts": [
+    "Raised serum albumin with a low cholesterol level",
+    "Massive proteinuria with hypoalbuminemia",
+    "Blood and casts without protein",
+    "Normal glomerular permeability to protein"
+   ],
+   "ans": "B",
+   "why": "المتلازمة الكلوية: زيادة نفاذية الكبيبات لبروتين البلازما، فبيفقد بروتين بكميات كبيرة في البول، وينتج نقص ألبومين الدم اللي بيقلل الضغط الأسموزي فتتجمع السوائل في الأنسجة والتجاويف، ومعاها ارتفاع الكوليسترول.",
+   "wrong": "الخيار «نفاذية طبيعية للبروتين» — العكس هو أساس المرض.",
+   "ar": "تتميز المتلازمة الكلوية كيميائيًا بـ:"
+  },
+  {
+   "id": "lec7-m18",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 18,
+   "q": "Hypoalbuminemia in nephrotic syndrome leads to fluid accumulation in:",
+   "opts": [
+    "Abdominal and thoracic cavities",
+    "The brain and spinal cord only",
+    "The joint spaces only, mainly the knees",
+    "The pleural space only"
+   ],
+   "ans": "A",
+   "why": "نقص الألبومين بيقلل الضغط الأسموزي، فتتجمع السوائل في الفراغات بين الخلايا والتجاويف، وخصوصًا البريتوني (استسقاء) والصدر (انصباب جنبي) والصفن (قيلة مائية).",
+   "wrong": "الخيار «المخ والحبل الشوكي فقط» — التجمع بيحصل في التجاويف والأنسجة مش في الجهاز العصبي.",
+   "ar": "يؤدي نقص ألبومين الدم في المتلازمة الكلوية إلى تجمع السوائل في:"
+  },
+  {
+   "id": "lec7-m19",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 19,
+   "q": "The shift of fluid to the interstitial spaces in nephrotic syndrome stimulates secretion of:",
+   "opts": [
+    "Parathyroid hormone only",
+    "Insulin and glucagon",
+    "Thyroid hormones",
+    "ADH and aldosterone"
+   ],
+   "ans": "D",
+   "why": "انتقال السوائل من البلازما للفراغات البينية بيقلل حجم السائل الوعائي، وده بيحفز إفراز الهرمون المضاد للإدرار والألدوستيرون، فيؤدي لإعادة امتصاص الصوديوم والماء.",
+   "wrong": "الخيار «الأنسولين والجلوكاجون» — مالهم علاقة بتنظيم السوائل ده.",
+   "ar": "تحفيز انتقال السوائل إلى الفراغات البينية في المتلازمة الكلوية يؤدي لإفراز:"
+  },
+  {
+   "id": "lec7-m20",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 20,
+   "q": "The average age of onset of nephrotic syndrome is:",
+   "opts": [
+    "Under 1 year",
+    "10 to 14 years",
+    "2 to 7 years",
+    "At birth"
+   ],
+   "ans": "C",
+   "why": "متوسط العمر من 2 لـ 7 سنين، وشائع في سنوات ما قبل المدرسة، ونادر تحت سنة، والذكور أكتر من الإناث بنسبة 2:1.",
+   "wrong": "الخيار «من 10 لـ 14 سنة» — ده سن المراهقة، والمرض شائع في ما قبل المدرسة.",
+   "ar": "متوسط العمر عند بداية المتلازمة الكلوية هو:"
+  },
+  {
+   "id": "lec7-m21",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 21,
+   "q": "The main presenting manifestation of nephrotic syndrome is:",
+   "opts": [
+    "Edema",
+    "Gross hematuria",
+    "Severe hypertension",
+    "High fever"
+   ],
+   "ans": "A",
+   "why": "الوذمة هي العرض الأساسي: تبدأ انتفاخ حول العينين ووذمة انطباعية بالكعبين، وبتزيد وبتعمم، مع زيادة سريعة في الوزن ونقص إدرار البول وألم وصعوبة تنفس بسبب الاستسقاء والانصباب.",
+   "wrong": "الخيار «بيلة دموية عيانية» — دي علامة التهاب الكلية الحاد أكتر.",
+   "ar": "العرض الرئيسي في المتلازمة الكلوية هو:"
+  },
+  {
+   "id": "lec7-m22",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 22,
+   "q": "Blood pressure in nephrotic syndrome is usually:",
+   "opts": [
+    "Equal to the intracranial pressure",
+    "Markedly elevated from the start",
+    "Absent in the first week",
+    "Normal or slightly decreased"
+   ],
+   "ans": "D",
+   "why": "الضغط في المتلازمة الكلوية طبيعي أو أقل شوية، لكن لو فيه قصور كلوي متقدم بيظهر ارتفاع الضغط، وفي المرحلة النهائية: هبوط قلب وارتفاع ضغط وبيلة دموية.",
+   "wrong": "الخيار «مرتفع بشدة من البداية» — ده في التهاب الكلية الحاد.",
+   "ar": "يكون ضغط الدم في المتلازمة الكلوية عادةً:"
+  },
+  {
+   "id": "lec7-m23",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 23,
+   "q": "Which is a complication of nephrotic syndrome?",
+   "opts": [
+    "Hypertensive encephalopathy",
+    "Susceptibility to infection",
+    "Pulmonary fibrosis with clubbing",
+    "Diabetes insipidus"
+   ],
+   "ans": "B",
+   "why": "من مضاعفات المتلازمة الكلوية: زيادة القابلية للعدوى، والجلطات الشريانية أو الوريدية.",
+   "wrong": "الخيار «اعتلال الدماغ بارتفاع الضغط» — ده مضاعفة لالتهاب الكلية الحاد.",
+   "ar": "أي مما يلي يُعد من مضاعفات المتلازمة الكلوية؟"
+  },
+  {
+   "id": "lec7-m24",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 24,
+   "q": "The primary goal of treatment in nephrotic syndrome is to:",
+   "opts": [
+    "Raise the serum cholesterol",
+    "Increase urinary protein loss",
+    "Reduce protein excretion",
+    "Increase salt retention"
+   ],
+   "ans": "C",
+   "why": "الهدف الأساسي تقليل فقد البروتين في البول والحفاظ على بول خالٍ من البروتين، والخطوط الأساسية: كورتيكوستيرويدات لتقليل البيلة البروتينية، ومضادات ميكروبات لو حصلت عدوى، ومدرات لتقليل الوذمة.",
+   "wrong": "الخيار «زيادة فقد البروتين في البول» — ده عكس الهدف تمامًا.",
+   "ar": "الهدف الأساسي من علاج المتلازمة الكلوية هو:"
+  },
+  {
+   "id": "lec7-m25",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 25,
+   "q": "Corticosteroids in nephrotic syndrome are given mainly to:",
+   "opts": [
+    "Increase urine output instantly",
+    "Cure the underlying infection",
+    "Lower the blood pressure",
+    "Decrease proteinuria"
+   ],
+   "ans": "D",
+   "why": "الغرض الأساسي من الكورتيكوستيرويدات هو تقليل البيلة البروتينية، ومعاها مضادات ميكروبات لو حصلت عدوى ومدرات لتقليل الوذمة.",
+   "wrong": "الخيار «علاج العدوى المسببة» — العدوى بتتعالج بمضادات ميكروبات.",
+   "ar": "تُعطى الكورتيكوستيرويدات في المتلازمة الكلوية أساسًا من أجل:"
+  },
+  {
+   "id": "lec7-m26",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 26,
+   "q": "In caring for edematous skin in nephrotic syndrome, the nurse should:",
+   "opts": [
+    "Keep the skin dry by avoiding bathing",
+    "Apply adhesive tape to secure pads",
+    "Never use adhesive tape on the skin",
+    "Restrict genital bathing to once a week"
+   ],
+   "ans": "C",
+   "why": "الجلد المتورم بيتحافظ عليه نضيف وجاف، والمنطقة التناسلية بتتغسل كذا مرة في اليوم وبتتدعم بوسادة طرية مثبتة بحزام T، وممنوع استخدام اللاصق على الجلد المتورم، وبيتحط وسادة بين الركبتين، وقطن بين أسطح الجلد، والعينين بتغسل بمحلول ملح دافئ.",
+   "wrong": "الخيار «استخدام اللاصق لتثبيت الوسادة» — ممنوع تمامًا لأنه بيجرح الجلد المتورم.",
+   "ar": "في رعاية الجلد المتورم في المتلازمة الكلوية يجب على التمريض:"
+  },
+  {
+   "id": "lec7-m27",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 27,
+   "q": "The fluid allowance in nephrotic syndrome is calculated as:",
+   "opts": [
+    "Urine output plus 400 cc",
+    "24-hour urine only",
+    "Body weight in kg × 100 cc",
+    "Half of the daily urine output"
+   ],
+   "ans": "A",
+   "why": "السوائل المسموحة = بول 24 ساعة + الفقد غير المحسوس (400 مل)، والنظام عالي الكربوهيدرات والدهون لتوفير الطاقة ومنع استخدام البروتين كمصدر طاقة، ووجبات صغيرة متكررة لفقد الشهية.",
+   "wrong": "الخيار «بول 24 ساعة فقط» — ناقص الفقد غير المحسوس 400 مل.",
+   "ar": "تُحسب كمية السوائل المسموحة في المتلازمة الكلوية كالتالي:"
+  },
+  {
+   "id": "lec7-m28",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 28,
+   "q": "If the kidney fails to function in nephrotic syndrome, protein is restricted for the first 2 days and then given as:",
+   "opts": [
+    "Five grams per kilogram of body weight",
+    "Half a gram per kg",
+    "No protein at all for a month",
+    "Two grams per kilogram only"
+   ],
+   "ans": "B",
+   "why": "لو الكلية فشلت في وظيفتها بيتقيد البروتين أول يومين، وبعدها بيتعطى نصف جرام لكل كجم من وزن الجسم، والنظام بيفضل متوازن وكامل.",
+   "wrong": "الخيار «منع البروتين شهر كامل» — التقييد مؤقت ثم نصف جرام/كجم.",
+   "ar": "إذا فشلت الكلية في أداء وظيفتها في المتلازمة الكلوية، يُقيَّد البروتين أول يومين ثم يُعطى:"
+  },
+  {
+   "id": "lec7-m29",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 29,
+   "q": "Before a paracentesis for ascites, the child should:",
+   "opts": [
+    "Lie flat on the abdomen",
+    "Drink a large amount of fluid",
+    "Void urine",
+    "Take a laxative"
+   ],
+   "ans": "C",
+   "why": "قبل البزل: الطفل بيتبول أولًا، والتمريض بيساعد في الإجراء، وبعدها بيتم تطبيق حزام بطني، ومتابعة حالة الطفل وكمية ولون السائل المسحوب، ووضع نصف جلوس لو الاستسقاء بيعوق التنفس.",
+   "wrong": "الخيار «شرب كمية كبيرة من السوائل» — ده بيزيد الاستسقاء ومش مطلوب قبل الإجراء.",
+   "ar": "قبل إجراء البزل لعلاج الاستسقاء يجب أن:"
+  },
+  {
+   "id": "lec7-m30",
+   "k": "mcq",
+   "lec": "lec7",
+   "num": 30,
+   "q": "An important part of the discharge plan for nephrotic syndrome is teaching the mother to:",
+   "opts": [
+    "Test urine for protein",
+    "Stop steroids when the edema clears",
+    "Give a high-salt diet",
+    "Avoid all vaccinations for life"
+   ],
+   "ans": "A",
+   "why": "من خطة الخروج: مناقشة النظام الغذائي، وإعطاء الأدوية، والوقاية من العدوى، ورعاية الجلد، والحاجة للمتابعة الطبية المستمرة، وتعليم الأم اختبار البول للبروتين لمعرفة الانتكاس.",
+   "wrong": "الخيار «إيقاف الكورتيزون عند اختفاء الوذمة» — خطر شديد؛ الإيقاف لازم يكون بإشراف الطبيب.",
+   "ar": "من أهم عناصر خطة الخروج في المتلازمة الكلوية تعليم الأم:"
+  },
+  {
+   "id": "lec7-tf1",
+   "k": "tf",
+   "lec": "lec7",
+   "num": 1,
+   "q": "PSAGN may follow either a pharyngeal or a skin infection with group A beta-hemolytic streptococcus.",
+   "ans": "T",
+   "why": "المرض بييجي بعد عدوى سابقة بالمكور العقدي في البلعوم (1–2 أسبوع) أو الجلد (3–6 أسابيع).",
+   "wrong": "لو قلت «غلط» يبقى فاتك إن عدوى الجلد كمان من الأسباب.",
+   "ar": "قد يحدث التهاب الكلية الحاد بعد عدوى بلعومية أو جلدية بالمكور العقدي بيتا الانحلالي."
+  },
+  {
+   "id": "lec7-tf2",
+   "k": "tf",
+   "lec": "lec7",
+   "num": 2,
+   "q": "Many cases of PSAGN are asymptomatic and discovered accidentally on urine examination.",
+   "ans": "T",
+   "why": "كثير من الحالات بدون أعراض وبتتكتشف بالصدفة لما البول بيتحلل لسبب تاني.",
+   "wrong": "لو قلت «غلط» يبقى افترضت إن كل الحالات أعراضها واضحة.",
+   "ar": "كثير من حالات التهاب الكلية الحاد بدون أعراض وتُكتشف صدفة عند تحليل البول."
+  },
+  {
+   "id": "lec7-tf3",
+   "k": "tf",
+   "lec": "lec7",
+   "num": 3,
+   "q": "Hypertension is one of the clinical manifestations of PSAGN.",
+   "ans": "T",
+   "why": "من مظاهر PSAGN: بيلة دموية عيانية، ووذمة حول العينين، وارتفاع ضغط الدم، وحرارة مرتفعة في البداية.",
+   "wrong": "لو قلت «غلط» يبقى فاتك إن الضغط المرتفع من المظاهر الأساسية.",
+   "ar": "ارتفاع ضغط الدم من المظاهر الإكلينيكية لالتهاب الكلية الحاد بعد العدوى العقدية."
+  },
+  {
+   "id": "lec7-tf4",
+   "k": "tf",
+   "lec": "lec7",
+   "num": 4,
+   "q": "There is a specific pharmacological treatment that cures PSAGN.",
+   "ans": "F",
+   "why": "مفيش علاج دوائي نوعي؛ الإدارة داعمة وعلاج للأعراض، ومتابعة الوزن والضغط والإدرار ووظائف الكلى، وعلاج العدوى العقدية.",
+   "wrong": "العبارة نسبت للمرض علاجًا نوعيًا غير موجود.",
+   "ar": "يوجد علاج دوائي نوعي يشفي التهاب الكلية الحاد بعد العدوى العقدية."
+  },
+  {
+   "id": "lec7-tf5",
+   "k": "tf",
+   "lec": "lec7",
+   "num": 5,
+   "q": "The child with PSAGN should be dressed warmly to prevent chilling during the acute stage.",
+   "ans": "T",
+   "why": "من الرعاية التمريضية: منع تعرض الطفل للبرد بلبس دافئ طول المرحلة الحادة، ووضعه في غرفة جيدة التهوية ومريحة.",
+   "wrong": "لو قلت «غلط» يبقى فاتك إجراء بسيط لكن مهم في المحاضرة.",
+   "ar": "يجب تدفئة الطفل المصاب بالتهاب الكلية الحاد لمنع التعرض للبرد أثناء المرحلة الحادة."
+  },
+  {
+   "id": "lec7-tf6",
+   "k": "tf",
+   "lec": "lec7",
+   "num": 6,
+   "q": "Weighing in PSAGN should be done at the same time daily and under the same circumstances.",
+   "ans": "T",
+   "why": "الوزن بيتقاس كل يوم في نفس الوقت وتحت نفس الظروف عشان يكشف أي زيادة في الوذمة.",
+   "wrong": "لو قلت «غلط» يبقى فاتك شرط ثبات ظروف الوزن.",
+   "ar": "يجب وزن الطفل في التهاب الكلية الحاد في نفس الوقت يوميًا وتحت نفس الظروف."
+  },
+  {
+   "id": "lec7-tf7",
+   "k": "tf",
+   "lec": "lec7",
+   "num": 7,
+   "q": "In nephrotic syndrome the serum cholesterol is elevated.",
+   "ans": "T",
+   "why": "من مكونات المتلازمة الكلوية: ارتفاع الكوليسترول في الدم (hyperlipidemia).",
+   "wrong": "لو قلت «غلط» يبقى فاتك أحد المكونات الأربعة للمتلازمة.",
+   "ar": "يرتفع الكوليسترول في الدم في المتلازمة الكلوية."
+  },
+  {
+   "id": "lec7-tf8",
+   "k": "tf",
+   "lec": "lec7",
+   "num": 8,
+   "q": "Nephrotic syndrome is more common in girls than in boys.",
+   "ans": "F",
+   "why": "الذكور أكتر إصابة من الإناث بنسبة 2:1، زي التهاب الكلية الحاد كمان.",
+   "wrong": "العبارة عكست نسبة الجنس.",
+   "ar": "المتلازمة الكلوية أكثر شيوعًا في الإناث منها في الذكور."
+  },
+  {
+   "id": "lec7-tf9",
+   "k": "tf",
+   "lec": "lec7",
+   "num": 9,
+   "q": "A high carbohydrate and fat diet is given in nephrotic syndrome to prevent using protein as a source of energy.",
+   "ans": "T",
+   "why": "النظام عالي الكربوهيدرات والدهون بيوفر الطاقة عشان البروتين ما يتكسروش كمصدر طاقة، والبروتين بيتحدد حسب درجة خلل الكلية.",
+   "wrong": "لو قلت «غلط» يبقى فاتك الهدف من زيادة الكربوهيدرات والدهون.",
+   "ar": "يُعطى نظام عالي الكربوهيدرات والدهون في المتلازمة الكلوية لمنع استخدام البروتين كمصدر للطاقة."
+  },
+  {
+   "id": "lec7-tf10",
+   "k": "tf",
+   "lec": "lec7",
+   "num": 10,
+   "q": "In heart failure complicating nephrotic syndrome the child needs rest, a semi-sitting position and oxygen therapy.",
+   "ans": "T",
+   "why": "في هبوط القلب: راحة ووضع نصف جلوس وأكسجين، وفي الاستسقاء ممكن وضع نصف جلوس كذلك مع احتمال بزل البطن.",
+   "wrong": "لو قلت «غلط» يبقى فاتك تدبير هبوط القلب في المحاضرة.",
+   "ar": "في حالة هبوط القلب المصاحب للمتلازمة الكلوية يحتاج الطفل راحة ووضع نصف جلوس وعلاجًا بالأكسجين."
+  },
+  {
+   "id": "lec7-mat1",
+   "k": "mat",
+   "lec": "lec7",
+   "num": 1,
+   "q": "Urinary disorders: findings and care",
+   "instr": "Match each item with the statement that belongs to it.",
+   "colA": [
+    "PSAGN",
+    "Nephrotic syndrome",
+    "Edema in nephrotic syndrome",
+    "Ascites care",
+    "Discharge teaching in nephrosis"
+   ],
+   "colB": [
+    "Tea-colored urine with periorbital edema and hypertension",
+    "Massive proteinuria with hypoalbuminemia and hyperlipidemia",
+    "Pitting edema of the ankles that becomes generalized",
+    "Semi-sitting position with preparation for paracentesis",
+    "Teaching the mother to test urine for protein to detect relapse",
+    "Raising the sides of the crib for cerebral manifestations"
+   ],
+   "ans": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "why": "PSAGN: بول بلون الشاي ووذمة حول العينين وارتفاع ضغط. المتلازمة الكلوية: بيلة بروتينية غزيرة ونقص ألبومين وارتفاع كوليسترول. وذمتها: انطباعية بالكعبين وبتعمم. الاستسقاء: وضع نصف جلوس وتحضير للبزل. وتعليم الخروج: اختبار البول للبروتين لمعرفة الانتكاس. أما رفع حواجز السرير فده للأعراض المخية في PSAGN، وهو الخيار الزيادة.",
+   "wrong": "",
+   "ar": "اضطرابات الجهاز البولي: النتائج والرعاية — صِل كل بند بالعبارة التي تخصه."
+  }
+ ]
+}
