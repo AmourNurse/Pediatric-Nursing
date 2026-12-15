@@ -319,7 +319,7 @@ function renderHome(){
   const all=document.createElement('button'); all.className='lec'; all.dataset.lec='all';
   const bpa = bestOf('all');
   all.innerHTML = `<span class="no">Σ</span><span class="t"><b>All lectures</b><small>every theory lecture that is ready, in book order</small></span>`+
-    (bpa?`<span class="best" dir="rtl">أفضل ${bpa}%</span>`:'')+`<span class="c">${DATA.items.length}</span>`;
+    (bpa?`<span class="best" dir="rtl">أفضل ${bpa}%</span>`:'')+`<span class="c">${DATA.items.filter(i=>i.lec!=='final').length}</span>`;
   all.onclick = ()=> openLecture(activeMode, 'all');
   list.appendChild(all);
   const finToc = TOC.find(t=>t.final);
