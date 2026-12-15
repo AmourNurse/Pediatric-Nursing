@@ -112,6 +112,7 @@ select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);bac
 .ayahcard::before{content:"";position:absolute;inset:5px;border:1px solid var(--warn);border-radius:11px;opacity:.4;pointer-events:none}
 .ayahcard .verse{position:relative;direction:rtl;font-family:"Noto Naskh Arabic","Traditional Arabic","Segoe UI Arabic",Georgia,serif;font-size:21px;line-height:2.1;font-weight:600;color:var(--brand);padding:0 6px}
 .ayahcard .cite{position:relative;display:inline-block;margin-top:10px;padding-top:8px;border-top:1px solid var(--line);direction:rtl;font-size:12.5px;color:var(--muted)}
+.lec.final{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand) inset}
 .lec.locked{opacity:.5;cursor:default;box-shadow:none}
 .lec.locked:hover{border-color:var(--line)}
 </style>
@@ -121,7 +122,6 @@ select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);bac
   <header class="top">
     <div class="brand">Amour</div>
     <div class="spacer"></div>
-    <a class="iconbtn" href="index.html" title="البنك العملي" style="text-decoration:none;font-size:13px" dir="rtl">عملي</a>
     <button class="iconbtn" id="btnSound" title="Sound" aria-pressed="true"><//button>
     <button class="iconbtn" id="btnTheme" title="Dark mode" aria-pressed="false"><//button>
   </header>
@@ -204,7 +204,8 @@ const TOC = [
  {id:'lec7', no:'7', en:'Urinary system disorders', ar:'اضطرابات الجهاز البولي', page:'54-61'},
  {id:'lec8', no:'8', en:'Blood disorders', ar:'أمراض الدم', page:'62-70'},
  {id:'lec9', no:'9', en:'Cardiovascular disorders', ar:'اضطرابات القلب والأوعية', page:'71-82'},
- {id:'lec10', no:'10', en:'Nervous system disorders', ar:'اضطرابات الجهاز العصبي', page:'83-97'}
+ {id:'lec10', no:'10', en:'Nervous system disorders', ar:'اضطرابات الجهاز العصبي', page:'83-97'},
+ {id:'final', no:'11', en:'Final exam — all ten lectures', ar:'امتحان الفاينال — العشر محاضرات', page:'3-97', file:'final.json', final:true}
 ];
 const DATA = {lectures: [], items: []};
 
@@ -259,7 +260,7 @@ function wrongIds(lec){
   const w = wrongAll();
   const keys = lec==='all' ? Object.keys(w).reduce((a,k)=>a.concat(Object.keys(w[k]||{})),[]) : Object.keys(w[lec]||{});
   const set = new Set(keys);
-  return DATA.items.filter(i=>set.has(i.id) && i.k!=='essay' && (lec==='all'||i.lec===lec)).map(i=>i.id);
+  return DATA.items.filter(i=>set.has(i.id) && i.k!=='essay' && (lec==='all'? i.lec!=='final' : i.lec===lec)).map(i=>i.id);
 }
 function wrongCount(lec){ return wrongIds(lec).length; }
 function origNo(it){ return (BY[it.lec]||[]).findIndex(x=>x.id===it.id)+1; }
@@ -288,6 +289,7 @@ function pageLabel(p){
 function renderHome(){
   const list = el('lecList'); list.innerHTML='';
   TOC.forEach(t=>{
+    if(t.final) return;
     const l = LEC[t.id];
     const wrap=document.createElement('div'); wrap.className='lecwrap';
     const b=document.createElement('button'); b.className='lec'; b.dataset.lec=t.id;
@@ -320,7 +322,28 @@ function renderHome(){
     (bpa?`<span class="best" dir="rtl">أفضل ${bpa}%</span>`:'')+`<span class="c">${DATA.items.length}</span>`;
   all.onclick = ()=> openLecture(activeMode, 'all');
   list.appendChild(all);
-  const fc=el('footCount'); if(fc) fc.textContent=DATA.items.length;
+  const finToc = TOC.find(t=>t.final);
+  const fin = finToc && LEC['final'];
+  if(finToc && fin && fin.count){
+    const fw=document.createElement('div'); fw.className='lecwrap';
+    const fb=document.createElement('button'); fb.className='lec final'; fb.dataset.lec='final';
+    const fbp = bestOf('final');
+    fb.innerHTML = `<span class="no">★</span><span class="t"><b>${finToc.en}</b><small dir="rtl">${finToc.ar}</small></span>`+
+      `<span class="pg">${pageLabel(finToc.page)}</span>`+
+      (fbp?`<span class="best" dir="rtl">أفضل ${fbp}%</span>`:'')+`<span class="c">${fin.count}</span>`;
+    fb.onclick = ()=> openLecture(activeMode, 'final');
+    fw.appendChild(fb);
+    const fwc = wrongCount('final');
+    if(fwc){
+      const rb=document.createElement('button'); rb.className='lecRetry'; rb.dataset.retry='final';
+      rb.title='حل الأسئلة اللي غلطت فيها في الفاينال';
+      rb.innerHTML = `<span class="n">${fwc}</span><span dir="rtl">غلط</span>`;
+      rb.onclick = ()=>{ start('retry', 'final'); };
+      fw.appendChild(rb);
+    }
+    list.appendChild(fw);
+  }
+  const fc=el('footCount'); if(fc) fc.textContent=DATA.items.filter(i=>i.lec!=='final').length;
 }
 let activeMode='study';
 document.querySelectorAll('.mode').forEach(b=>{
@@ -328,7 +351,7 @@ document.querySelectorAll('.mode').forEach(b=>{
 });
 
 function queueFor(mode, lec){
-  let items = lec==='all' ? DATA.items.slice() : (BY[lec]||[]).slice();
+  let items = lec==='all' ? DATA.items.filter(i=>i.lec!=='final') : (BY[lec]||[]).slice();
   if(mode==='review') items = DATA.items.filter(i=>i.flag||i.gap);
   if(mode==='retry'){ const ids=wrongIds(lec); items = ids.map(id=>DATA.items.find(i=>i.id===id)).filter(Boolean); }
   if(mode==='ordering') items = items.filter(i=>i.k==='ord');
@@ -339,7 +362,8 @@ function queueFor(mode, lec){
 function start(mode, lec){
   const q = queueFor(mode, lec);
   if(!q.length){ toast(mode==='retry' ? 'مفيش أسئلة غلطت فيها هنا — كل حاجة صح' : 'Nothing in this lecture for that mode'); return; }
-  S = {screen:'quiz', mode, lec, queue:q.map(i=>i.id), idx:0, picks:{}, perm:{}, reveal:(mode==='reveal'), startedAt:Date.now(), endsAt:(mode==='exam'? Date.now()+ (S.examMinutes||30)*60000 : 0), done:false};
+  const mins = lec==='final' ? 120 : (S.examMinutes||30);
+  S = {screen:'quiz', mode, lec, queue:q.map(i=>i.id), idx:0, picks:{}, perm:{}, reveal:(mode==='reveal'), startedAt:Date.now(), endsAt:(mode==='exam'? Date.now()+ mins*60000 : 0), done:false, mins};
   show('quiz');
   el('timer').classList.toggle('hidden', mode!=='exam');
   el('btnAr').setAttribute('aria-pressed','false');
@@ -653,7 +677,7 @@ load(); applyTheme(); setSoundIcon(); buildIndex(); renderHome();
 async function boot(){
   const res = await Promise.all(TOC.map(async t=>{
     try{
-      const r = await fetch(t.id.replace('lec','t')+'.json', {cache:'no-store'});
+      const r = await fetch(t.file || (t.id.replace('lec','t')+'.json'), {cache:'no-store'});
       if(!r.ok) return null;
       const d = await r.json();
       const items = (d.items||[]).map(i=>Object.assign({}, i, {lec:t.id}));
