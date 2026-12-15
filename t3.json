@@ -29,7 +29,7 @@
    "num": 2,
    "q": "The main purpose of the Apgar score is to:",
    "opts": [
-    "Measure the newborn's feeding ability",
+    "Measure the newborn's feeding ability and swallowing in the first hours of life",
     "Determine the newborn's gestational age",
     "Detect congenital anomalies of the newborn",
     "Assess the newborn's immediate adjustment to extra-uterine life"
@@ -47,7 +47,7 @@
    "q": "Which five items are scored in the Apgar score?",
    "opts": [
     "Heart rate, cry and breathing, color, movement and tone, grimace",
-    "Weight, length, head, chest, temperature",
+    "Weight, length, head circumference, chest circumference and temperature",
     "Pulse, blood pressure, respiration, reflexes, urine output",
     "Gestational age, birth weight, feeding, crying, sleep"
    ],
@@ -98,7 +98,7 @@
    "q": "Which finding describes the normal posture of the newborn?",
    "opts": [
     "Marked flexion of the head and extremities toward the chest and abdomen",
-    "Complete extension of all limbs",
+    "Complete extension of all limbs with the arms held away from the trunk",
     "Asymmetrical posture with one arm extended",
     "Flaccid posture with no resistance"
    ],
@@ -117,7 +117,7 @@
     "A sign of sepsis",
     "A sign of cyanotic heart disease",
     "A normal finding called acrocyanosis",
-    "A sign of respiratory distress"
+    "A sign of respiratory distress that requires immediate oxygen therapy"
    ],
    "ans": "C",
    "why": "زرقة اليدين والقدمين (acrocyanosis) طبيعية في المولود، مش علامة مرضية.",
@@ -131,7 +131,7 @@
    "num": 8,
    "q": "Vernix caseosa is best described as:",
    "opts": [
-    "A bluish discoloration over the lower back",
+    "A bluish discoloration over the lower back and buttocks seen at birth",
     "A soft yellowish cream layer covering the newborn's skin",
     "Peeling of the skin over bony prominences",
     "Fine downy hair over the shoulders and back"
@@ -148,7 +148,7 @@
    "num": 9,
    "q": "Lanugo hair is:",
    "opts": [
-    "A downy fine hair over shoulders, back and forehead, heavier in premature infants",
+    "A permanent hair that remains through childhood and adult life without disappearing",
     "A permanent hair that remains through childhood",
     "A sign of postmaturity",
     "Found only on the palms and soles"
@@ -168,7 +168,7 @@
     "Are caused by birth trauma",
     "Are bruises that require investigation",
     "Are bluish marks on the lower back and buttocks that disappear during preschool years",
-    "Persist unchanged throughout adult life"
+    "Persist unchanged throughout adult life and require cosmetic treatment"
    ],
    "ans": "C",
    "why": "البقع المنغولية لونها أزرق على أسفل الظهر والأرداف، وبتختفي خلال سنوات ما قبل المدرسة من غير أي علاج.",
@@ -183,7 +183,7 @@
    "q": "Desquamation of the newborn's skin usually appears:",
    "opts": [
     "Only in premature infants",
-    "On the first day of life over the abdomen",
+    "On the first day of life over the abdomen and chest wall",
     "Only after the first year",
     "Within 2 to 4 weeks of life over bony prominences"
    ],
@@ -217,7 +217,7 @@
    "q": "Milia in the newborn are caused by:",
    "opts": [
     "Maternal hormone withdrawal",
-    "Rupture of blood vessels under the scalp",
+    "Rupture of blood vessels under the scalp during a prolonged or difficult delivery",
     "Accumulation of secretions from sweat and sebaceous glands that have not drained normally",
     "Exposure to cold stress"
    ],
@@ -250,7 +250,7 @@
    "num": 15,
    "q": "A bulging anterior fontanel in the newborn may indicate:",
    "opts": [
-    "Cephalohematoma",
+    "Cephalohematoma over the presenting part of the skull",
     "Dehydration",
     "Normal crying only",
     "Increased intracranial pressure"
@@ -284,7 +284,7 @@
    "num": 17,
    "q": "Cephalohematoma differs from caput succedaneum because it:",
    "opts": [
-    "Crosses suture lines and resolves in a few days",
+    "Crosses suture lines freely and resolves within a few days without any treatment",
     "Is limited by suture lines and increases in size on the 2nd or 3rd day",
     "Is present and maximal at birth",
     "Needs immediate surgical drainage"
@@ -318,7 +318,7 @@
    "num": 19,
    "q": "When assessing the newborn's ear position, the top of the ear should lie:",
    "opts": [
-    "Level with the tip of the nose",
+    "Level with the tip of the nose when the head is held in the upright position",
     "Below a line through the outer canthi",
     "At the level of the eyebrows",
     "Above a horizontal line passing through the inner canthi of the eyes"
@@ -338,7 +338,7 @@
     "Checking the gag reflex",
     "Auscultating the chest",
     "Observing condensation on a metal stethoscope surface",
-    "Measuring oxygen saturation only"
+    "Measuring oxygen saturation only, without inspecting the nose"
    ],
    "ans": "C",
    "why": "بنأكد انفتاح الأنف بملاحظة تكوّن بخار/تكثّف على سطح السماعة المعدنية، والإفرازات البيضاء الرقيقة طبيعية.",
@@ -353,7 +353,7 @@
    "q": "Chubby cheeks in the newborn are due to:",
    "opts": [
     "Fatty sucking pads that help create negative pressure for sucking",
-    "Edema from birth trauma",
+    "Edema caused by birth trauma that gradually resolves in the first week of life",
     "Accumulated secretions",
     "Mongolian spots"
    ],
@@ -421,7 +421,7 @@
    "q": "The most accurate method to assess the newborn's pulse is:",
    "opts": [
     "Carotid pulse",
-    "Radial pulse for one full minute",
+    "Radial pulse counted for one full minute with two fingers",
     "Femoral pulse by palpation only",
     "Apical pulse at the 4th to 5th intercostal space"
    ],
@@ -455,7 +455,7 @@
    "q": "Which statement about the newborn's respirations is correct?",
    "opts": [
     "Rate 30 to 60 per minute, irregular, best observed by abdominal movement",
-    "Rate 20 per minute, regular, best observed by chest movement",
+    "Rate about 20 per minute, regular, best observed by watching the chest movement",
     "Rate 60 to 80 per minute, always regular",
     "Cough reflex is fully present at birth"
    ],
@@ -474,7 +474,7 @@
     "A sign of vaginal infection",
     "Pseudo-menstruation due to decline of maternal hormones",
     "A sign of bleeding disorder",
-    "A sign of sexual abuse until proven otherwise"
+    "A sign of sexual abuse until another cause is proven otherwise"
    ],
    "ans": "B",
    "why": "مع نقص هرمونات الأم، ممكن ينزل إفراز شفاف أو أبيض في آخر الأسبوع الأول، وأحيانًا وردي أو مدمم وده اسمه طمث كاذب (pseudo-menstruation)، وما بيستمرش أكتر من 2–3 أيام.",
@@ -488,7 +488,7 @@
    "num": 29,
    "q": "Swollen breasts in the newborn appear on the third day and:",
    "opts": [
-    "Should be expressed to relieve pressure",
+    "Should be expressed regularly to relieve pressure and prevent engorgement",
     "Require immediate antibiotic therapy",
     "Last 2 to 3 weeks and disappear without treatment; never express them",
     "Last until adolescence"
@@ -506,7 +506,7 @@
    "q": "The correct order of immediate care of the newborn after delivery begins with:",
    "opts": [
     "Clear the airway by suctioning the mouth and nose",
-    "Administer vitamin K",
+    "Administer vitamin K intramuscularly to prevent hemorrhagic disease",
     "Apply identification bands",
     "Maintain body temperature"
    ],
