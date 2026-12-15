@@ -626,6 +626,40 @@
    "ar": "بنهاية السنة الأولى يتساوى محيط صدر الرضيع مع محيط الرأس."
   },
   {
+   "id": "lec1-m41",
+   "k": "mcq",
+   "lec": "lec1",
+   "num": 31,
+   "q": "An infant usually triples his birth weight by:",
+   "opts": [
+    "4 to 5 months of age",
+    "10 to 12 months",
+    "6 to 8 months of age",
+    "2 to 3 months of age"
+   ],
+   "ans": "B",
+   "why": "الرضيع بيضاعف وزن الولادة في 4–5 شهور، وبيضاعفه تلات مرات في 10–12 شهر.",
+   "wrong": "الخيار «4–5 شهور» — دي مرحلة المضاعفة (double) مش التضعيف الثلاثي.",
+   "ar": "الرضيع عادةً يضاعف وزن ولادته ثلاث مرات في:"
+  },
+  {
+   "id": "lec1-m42",
+   "k": "mcq",
+   "lec": "lec1",
+   "num": 32,
+   "q": "A social smile in response to the smile of others appears during:",
+   "opts": [
+    "The school-age period",
+    "The newborn stage only",
+    "The toddler stage",
+    "Infancy"
+   ],
+   "ans": "D",
+   "why": "من التطور الاجتماعي في الرضاعة: الطفل بيتعلم إن البكاء بيجيب انتباه، وبيبتسم ردًا على ابتسامة الآخرين (social smile)، وبيظهر خوف من الغرباء، وبيستجيب لاسمه.",
+   "wrong": "الخيار «المرحلة الوليدية فقط» — المولود بيبكي للتعبير عن الانفعال، والابتسامة الاجتماعية بتظهر في الرضاعة.",
+   "ar": "تظهر الابتسامة الاجتماعية ردًا على ابتسامة الآخرين خلال:"
+  },
+  {
    "id": "lec1-mat1",
    "k": "mat",
    "lec": "lec1",
