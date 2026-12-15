@@ -1,0 +1,662 @@
+{
+ "id": "lec6",
+ "no": "6",
+ "en": "Respiratory system disorders",
+ "ar": "اضطرابات الجهاز التنفسي",
+ "page": "42-53",
+ "items": [
+  {
+   "id": "lec6-m1",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 1,
+   "q": "The upper respiratory tract consists mainly of:",
+   "opts": [
+    "The bronchi and bronchioles, while the nose and pharynx form the lower tract",
+    "The nose and the pharynx",
+    "The trachea and the alveoli, while the pleura forms the lower tract",
+    "The larynx and the alveoli only, without any pharynx"
+   ],
+   "ans": "B",
+   "why": "التقسيم في المحاضرة: الجهاز التنفسي العلوي = الأنف والبلعوم، والجهاز التنفسي السفلي = الشعب والشعيبات الهوائية.",
+   "wrong": "الخيار «الشعب والشعيبات العلوي والأنف والبلعوم السفلي» — ده مقلوب؛ العلوي أنف وبلعوم.",
+   "ar": "يتكون الجهاز التنفسي العلوي أساسًا من:"
+  },
+  {
+   "id": "lec6-m2",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 2,
+   "q": "Why are preschool and school-age children more exposed to respiratory infections?",
+   "opts": [
+    "Because they rarely wash their hands at home only",
+    "Because their airways are wider than those of infants",
+    "Because their immune system is more mature than that of adults",
+    "Because of mixing in daycare and school"
+   ],
+   "ans": "D",
+   "why": "من العوامل المؤثرة: عمر الطفل وتكرار التعرض؛ الأطفال في سن ما قبل المدرسة والمدرسة أكتر تعرضًا للميكروبات بسبب الاختلاط في الحضانة والمدرسة، وكل ما التعرض يزيد كل ما احتمال العدوى الإكلينيكية يزيد.",
+   "wrong": "الخيار «مناعتهم أنضج من البالغين» — ده مش السبب؛ السبب هو كثرة التعرض للاختلاط.",
+   "ar": "لماذا يكون أطفال ما قبل المدرسة وسن المدرسة أكثر تعرضًا للعدوى التنفسية؟"
+  },
+  {
+   "id": "lec6-m3",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 3,
+   "q": "After what age do infants show less resistance to infection?",
+   "opts": [
+    "After 6 months",
+    "After 2 years of age",
+    "After birth directly",
+    "After 6 years of age"
+   ],
+   "ans": "A",
+   "why": "بعد 6 شهور من العمر مقاومة الرضيع للعدوى بتقل، وده من عوامل الخطورة في العدوى التنفسية الحادة.",
+   "wrong": "الخيار «بعد سنتين» — الرقم الصحيح 6 شهور.",
+   "ar": "بعد أي عمر تقل مقاومة الرضع للعدوى؟"
+  },
+  {
+   "id": "lec6-m4",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 4,
+   "q": "Why does a small airway size worsen respiratory infection in young children?",
+   "opts": [
+    "Because small airways are less exposed to viruses",
+    "Because small airways contain more immune cells than large ones",
+    "Because of narrowing from edema and inflammation",
+    "Because small airways produce more surfactant than adult ones"
+   ],
+   "ans": "C",
+   "why": "كل ما حجم الممر الهوائي صغير، كل ما التدهور في الحالة أكبر بسبب ضيق كبير من الوذمة والالتهاب.",
+   "wrong": "الخيار «لأنها أقل تعرضًا للفيروسات» — ده مش السبب؛ السبب الضيق الناتج عن الوذمة والالتهاب.",
+   "ar": "لماذا يزيد صغر حجم الممر الهوائي سوء العدوى التنفسية عند الأطفال الصغار؟"
+  },
+  {
+   "id": "lec6-m5",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 5,
+   "q": "Which underlying condition decreases resistance to respiratory infection?",
+   "opts": [
+    "Living at a high altitude only",
+    "Regular physical activity in fresh air",
+    "A diet rich in protein and vitamins",
+    "Malnutrition and immune deficiency"
+   ],
+   "ans": "D",
+   "why": "وجود حالات مرضية زي سوء التغذية، وأمراض القلب الخلطية، والأنيميا، أو نقص المناعة بيقلل المقاومة الطبيعية للعدوى.",
+   "wrong": "الخيار «نشاط بدني منتظم في هواء نقي» — ده بيدعم المقاومة مش بيقللها.",
+   "ar": "أي حالة كامنة تقلل مقاومة العدوى التنفسية؟"
+  },
+  {
+   "id": "lec6-m6",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 6,
+   "q": "In which months do respiratory pathogens appear epidemically?",
+   "opts": [
+    "Winter and spring months",
+    "Summer and autumn months",
+    "Only in the hottest month of the year",
+    "Equally in all twelve months"
+   ],
+   "ans": "A",
+   "why": "الظهور الوبائي لميكروبات الجهاز التنفسي بيحصل في شهور الشتاء والربيع.",
+   "wrong": "الخيار «الصيف والخريف» — التوقيت الصحيح شتاء وربيع.",
+   "ar": "في أي شهور تظهر ميكروبات الجهاز التنفسي بشكل وبائي؟"
+  },
+  {
+   "id": "lec6-m7",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 7,
+   "q": "Which organisms cause the largest number of respiratory infections in children?",
+   "opts": [
+    "Pneumococci",
+    "Group A beta-hemolytic streptococcus",
+    "Viruses",
+    "Haemophilus influenzae"
+   ],
+   "ans": "C",
+   "why": "الفيروسات هي السبب الأكبر لعدد العدوى التنفسية في الأطفال، والبكتيريا زي المكور العقدي والحيموفيلس والمكورات الرئوية بتشارك كعدوى أولية أو ثانوية.",
+   "wrong": "الخيار «المكورات الرئوية» — مهمة بس الفيروسات هي الأكبر عددًا.",
+   "ar": "أي الكائنات تسبب أكبر عدد من العدوى التنفسية عند الأطفال؟"
+  },
+  {
+   "id": "lec6-m8",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 8,
+   "q": "Nasopharyngitis in the younger child is manifested by:",
+   "opts": [
+    "Dryness of the nose and muscular aches only",
+    "Fever, sneezing and irritability",
+    "A persistent dry hacking cough with cyanosis",
+    "Otalgia with a bulging tympanic membrane"
+   ],
+   "ans": "B",
+   "why": "في الطفل الأصغر: حرارة وعطس وتهيج، وممكن قيء وإسهال. أما الطفل الأكبر: جفاف وتهيج في الأنف والحلق وعطس وآلام عضلية.",
+   "wrong": "الخيار «جفاف الأنف وآلام عضلية بس» — دي أعراض الطفل الأكبر مش الأصغر.",
+   "ar": "تتمثل الإصابة بالتهاب الأنف والبلعوم عند الطفل الأصغر في:"
+  },
+  {
+   "id": "lec6-m9",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 9,
+   "q": "Which is a complication of nasopharyngitis?",
+   "opts": [
+    "Otitis media and sinusitis",
+    "Rheumatic fever and acute glomerulonephritis directly",
+    "Cystic fibrosis and celiac disease",
+    "Iron deficiency anemia and rickets"
+   ],
+   "ans": "A",
+   "why": "مضاعفات التهاب الأنف والبلعوم: التهاب الأذن الوسطى، وعدوى الجهاز التنفسي السفلي، والتهاب الجيوب في الأطفال الأكبر، والخراج خلف البلعوم. أما الحمى الروماتيزمية والتهاب الكلى فمضاعفات عدوى المكور العقدي.",
+   "wrong": "الخيار «الحمى الروماتيزمية والتهاب الكلى مباشرة» — دي مضاعفات عدوى GABHS زي التهاب اللوزتين.",
+   "ar": "أي مما يلي يُعد من مضاعفات التهاب الأنف والبلعوم؟"
+  },
+  {
+   "id": "lec6-m10",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 10,
+   "q": "Antibiotics in pharyngitis are needed when:",
+   "opts": [
+    "The child is younger than 8 years old",
+    "The child has a fever above 38 °C whatever the cause",
+    "The causative organism is bacterial",
+    "The throat looks red on examination only"
+   ],
+   "ans": "C",
+   "why": "المضاد الحيوي لازم لو السبب بكتيري، ومفيش علاج خاص لو السبب فيروسي؛ ومعاه راحة، ومنع التدخين حول الطفل، وأكل طري وشوربة دافئة، و6–8 أكواب سوائل يوميًا.",
+   "wrong": "الخيار «أي طفل عنده حرارة فوق 38» — الحرارة لوحدها مش دليل على سبب بكتيري.",
+   "ar": "يُحتاج المضاد الحيوي في التهاب البلعوم عندما:"
+  },
+  {
+   "id": "lec6-m11",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 11,
+   "q": "Gargling with one teaspoon of salt in a cup of warm water is advised for the child who is:",
+   "opts": [
+    "Under 2 years only",
+    "3 years or older",
+    "Any age including infants",
+    "8 years or older"
+   ],
+   "ans": "D",
+   "why": "الغرغرة بمحلول ملح (ملعقة صغيرة في كوب ماء دافئ) بتُنصح للطفل من 8 سنين أو أكتر، لأن الأصغر مش قادر يغرغر بأمان.",
+   "wrong": "الخيار «أي عمر بما فيهم الرضع» — خطر اختناق؛ العمر من 8 سنين.",
+   "ar": "تُنصح الغرغرة بملعقة صغيرة ملح في كوب ماء دافئ للطفل الذي عمره:"
+  },
+  {
+   "id": "lec6-m12",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 12,
+   "q": "The tonsils in the first 6 months of life:",
+   "opts": [
+    "Are fully developed and cause frequent infections",
+    "Provide useful defense against infection",
+    "Should be removed if enlarged",
+    "Produce no lymphoid tissue at all"
+   ],
+   "ans": "B",
+   "why": "في أول 6 شهور اللوزتين بيوفروا دفاع مفيد ضد العدوى، والتهاب اللوزتين شائع في أطفال ما قبل المدرسة لكن ممكن يحصل في أي عمر.",
+   "wrong": "الخيار «لازم تتشال لو متضخمة» — الاستئصال ممنوع قبل 3–4 سنين إلا بشروط.",
+   "ar": "اللوزتان في أول 6 شهور من العمر:"
+  },
+  {
+   "id": "lec6-m13",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 13,
+   "q": "The most common bacterium causing tonsillitis is:",
+   "opts": [
+    "Pneumococcus",
+    "Haemophilus influenzae",
+    "Streptococcus",
+    "Staphylococcus aureus"
+   ],
+   "ans": "C",
+   "why": "أشهر بكتيريا بتسبب التهاب اللوزتين هي المكور العقدي (Streptococcus)، والعدوى بتنتقل بالاتصال الوثيق وبتزيد في الشتاء.",
+   "wrong": "الخيار «المكورات الرئوية» — أشهرها في التهاب اللوزتين هو المكور العقدي.",
+   "ar": "أشهر بكتيريا تسبب التهاب اللوزتين هي:"
+  },
+  {
+   "id": "lec6-m14",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 14,
+   "q": "Nursing advice for a child with tonsillitis includes:",
+   "opts": [
+    "Cold drinks and dry toast to scrape the tonsils",
+    "Bed rest and a soft liquid diet",
+    "Vigorous exercise to strengthen the immune response",
+    "Stopping antibiotics as soon as the pain subsides"
+   ],
+   "ans": "B",
+   "why": "النصيحة: راحة في السرير، وأكل طري سائل حسب رغبة الطفل، وجو بارد رطب للحفاظ على رطوبة الأغشية أثناء التنفس من الفم، وغرغرة بماء ملح دافئ وباراسيتامول للراحة، واستكمال المضاد الحيوي لو موصوف.",
+   "wrong": "الخيار «إيقاف المضاد الحيوي بمجرد اختفاء الألم» — ده بيسبب ارتجاع العدوى ومقاومة المضادات.",
+   "ar": "تشمل النصيحة التمريضية لطفل مصاب بالتهاب اللوزتين:"
+  },
+  {
+   "id": "lec6-m15",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 15,
+   "q": "Tonsillectomy should generally not be done before the age of:",
+   "opts": [
+    "12 years",
+    "Before 6 months of age",
+    "Before 10 years of age",
+    "Before 12 years of age"
+   ],
+   "ans": "D",
+   "why": "الاستئصال الجراحي للوزتين مثير للجدل، ومبدئيًا ما بيتعملش قبل 3 أو 4 سنين بسبب خطر النزف الزائد واحتمال إعادة نمو النسيج اللمفاوي.",
+   "wrong": "الخيار «6 شهور» — ده وقت تكون اللوزتين فيه لسه مفيدة للدفاع.",
+   "ar": "مبدئيًا لا يُجرى استئصال اللوزتين قبل عمر:"
+  },
+  {
+   "id": "lec6-m16",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 16,
+   "q": "Surgery is considered for recurrent tonsillitis when the child has about:",
+   "opts": [
+    "4 attacks a year for two years",
+    "One attack every five years of life",
+    "Two attacks in a lifetime",
+    "Any single severe attack"
+   ],
+   "ans": "A",
+   "why": "الجراحة بتُفكر لو الالتهاب شديد ومتكرر ومزعج، يعني حوالي 4 نوبات في السنة لمدة سنتين أو أكتر، أو لو اللوزتين كبيرتين لدرجة تعمل مشكلة تنفس أثناء النوم.",
+   "wrong": "الخيار «نوبة واحدة شديدة» — نوبة واحدة مش مؤشر للاستئصال.",
+   "ar": "يُفكر في الجراحة لالتهاب اللوزتين المتكرر عندما يكون لدى الطفل:"
+  },
+  {
+   "id": "lec6-m17",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 17,
+   "q": "Otitis media is ranked in childhood as:",
+   "opts": [
+    "The most common disease of childhood",
+    "The second most common disease of childhood",
+    "The third most common disease after pneumonia",
+    "A rare disease of school-age children"
+   ],
+   "ans": "B",
+   "why": "التهاب الأذن الوسطى تاني أشهر مرض في الطفولة بعد عدوى الجهاز التنفسي العلوي.",
+   "wrong": "الخيار «أشهر مرض في الطفولة» — الأشهر هو عدوى الجهاز التنفسي العلوي.",
+   "ar": "يُصنَّف التهاب الأذن الوسطى في الطفولة بأنه:"
+  },
+  {
+   "id": "lec6-m18",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 18,
+   "q": "Acute otitis media is characterized by:",
+   "opts": [
+    "Rapid onset of otalgia and fever",
+    "Effusion without any signs of infection for months",
+    "Otorrhea through a perforated drum for at least 6 weeks",
+    "Painless hearing loss without any drum changes"
+   ],
+   "ans": "A",
+   "why": "الالتهاب الحاد: بداية سريعة مع ألم بالأذن وحرارة وإفرازات، وفقد شهية وتهيج وقيء وإسهال، وعلامات منظار غير طبيعية (عتامة، احتقان، انتفاخ، انصباب بالأذن الوسطى).",
+   "wrong": "الخيار «انصباب بدون أي علامات عدوى لشهور» — ده الالتهاب المصحوب بانصباب (OME).",
+   "ar": "يتميز التهاب الأذن الوسطى الحاد بـ:"
+  },
+  {
+   "id": "lec6-m19",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 19,
+   "q": "Chronic otitis media is defined as middle ear inflammation persisting at least:",
+   "opts": [
+    "12 months without any discharge",
+    "24 hours with fever only",
+    "3 days without any discharge",
+    "6 weeks with otorrhea"
+   ],
+   "ans": "D",
+   "why": "الالتهاب المزمن: التهاب الأذن الوسطى مستمر لمدة 6 أسابيع على الأقل، مع إفرازات من خلال طبلة مثقوبة أو أنبوبة تهوية.",
+   "wrong": "الخيار «3 أيام بدون إفرازات» — المدة والوصف غير مطابقين.",
+   "ar": "يُعرَّف التهاب الأذن الوسطى المزمن بأنه التهاب مستمر لمدة لا تقل عن:"
+  },
+  {
+   "id": "lec6-m20",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 20,
+   "q": "A predisposing factor for otitis media in infants is:",
+   "opts": [
+    "Complete closure of the Eustachian tube at birth",
+    "A long, narrow and curved Eustachian tube",
+    "A short, wide and straight tube",
+    "Absence of lymphoid tissue in the pharynx"
+   ],
+   "ans": "C",
+   "why": "من العوامل المهيئة: قناة استاكيوس قصيرة وواسعة ومستقيمة عند الأطفال، والجهاز المناعي غير الناضج مع كثرة عدوى الجهاز العلوي، ووضع الاستلقاء أثناء الرضاعة اللي بيخلي السوائل تتجمع.",
+   "wrong": "الخيار «قناة طويلة ضيقة ومنحنية» — ده وصف البالغ، والطفل عنده قناة قصيرة واسعة ومستقيمة.",
+   "ar": "من العوامل المهيئة لالتهاب الأذن الوسطى عند الرضع:"
+  },
+  {
+   "id": "lec6-m21",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 21,
+   "q": "Therapeutic management of otitis media includes:",
+   "opts": [
+    "Ampicillin or amoxicillin with analgesics",
+    "Surgical drainage as the first step in every child",
+    "Antibiotics only after the drum perforates",
+    "No treatment because it resolves spontaneously"
+   ],
+   "ans": "A",
+   "why": "العلاج: مضاد حيوي زي الأمبيسيلين أو الأموكسيسيلين، مع مسكنات وخافضات للحرارة للألم والسيطرة على الحرارة.",
+   "wrong": "الخيار «مفيش علاج لأنه بيتحسن لوحده» — الالتهاب الحاد محتاج مضاد حيوي ومسكنات.",
+   "ar": "يشمل العلاج الطبي لالتهاب الأذن الوسطى:"
+  },
+  {
+   "id": "lec6-m22",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 22,
+   "q": "During an attack of ear pain in otitis media, the nurse applies:",
+   "opts": [
+    "Nothing at all until the antibiotics work",
+    "An ice bag over the ear during the attack",
+    "A cold compress on the opposite ear",
+    "A hot water bag over the ear"
+   ],
+   "ans": "D",
+   "why": "أثناء نوبة الألم: كمادة ماء ساخن فوق الأذن والطفل نايم على الجنب المصاب لتقليل الانزعاج؛ أما كيس التلج فبيستخدم بين النوبات لتقليل الوذمة الموضعية.",
+   "wrong": "الخيار «كيس تلج أثناء النوبة» — التلج بين النوبات مش أثناءها.",
+   "ar": "أثناء نوبة ألم الأذن في التهاب الأذن الوسطى يستخدم التمريض:"
+  },
+  {
+   "id": "lec6-m23",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 23,
+   "q": "Excoriation of the outer ear in otitis media is prevented by:",
+   "opts": [
+    "Covering the ear with a tight bandage",
+    "Zinc oxide and frequent cleansing",
+    "Applying oily lotions around the canal",
+    "Washing the ear with tap water daily"
+   ],
+   "ans": "B",
+   "why": "منع تهيج الجلد الخارجي بيكون بالتنظيف المتكرر ودهان أكسيد الزنك على المنطقة، والقناة الخارجية بتتنظف بمسحة قطن معقمة (جافة أو بماء الأكسجين)، والأنبوبة بتاخد عناية خاصة لمنع دخول الماء.",
+   "wrong": "الخيار «تغطية الأذن برباط محكم» — مش الوسيلة المذكورة، والرباط المحكم بيحبس الرطوبة.",
+   "ar": "يُمنع تهيج الأذن الخارجية في التهاب الأذن الوسطى عن طريق:"
+  },
+  {
+   "id": "lec6-m24",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 24,
+   "q": "Bronchitis is defined as inflammation of:",
+   "opts": [
+    "The bronchioles only, without the trachea",
+    "The pulmonary parenchyma and the alveoli only",
+    "The large airways, trachea and bronchi",
+    "The pleura and the chest wall"
+   ],
+   "ans": "C",
+   "why": "التهاب الشعب: التهاب الممرات الهوائية الكبيرة (الرغامى والشعب) وبيصاحبه دائمًا تقريبًا عدوى بالجهاز التنفسي العلوي، وبدايته تدريجية.",
+   "wrong": "الخيار «الحويصلات والنسيج الرئوي» — ده تعريف الالتهاب الرئوي.",
+   "ar": "يُعرَّف التهاب الشعب بأنه التهاب في:"
+  },
+  {
+   "id": "lec6-m25",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 25,
+   "q": "Secondary bronchitis occurs when:",
+   "opts": [
+    "The child has an allergic reaction to dust",
+    "The child is infected directly by bacteria like the common cold",
+    "The child inhales a foreign body",
+    "As a complication of another disease"
+   ],
+   "ans": "D",
+   "why": "الالتهاب الأولي بيحصل لما الطفل يتعدى بالبكتيريا مباشرة زي الزكام، والثانوي لما ييجي كمضاعفة لمرض تاني زي الدفتيريا أو الحصبة.",
+   "wrong": "الخيار «العدوى المباشرة بالبكتيريا زي الزكام» — ده الالتهاب الأولي.",
+   "ar": "يحدث التهاب الشعب الثانوي عندما:"
+  },
+  {
+   "id": "lec6-m26",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 26,
+   "q": "The characteristic cough of bronchitis is:",
+   "opts": [
+    "A cough productive of bloody sputum for weeks",
+    "A barking cough with inspiratory stridor from the start",
+    "A dry hacking cough, worse at night",
+    "No cough at all, only fever"
+   ],
+   "ans": "C",
+   "why": "الكحة في التهاب الشعب: جافة مستمرة ونابحة وأسوأ بالليل، وبتبقى ببلغم خلال 2–3 أيام، ومعاها ضيق نفس وزرقة وانتفاخ رئوي وحرارة، والبداية مفاجئة مع عدوى علوية.",
+   "wrong": "الخيار «كحة نباحية مع صرير شهيقي من البداية» — دي صورة الخناق (croup) مش التهاب الشعب.",
+   "ar": "الكحة المميزة لالتهاب الشعب هي:"
+  },
+  {
+   "id": "lec6-m27",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 27,
+   "q": "Acute bronchiolitis is characterized by:",
+   "opts": [
+    "An acute viral infection of the bronchioles",
+    "A bacterial infection of the trachea in school-age children",
+    "Inflammation limited to the nose and pharynx",
+    "A chronic disease that persists after 2 years of age"
+   ],
+   "ans": "A",
+   "why": "التهاب الشعيبات: عدوى فيروسية حادة أقصى تأثيرها على مستوى الشعيبات، وذروة الحدوث حوالي 6 شهور ونادرة بعد سنتين، والفيروس مسؤول عن أكتر من نص الحالات (80% في الأوبئة).",
+   "wrong": "الخيار «عدوى بكتيرية للرغامى في سن المدرسة» — الوصف غلط تمامًا.",
+   "ar": "يتميز التهاب الشعيبات الحاد بـ:"
+  },
+  {
+   "id": "lec6-m28",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 28,
+   "q": "The respiratory rate in acute bronchiolitis is typically:",
+   "opts": [
+    "20 to 25 per minute and regular",
+    "60 to 80 per minute, shallow",
+    "10 to 15 per minute and deep",
+    "35 to 40 per minute without any effort"
+   ],
+   "ans": "B",
+   "why": "في التهاب الشعيبات: ضيق نفس وزرقة وتعرق، ومعدل تنفس 60–80 في الدقيقة سطحي ومصاحب لشخير ومجهود زفيري، والصدر بيبقى مفرط الانتفاخ.",
+   "wrong": "الخيار «20–25 منتظم» — ده معدل طبيعي أو قريب من الطبيعي، عكس الضائقة الشديدة.",
+   "ar": "معدل التنفس في التهاب الشعيبات الحاد عادةً:"
+  },
+  {
+   "id": "lec6-m29",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 29,
+   "q": "Nursing care of the child with bronchiolitis includes placing the child in:",
+   "opts": [
+    "A supine position without any head support",
+    "A cold dry room with the windows open",
+    "An oxygen tent with high humidity",
+    "A warm incubator without oxygen"
+   ],
+   "ans": "C",
+   "why": "من رعاية التهاب الشعيبات: خيمة أكسجين بتوفر أكسجين ورطوبة عالية، وإزالة إفرازات الأنف بأقماع قطن، ورعاية فم لو بيتنفس من فمه، وزيادة السوائل بين الرضعات، ووجبات صغيرة متكررة، وحقنة شرجية صغيرة للانتفاخ.",
+   "wrong": "الخيار «غرفة باردة جافة والشبابيك مفتوحة» — الرطوبة والأكسجين هما المطلوبين.",
+   "ar": "تشمل رعاية طفل التهاب الشعيبات وضعه في:"
+  },
+  {
+   "id": "lec6-m30",
+   "k": "mcq",
+   "lec": "lec6",
+   "num": 30,
+   "q": "In lobar pneumonia:",
+   "opts": [
+    "All or a large segment of one or more lobes",
+    "The process begins in the terminal bronchioles with muco-purulent exudate",
+    "The inflammation is confined within the alveolar walls and interlobular tissues",
+    "Only the pleura is inflamed without lung tissue involvement"
+   ],
+   "ans": "A",
+   "why": "التصنيف بالشكل: الفصي (lobar) بيشمل فص كامل أو جزء كبير من فص أو أكتر، ولو الرئتين الاتنين بيبقى ثنائي الجانب. والالتهاب الشعبي الرئوي بيبدأ في الشعيبات الطرفية المسدودة بالإفرازات القيحية، والنسيجي (interstitial) محصور في جدران الحويصلات والأنسجة بين الفصوص.",
+   "wrong": "الخيار «يبدأ في الشعيبات الطرفية بإفرازات قيحية» — ده الالتهاب الشعبي الرئوي (bronchopneumonia).",
+   "ar": "في الالتهاب الرئوي الفصي:"
+  },
+  {
+   "id": "lec6-tf1",
+   "k": "tf",
+   "lec": "lec6",
+   "num": 1,
+   "q": "Most acute upper respiratory infections are caused by viruses and are self-limited.",
+   "ans": "T",
+   "why": "معظم عدوى الجهاز التنفسي العلوي فيروسية ومحدودة ذاتيًا، والتهاب الأنف والبلعوم والتهاب البلعوم (ومنها اللوزتين) شائعة جدًا في الأطفال.",
+   "wrong": "لو قلت «غلط» يبقى افترضت إنها بكتيرية، وده بيؤدي للإفراط في المضادات.",
+   "ar": "معظم عدوى الجهاز التنفسي العلوي الحادة فيروسية ومحدودة ذاتيًا."
+  },
+  {
+   "id": "lec6-tf2",
+   "k": "tf",
+   "lec": "lec6",
+   "num": 2,
+   "q": "Respiratory infections in children tend to remain localized to a single anatomic structure.",
+   "ans": "F",
+   "why": "العدوى نادرًا ما تبقى محصورة في تركيب تشريحي واحد، وبتميل للانتشار بسبب الطبيعة المستمرة للغشاء المخاطي المبطن للجهاز التنفسي.",
+   "wrong": "العبارة نفت الانتشار، والكتاب بيقول العكس.",
+   "ar": "تميل العدوى التنفسية عند الأطفال إلى البقاء محصورة في تركيب تشريحي واحد."
+  },
+  {
+   "id": "lec6-tf3",
+   "k": "tf",
+   "lec": "lec6",
+   "num": 3,
+   "q": "Group A beta-hemolytic streptococcal infection may be complicated by rheumatic fever and acute glomerulonephritis.",
+   "ans": "T",
+   "why": "من مضاعفات عدوى المكور العقدي: الحمى الروماتيزمية والتهاب الكلى الحاد، وده منفصل عن مضاعفات التهاب الأنف والبلعوم العادية.",
+   "wrong": "لو قلت «غلط» يبقى فاتك أهم مضاعفتين لعدوى GABHS.",
+   "ar": "قد تُصاحب عدوى المكور العقدي بيتا الانحلالي من المجموعة A حمى روماتيزمية والتهاب كلى حاد."
+  },
+  {
+   "id": "lec6-tf4",
+   "k": "tf",
+   "lec": "lec6",
+   "num": 4,
+   "q": "In otitis media with effusion, middle ear effusion is present with signs of acute infection.",
+   "ans": "F",
+   "why": "الالتهاب المصحوب بانصباب (OME): انصباب بالأذن الوسطى بأي مدة بدون علامات عدوى (حرارة أو ألم)، وبيجي عادةً بعد الالتهاب الحاد.",
+   "wrong": "العبارة أضافت علامات العدوى، وهي بالتعريف غايبة في OME.",
+   "ar": "في التهاب الأذن الوسطى المصحوب بانصباب يكون الانصباب موجودًا مع علامات عدوى حادة."
+  },
+  {
+   "id": "lec6-tf5",
+   "k": "tf",
+   "lec": "lec6",
+   "num": 5,
+   "q": "Conductive hearing loss is a potential complication that the family should be taught about in acute otitis media.",
+   "ans": "T",
+   "why": "من تعليم الأسرة: إنهم يبقوا على علم بالمضاعفات المحتملة للالتهاب الحاد زي ضعف السمع التوصيلي، مع الدعم النفسي للطفل والأسرة.",
+   "wrong": "لو قلت «غلط» يبقى فاتك إن ضعف السمع التوصيلي من المضاعفات المهم تعليمها.",
+   "ar": "يجب تعليم الأسرة أن ضعف السمع التوصيلي من المضاعفات المحتملة لالتهاب الأذن الوسطى الحاد."
+  },
+  {
+   "id": "lec6-tf6",
+   "k": "tf",
+   "lec": "lec6",
+   "num": 6,
+   "q": "Bronchitis usually has an abrupt onset with upper respiratory tract infection.",
+   "ans": "T",
+   "why": "البداية في التهاب الشعب مفاجئة مع عدوى الجهاز التنفسي العلوي، والكحة جافة نابحة أسوأ بالليل وبتبقى ببلغم في 2–3 أيام.",
+   "wrong": "لو قلت «غلط» يبقى خلطت مع التهاب الشعيبات اللي بدايته تدريجية.",
+   "ar": "عادةً يكون بدء التهاب الشعب مفاجئًا مع عدوى الجهاز التنفسي العلوي."
+  },
+  {
+   "id": "lec6-tf7",
+   "k": "tf",
+   "lec": "lec6",
+   "num": 7,
+   "q": "The fever in acute bronchiolitis is closely related to the severity of the disease.",
+   "ans": "F",
+   "why": "حرارة التهاب الشعيبات بتتراوح من 37.7 لـ 38.3 درجة ومش مرتبطة بشدة المرض، بخلاف علامات الضائقة اللي بتعكس الشدة.",
+   "wrong": "العبارة ربطت الحرارة بالشدة، والكتاب بينفي الربط ده.",
+   "ar": "ترتبط حرارة التهاب الشعيبات الحاد ارتباطًا وثيقًا بشدة المرض."
+  },
+  {
+   "id": "lec6-tf8",
+   "k": "tf",
+   "lec": "lec6",
+   "num": 8,
+   "q": "Pneumonia is inflammation of the pulmonary parenchyma and is more frequent in infancy and early childhood.",
+   "ans": "T",
+   "why": "الالتهاب الرئوي التهاب النسيج الرئوي (parenchyma)، وشائع في الطفولة وأكتر في الرضاعة والطفولة المبكرة، وممكن يكون مرض أولي أو مضاعفة لمرض تاني.",
+   "wrong": "لو قلت «غلط» يبقى فاتك التعريف والفئة العمرية الأكثر إصابة.",
+   "ar": "الالتهاب الرئوي هو التهاب النسيج الرئوي وهو أكثر شيوعًا في الرضاعة والطفولة المبكرة."
+  },
+  {
+   "id": "lec6-tf9",
+   "k": "tf",
+   "lec": "lec6",
+   "num": 9,
+   "q": "In pneumonia the child usually prefers to sleep on the unaffected side.",
+   "ans": "F",
+   "why": "الطفل بيفضل ينام على الجنب المصاب، والتمريض بيغيّر وضع الطفل بشكل متكرر مع مراعاة راحته.",
+   "wrong": "العبارة عكست الجنب المفضل.",
+   "ar": "في الالتهاب الرئوي يفضل الطفل عادةً النوم على الجنب السليم."
+  },
+  {
+   "id": "lec6-tf10",
+   "k": "tf",
+   "lec": "lec6",
+   "num": 10,
+   "q": "Children with respiratory infection should not share drinking cups, washcloths or towels.",
+   "ans": "T",
+   "why": "من منع انتشار العدوى: غسل الأيدي بعناية، وعدم مشاركة أكواب الشرب أو فوط الوش أو المناشف بين الأطفال.",
+   "wrong": "لو قلت «غلط» يبقى تجاهلت إجراء أساسي في منع الانتشار.",
+   "ar": "لا يجب أن يشارك الأطفال المصابون بعدوى تنفسية أكواب الشرب أو فوط الوجه أو المناشف."
+  },
+  {
+   "id": "lec6-mat1",
+   "k": "mat",
+   "lec": "lec6",
+   "num": 1,
+   "q": "Respiratory disorders in children",
+   "instr": "Match each disorder with its characteristic finding.",
+   "colA": [
+    "Acute nasopharyngitis",
+    "Tonsillitis",
+    "Acute otitis media",
+    "Acute bronchiolitis",
+    "Lobar pneumonia"
+   ],
+   "colB": [
+    "Viral infection of the nose and throat with fever, sneezing and irritability",
+    "Inflammation of lymphoid tissue in the pharyngeal cavity, mostly by Streptococcus",
+    "Otalgia and fever with a bulging, erythematous tympanic membrane",
+    "Viral infection of the bronchioles with a respiratory rate of 60 to 80 per minute",
+    "Inflammation involving all or a large segment of one or more lobes",
+    "Inflammation confined to the alveolar walls and interlobular tissues"
+   ],
+   "ans": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "why": "التهاب الأنف والبلعوم عدوى فيروسية للأنف والحلق بحرارة وعطس وتهيج. التهاب اللوزتين التهاب النسيج اللمفاوي بالبلعوم وأشهر بكتيريا المكور العقدي. التهاب الأذن الحاد ألم وحرارة مع طبلة منتفخة محتقنة. التهاب الشعيبات فيروسي بمعدل تنفس 60–80. والالتهاب الفصي بيشمل فص كامل أو جزء كبير منه. أما الالتهاب المحصور في جدران الحويصلات والأنسجة بين الفصوص فهو النسيجي (interstitial)، وهو الخيار الزيادة.",
+   "wrong": "",
+   "ar": "اضطرابات الجهاز التنفسي عند الأطفال — صِل كل اضطراب بالعلامة المميزة له."
+  }
+ ]
+}
