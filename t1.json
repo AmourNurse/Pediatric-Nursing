@@ -19,7 +19,7 @@
    ],
    "ans": "B",
    "why": "النمو (growth) هو زيادة في الحجم الجسماني للجسم كله أو لأي جزء منه، وناتج عن انقسام الخلايا وتكوين البروتين، فتغيُّره كمّي (quantitative) وينقاس بالكيلوجرام والسنتيمتر. أما زيادة المهارة والقدرة على أداء الوظيفة فهي التطور (development).",
-   "wrong": "A «زيادة تدريجية في المهارة والقدرة على أداء الوظيفة» — ده تعريف التطور مش النمو. الفرق بينهم هو أهم سؤال في أول المحاضرة: النمو كمّي (حجم) والتطور نوعي (مهارة).",
+   "wrong": "«زيادة تدريجية في المهارة والقدرة على أداء الوظيفة» — ده تعريف التطور مش النمو. الفرق بينهم هو أهم سؤال في أول المحاضرة: النمو كمّي (حجم) والتطور نوعي (مهارة).",
    "ar": "أي العبارات التالية تُعرّف النمو تعريفًا صحيحًا؟"
   },
   {
@@ -30,13 +30,13 @@
    "q": "Development is defined as:",
    "opts": [
     "An increase in kilograms and centimetres",
-    "A progressive increase in skill and capacity of function",
+    "A temporary change in vital signs",
     "An increase in the number of body cells",
-    "A temporary change in vital signs"
+    "A progressive increase in skill and capacity of function"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "التطور (development) هو زيادة تدريجية في المهارة والقدرة على أداء الوظيفة، يعني تغيُّر نوعي (qualitative) في طريقة عمل الطفل — زي إنه يمسك ويجلس ويفهم.",
-   "wrong": "A «زيادة في الكيلوجرامات والسنتيمترات» — ده قياس النمو. التطور مالوش وحدة قياس، وبيتقاس بالملاحظة المنظمة.",
+   "wrong": "«زيادة في الكيلوجرامات والسنتيمترات» — ده قياس النمو. التطور مالوش وحدة قياس، وبيتقاس بالملاحظة المنظمة.",
    "ar": "التطور يُعرَّف بأنه:"
   },
   {
@@ -46,14 +46,14 @@
    "num": 3,
    "q": "Which of the following is an example of physiological growth?",
    "opts": [
-    "Chest circumference",
     "Vital signs",
+    "Chest circumference",
     "Head circumference",
     "Body weight"
    ],
-   "ans": "B",
+   "ans": "A",
    "why": "النمو الفسيولوجي (physiological growth) هو تغيُّر العلامات الحيوية — النبض والتنفس والحرارة وضغط الدم. أما الوزن ومحيط الرأس ومحيط الصدر فهي نمو جسماني (physical).",
-   "wrong": "D «وزن الجسم» — الوزن نمو جسماني، مش فسيولوجي. أي حاجة بتتقاس بشريط أو ميزان = physical، والعلامات الحيوية = physiological.",
+   "wrong": "«وزن الجسم» — الوزن نمو جسماني، مش فسيولوجي. أي حاجة بتتقاس بشريط أو ميزان = physical، والعلامات الحيوية = physiological.",
    "ar": "أي مما يلي يُعد مثالًا على النمو الفسيولوجي؟"
   },
   {
@@ -64,13 +64,13 @@
    "q": "Sitting and walking are examples of which type of development?",
    "opts": [
     "Cognitive development",
-    "Motor development",
     "Emotional development",
+    "Motor development",
     "Social development"
    ],
-   "ans": "B",
+   "ans": "C",
    "why": "الجلوس والمشي مهارات حركية، فهي من التطور الحركي (motor development). التطور المعرفي تفكير واستدلال، والعاطفي حب وخوف، والاجتماعي مفهوم الذات والصداقة.",
-   "wrong": "A «التطور المعرفي» — ده التفكير والاستدلال، مش الحركة. أي مهارة فيها عضلات ووضع جسم = motor.",
+   "wrong": "«التطور المعرفي» — ده التفكير والاستدلال، مش الحركة. أي مهارة فيها عضلات ووضع جسم = motor.",
    "ar": "الجلوس والمشي مثالان على أي نوع من التطور؟"
   },
   {
@@ -82,12 +82,12 @@
    "opts": [
     "Social development",
     "Cognitive development",
-    "Emotional development",
-    "Motor development"
+    "Motor development",
+    "Emotional development"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "الحب والخوف انفعالات، فهي من التطور العاطفي (emotional development).",
-   "wrong": "A «التطور الاجتماعي» — قريب منه لكن مختلف: العاطفي انفعال جوهري (حب، خوف)، والاجتماعي علاقة ومفهوم ذات وصداقة.",
+   "wrong": "«التطور الاجتماعي» — قريب منه لكن مختلف: العاطفي انفعال جوهري (حب، خوف)، والاجتماعي علاقة ومفهوم ذات وصداقة.",
    "ar": "الحب والخوف مثالان على:"
   },
   {
@@ -104,7 +104,7 @@
    ],
    "ans": "A",
    "why": "فترة ما قبل الولادة (prenatal) بتنقسم لمرحلتين: الجنينية المبدئية (embryonic) من التلقيح لحد 8 أسابيع، والجنينية (fetal) من 8 أسابيع لحد الولادة (40–42 أسبوع).",
-   "wrong": "B «من 8 أسابيع للولادة» — دي المرحلة الجنينية fetal مش embryonic. الـ 8 أسابيع هي الفاصل بينهم.",
+   "wrong": "«من 8 أسابيع للولادة» — دي المرحلة الجنينية fetal مش embryonic. الـ 8 أسابيع هي الفاصل بينهم.",
    "ar": "المرحلة الجنينية المبدئية (embryonic) من فترة ما قبل الولادة تمتد من:"
   },
   {
@@ -114,14 +114,14 @@
    "num": 7,
    "q": "The neonatal stage in the classification of development covers:",
    "opts": [
-    "Birth to 4 weeks of life",
-    "1 to 4 months of age",
     "Birth to 12 weeks of life",
+    "1 to 4 months of age",
+    "Birth to 4 weeks of life",
     "The first 10 days of life"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "المرحلة الوليدية (neonatal) هي أول 4 أسابيع (28 يوم) من الحياة، وبعدها تبدأ مرحلة الرضاعة (infancy) من شهر لـ 12 شهر.",
-   "wrong": "C «من الولادة لـ 12 أسبوع» — 12 أسبوع يعني 3 شهور، وده خلط بين الأسبوع والشهر. الوليدي 4 أسابيع = 28 يوم بس.",
+   "wrong": "«من الولادة لـ 12 أسبوع» — 12 أسبوع يعني 3 شهور، وده خلط بين الأسبوع والشهر. الوليدي 4 أسابيع = 28 يوم بس.",
    "ar": "المرحلة الوليدية في تصنيف مراحل التطور تشمل:"
   },
   {
@@ -131,14 +131,14 @@
    "num": 8,
    "q": "Which age group is described as the toddler stage?",
    "opts": [
-    "1 to 3 years",
     "3 to 6 years",
+    "1 to 3 years",
     "6 to 12 years",
     "10 to 13 years"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "الطفولة المبكرة (early childhood) من سنة لـ 6 سنين، وجواها الطودلر (toddler) من 1 لـ 3 سنين، والبري سكول (preschool) من 3 لـ 6 سنين.",
-   "wrong": "B «من 3 لـ 6 سنين» — دي مرحلة ما قبل المدرسة preschool. الطودلر 1–3 بس.",
+   "wrong": "«من 3 لـ 6 سنين» — دي مرحلة ما قبل المدرسة preschool. الطودلر 1–3 بس.",
    "ar": "أي فئة عمرية تُوصف بمرحلة الطودلر (toddler)؟"
   },
   {
@@ -148,14 +148,14 @@
    "num": 9,
    "q": "School age (middle childhood) is the period from:",
    "opts": [
-    "3 to 6 years",
     "6 to 12 years",
+    "3 to 6 years",
     "10 to 18 years",
     "1 to 6 years"
    ],
-   "ans": "B",
+   "ans": "A",
    "why": "مرحلة المدرسة (middle childhood / school age) من 6 لـ 12 سنة (وفي بعض التصنيفات 6 لـ 10 أو 11 سنة).",
-   "wrong": "C «من 10 لـ 18 سنة» — دي المرحلة اللي فيها البلوغ والمراهقة (late childhood & adolescence).",
+   "wrong": "«من 10 لـ 18 سنة» — دي المرحلة اللي فيها البلوغ والمراهقة (late childhood & adolescence).",
    "ar": "مرحلة سن المدرسة (middle childhood) هي الفترة من:"
   },
   {
@@ -165,14 +165,14 @@
    "num": 10,
    "q": "The pre-pubertal period is:",
    "opts": [
-    "10 to 13 years",
-    "13 to 18 years",
     "6 to 10 years",
+    "13 to 18 years",
+    "10 to 13 years",
     "8 to 12 years"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "مرحلة المراهقة المتأخرة في التصنيف من 10 لـ 18 سنة (أو 20/21 في بعض البلدان)، وجواها: فترة ما قبل البلوغ 10–13 سنة، وفترة المراهقة من 13 لـ 18 تقريبًا.",
-   "wrong": "B «من 13 لـ 18» — دي فترة المراهقة نفسها (adolescence) مش ما قبل البلوغ.",
+   "wrong": "«من 13 لـ 18» — دي فترة المراهقة نفسها (adolescence) مش ما قبل البلوغ.",
    "ar": "فترة ما قبل البلوغ (pre-pubertal) هي:"
   },
   {
@@ -183,13 +183,13 @@
    "q": "Which principle explains that head control develops before trunk control?",
    "opts": [
     "Proximodistal direction",
-    "Cephalocaudal direction",
+    "Individual variation",
     "General to specific direction",
-    "Individual variation"
+    "Cephalocaudal direction"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "الاتجاه الرأسي-الذَّيلي (cephalocaudal) معناه إن النمو بيمشي من الرأس للقدمين، فالطفل بيتحكم في راسه قبل جذعه.",
-   "wrong": "A «الاتجاه من المركز للأطراف» — ده proximodistal، ومعناه إن التحكم في الجذع والكتف بيسبق الذراع واليد. سؤال الرأس والجذع = cephalocaudal.",
+   "wrong": "«الاتجاه من المركز للأطراف» — ده proximodistal، ومعناه إن التحكم في الجذع والكتف بيسبق الذراع واليد. سؤال الرأس والجذع = cephalocaudal.",
    "ar": "أي مبدأ يفسر أن التحكم في الرأس يسبق التحكم في الجذع؟"
   },
   {
@@ -206,7 +206,7 @@
    ],
    "ans": "B",
    "why": "الـ proximodistal معناه إن النمو بيمشي من مركز الجسم للطرف، فالجذع والكتف بيتحكموا قبل الذراع واليد.",
-   "wrong": "A «الاتجاه الرأسي-الذَّيلي» — ده من الرأس للقدمين. أي حاجة من المركز للطرف = proximodistal.",
+   "wrong": "«الاتجاه الرأسي-الذَّيلي» — ده من الرأس للقدمين. أي حاجة من المركز للطرف = proximodistal.",
    "ar": "تحكم الجذع والكتف قبل تحكم الذراع واليد مثال على:"
   },
   {
@@ -217,13 +217,13 @@
    "q": "Random body movements preceding specific purposeful actions illustrates:",
    "opts": [
     "Cephalocaudal direction",
-    "General to specific direction",
     "Proximodistal direction",
+    "General to specific direction",
     "Individual variation"
    ],
-   "ans": "B",
+   "ans": "C",
    "why": "مبدأ العام للخاص (general to specific): الحركات العشوائية العامة بتيجي الأول، وبعدين تتحدد لحركات هادفة متخصصة.",
-   "wrong": "C «من المركز للأطراف» — ده مكاني (الجذع قبل اليد). سؤال الحركة العشوائية مقابل الحركة الهادفة = general to specific.",
+   "wrong": "«من المركز للأطراف» — ده مكاني (الجذع قبل اليد). سؤال الحركة العشوائية مقابل الحركة الهادفة = general to specific.",
    "ar": "تسبُّق الحركات العشوائية للحركات الهادفة المتخصصة يوضح مبدأ:"
   },
   {
@@ -233,14 +233,14 @@
    "num": 14,
    "q": "According to the principle of variable rate, growth is:",
    "opts": [
-    "Fast in early childhood, slower in middle childhood, then fast again in adolescence",
     "Equally fast in all stages of childhood",
+    "Fast in early childhood, slower in middle childhood, then fast again in adolescence",
     "Slow in early childhood and fastest at school age",
     "Fast only during the prenatal period"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "النمو مش بنفس المعدل: سريع جدًا في الطفولة المبكرة، بيقل في مرحلة وسط الطفولة، وبيرجع سريع تاني في المراهقة.",
-   "wrong": "B «سريع بنفس المعدل في كل المراحل» — ده يخالف المبدأ الثالث اللي بيقول إن الترتيب ثابت لكن المعدل مش ثابت.",
+   "wrong": "«سريع بنفس المعدل في كل المراحل» — ده يخالف المبدأ الثالث اللي بيقول إن الترتيب ثابت لكن المعدل مش ثابت.",
    "ar": "وفقًا لمبدأ اختلاف المعدل، فإن النمو:"
   },
   {
@@ -250,14 +250,14 @@
    "num": 15,
    "q": "Which of the following is listed as a factor affecting growth and development?",
    "opts": [
-    "Exposure to radiation during pregnancy and German measles infection",
+    "The season of birth",
     "The child's blood group",
     "The order of the child among siblings only",
-    "The season of birth"
+    "Exposure to radiation during pregnancy and German measles infection"
    ],
-   "ans": "A",
+   "ans": "D",
    "why": "من العوامل المؤثرة: الوراثة والعرق والجنس، ونقص التغذية، والتعرض للأشعة في الحمل والإصابة بالحصبة الألمانية (German measles)، والتدخين والمشيمة غير الطبيعية، والحالة الاجتماعية والاقتصادية وعدد الإخوة، والتأثيرات الهرمونية.",
-   "wrong": "B «فصيلة دم الطفل» — مش من العوامل المذكورة. العوامل الهرمونية (هرمون النمو والغدة الدرقية) هي اللي مذكورة، مش فصيلة الدم.",
+   "wrong": "«فصيلة دم الطفل» — مش من العوامل المذكورة. العوامل الهرمونية (هرمون النمو والغدة الدرقية) هي اللي مذكورة، مش فصيلة الدم.",
    "ar": "أي مما يلي يُذكر كعامل مؤثر في النمو والتطور؟"
   },
   {
@@ -274,7 +274,7 @@
    ],
    "ans": "A",
    "why": "معظم المواليد وزنهم من 2.7 لـ 4 كجم عند الولادة.",
-   "wrong": "B «من 1.5 لـ 2.5 كجم» — ده وزن طفل ناقص وزن الولادة (low birth weight)، وده من موضوع المواليد عالي الخطورة مش الطبيعي.",
+   "wrong": "«من 1.5 لـ 2.5 كجم» — ده وزن طفل ناقص وزن الولادة (low birth weight)، وده من موضوع المواليد عالي الخطورة مش الطبيعي.",
    "ar": "وزن الولادة الطبيعي لمعظم المواليد هو:"
   },
   {
@@ -284,14 +284,14 @@
    "num": 17,
    "q": "Physiological weight loss in the newborn occurs by 3 to 4 days and equals:",
    "opts": [
-    "5% to 10% of birth weight",
     "15% to 20% of birth weight",
+    "5% to 10% of birth weight",
     "1% to 2% of birth weight",
     "20% to 25% of birth weight"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "المولود بيفقد من 5% لـ 10% من وزنه بحلول اليوم الثالث أو الرابع، وده فسيولوجي طبيعي مش مرضي.",
-   "wrong": "B «من 15% لـ 20%» — النسبة دي كبيرة وتعتبر فقد وزن مرضي محتاج تقييم، مش الفقد الفسيولوجي.",
+   "wrong": "«من 15% لـ 20%» — النسبة دي كبيرة وتعتبر فقد وزن مرضي محتاج تقييم، مش الفقد الفسيولوجي.",
    "ar": "نزول الوزن الفسيولوجي للمولود يحدث بحلول اليوم الثالث إلى الرابع ويُعادل:"
   },
   {
@@ -308,7 +308,7 @@
    ],
    "ans": "A",
    "why": "محيط الرأس عند الولادة 33–35 سم، وبيزيد 2 سم بنهاية الشهر الأول، ورأس المولود بيساوي ربع طول الجسم.",
-   "wrong": "B «من 30.5 لـ 33 سم» — ده محيط الصدر عند الولادة، وهو أقل من محيط الرأس بـ 2–3 سم. أشهر لبس بين الرقمين.",
+   "wrong": "«من 30.5 لـ 33 سم» — ده محيط الصدر عند الولادة، وهو أقل من محيط الرأس بـ 2–3 سم. أشهر لبس بين الرقمين.",
    "ar": "محيط رأس المولود الطبيعي عند الولادة هو:"
   },
   {
@@ -318,14 +318,14 @@
    "num": 19,
    "q": "The anterior fontanel closes at:",
    "opts": [
-    "12 to 18 months of age",
+    "2 to 3 years of age",
     "By the end of the first month",
     "6 to 8 weeks of age",
-    "2 to 3 years of age"
+    "12 to 18 months of age"
    ],
-   "ans": "A",
+   "ans": "D",
    "why": "اليافوخ الأمامي بيتقفل من 12 لـ 18 شهر. أما الخلفي فبيتقفل بنهاية الشهر الأول (أو 6–8 أسابيع).",
-   "wrong": "C «من 6 لـ 8 أسابيع» — ده اليافوخ الخلفي (posterior). الأمامي أطول بكتير: 12–18 شهر.",
+   "wrong": "«من 6 لـ 8 أسابيع» — ده اليافوخ الخلفي (posterior). الأمامي أطول بكتير: 12–18 شهر.",
    "ar": "اليافوخ الأمامي يُغلق في:"
   },
   {
@@ -336,13 +336,13 @@
    "q": "The posterior fontanel is described as:",
    "opts": [
     "Diamond shaped, between the two frontal and two parietal bones",
-    "Triangular shaped, between the occipital and two parietal bones",
     "Rectangular, between the two parietal bones only",
+    "Triangular shaped, between the occipital and two parietal bones",
     "Circular, at the junction of the frontal bones"
    ],
-   "ans": "B",
+   "ans": "C",
    "why": "اليافوخ الخلفي مثلثي الشكل وموجود بين العظم القذالي والعظمتين الجداريتين، وبيتقفل بنهاية الشهر الأول.",
-   "wrong": "A «معيّن الشكل بين عظمتين جبهيتين وعظمتين جداريتين» — ده وصف اليافوخ الأمامي. الخلفي مثلث.",
+   "wrong": "«معيّن الشكل بين عظمتين جبهيتين وعظمتين جداريتين» — ده وصف اليافوخ الأمامي. الخلفي مثلث.",
    "ar": "يوصف اليافوخ الخلفي بأنه:"
   },
   {
@@ -359,7 +359,7 @@
    ],
    "ans": "A",
    "why": "محيط الصدر عند الولادة 30.5–33 سم، وأقل من محيط الرأس بـ 2–3 سم، وبيتساوى معاه بنهاية السنة الأولى.",
-   "wrong": "B «من 33 لـ 35 سم» — ده محيط الرأس. الصدر دائمًا أصغر من الرأس عند الولادة بـ 2–3 سم.",
+   "wrong": "«من 33 لـ 35 سم» — ده محيط الرأس. الصدر دائمًا أصغر من الرأس عند الولادة بـ 2–3 سم.",
    "ar": "محيط الصدر عند الولادة هو:"
   },
   {
@@ -369,14 +369,14 @@
    "num": 22,
    "q": "The normal pulse rate of a newborn is:",
    "opts": [
-    "120 to 150 beats per minute",
+    "160 to 180 beats per minute",
     "80 to 100 beats per minute",
     "60 to 90 beats per minute",
-    "160 to 180 beats per minute"
+    "120 to 150 beats per minute"
    ],
-   "ans": "A",
+   "ans": "D",
    "why": "نبض المولود 120–150 نبضة/دقيقة وغالبًا سريع وغير منتظم. والتنفس 35–50 دورة/دقيقة وغير منتظم في العمق والمعدل والإيقاع.",
-   "wrong": "B «من 80 لـ 100» — ده معدل أبطأ من الطبيعي في الوليد، وأقرب لمعدل طفل أكبر. الوليد نبضه سريع.",
+   "wrong": "«من 80 لـ 100» — ده معدل أبطأ من الطبيعي في الوليد، وأقرب لمعدل طفل أكبر. الوليد نبضه سريع.",
    "ar": "معدل النبض الطبيعي للمولود هو:"
   },
   {
@@ -393,7 +393,7 @@
    ],
    "ans": "B",
    "why": "المنعكس الرقبي (tonic-neck reflex) معروف بوضع المبارز (fencer's pose). أما Moro فهو منعكس الفزع، والـ palmar grasp هو القبض بالكف.",
-   "wrong": "A «منعكس مورو» — ده منعكس الفزع (startle)، وفيه الطفل بيفرد ضهره ويرمي إيديه. وضع المبارز اسمه tonic-neck.",
+   "wrong": "«منعكس مورو» — ده منعكس الفزع (startle)، وفيه الطفل بيفرد ضهره ويرمي إيديه. وضع المبارز اسمه tonic-neck.",
    "ar": "أي منعكس بدائي يُعرف بوضع المبارز (fencer's pose)؟"
   },
   {
@@ -403,14 +403,14 @@
    "num": 24,
    "q": "An infant usually doubles his birth weight by:",
    "opts": [
-    "4 to 5 months",
-    "10 to 12 months",
     "2 to 3 months",
+    "10 to 12 months",
+    "4 to 5 months",
     "7 to 8 months"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "الرضيع بيضاعف وزن الولادة في 4–5 شهور، وبيضاعفه ثلاث مرات (triple) في 10–12 شهر.",
-   "wrong": "B «من 10 لـ 12 شهر» — دي مرحلة التضعيف الثلاثي (triple) مش المضاعفة.",
+   "wrong": "«من 10 لـ 12 شهر» — دي مرحلة التضعيف الثلاثي (triple) مش المضاعفة.",
    "ar": "الرضيع عادةً يضاعف وزن ولادته في:"
   },
   {
@@ -420,14 +420,14 @@
    "num": 25,
    "q": "Using the weight formula for infants, the expected weight of a 5-month-old infant with unknown birth weight is:",
    "opts": [
-    "7 kg",
+    "12 kg",
     "10 kg",
     "5 kg",
-    "12 kg"
+    "7 kg"
    ],
-   "ans": "A",
+   "ans": "D",
    "why": "القانون: الوزن بالكيلو = (العمر بالشهور + 9) ÷ 2. يعني (5 + 9) ÷ 2 = 7 كجم.",
-   "wrong": "B «10 كجم» — ده ناتج لو حسبنا (5 + 15) ÷ 2 أو حسبنا عمر أكبر. القانون ثابت: (العمر + 9) ÷ 2.",
+   "wrong": "«10 كجم» — ده ناتج لو حسبنا (5 + 15) ÷ 2 أو حسبنا عمر أكبر. القانون ثابت: (العمر + 9) ÷ 2.",
    "ar": "باستخدام قانون وزن الرضيع، الوزن المتوقع لطفل عمره 5 شهور ووزن ولادته غير معروف هو:"
   },
   {
@@ -437,14 +437,14 @@
    "num": 26,
    "q": "Average length of an infant at 12 months of age is:",
    "opts": [
-    "74 cm",
-    "65 cm",
     "50 cm",
+    "65 cm",
+    "74 cm",
     "85 cm"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "الطول بيزيد 2.5 سم/شهر في أول 6 شهور و1.25 سم/شهر في الـ 6 التانيين، ومتوسط الطول 65 سم عند 6 شهور و74 سم عند 12 شهر.",
-   "wrong": "B «65 سم» — ده متوسط الطول عند 6 شهور مش 12 شهر.",
+   "wrong": "«65 سم» — ده متوسط الطول عند 6 شهور مش 12 شهر.",
    "ar": "متوسط طول الرضيع عند عمر 12 شهرًا هو:"
   },
   {
@@ -461,7 +461,7 @@
    ],
    "ans": "A",
    "why": "التسنين بيبدأ من 5–6 شهور، والأسنان اللبنية عددها 20 سن (10 في كل فك): 4 قواطع و2 أنياب و4 أضراس في كل فك.",
-   "wrong": "C «من 9 لـ 10 شهور» — متأخر عن الطبيعي. بداية التسنين 5–6 شهور.",
+   "wrong": "«من 9 لـ 10 شهور» — متأخر عن الطبيعي. بداية التسنين 5–6 شهور.",
    "ar": "يبدأ ظهور الأسنان اللبنية في:"
   },
   {
@@ -471,14 +471,14 @@
    "num": 28,
    "q": "At 8 months, an infant is expected to:",
    "opts": [
-    "Sit alone steadily",
     "Sit alone briefly",
+    "Sit alone steadily",
     "Walk holding on furniture",
     "Stand alone for a variable time"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "عند 6 شهور بيقعد لوحده لفترة قصيرة، وعند 8 شهور بيقعد لوحده بثبات، وعند 11 شهر بيمشي مستندًا على الأثاث، وعند 12 شهر بيقف لوحده.",
-   "wrong": "B «يقعد لوحده لفترة قصيرة» — دي حاجة 6 شهور. 8 شهور = ثبات في الجلوس.",
+   "wrong": "«يقعد لوحده لفترة قصيرة» — دي حاجة 6 شهور. 8 شهور = ثبات في الجلوس.",
    "ar": "عند عمر 8 شهور يُتوقع من الرضيع أن:"
   },
   {
@@ -488,14 +488,14 @@
    "num": 29,
    "q": "Which statement about the infant's vital signs is correct?",
    "opts": [
-    "Pulse 110 to 150 beats/minute and respiration 35 ± 10 cycles/minute",
-    "Pulse 60 to 90 beats/minute and respiration 20 cycles/minute",
     "Pulse 120 to 150 beats/minute and temperature 39 °C",
+    "Pulse 60 to 90 beats/minute and respiration 20 cycles/minute",
+    "Pulse 110 to 150 beats/minute and respiration 35 ± 10 cycles/minute",
     "Blood pressure 120/80 mmHg is normal in infancy"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "في الرضاعة: النبض 110–150، والتنفس 35 ± 10، وضغط الدم 80/50 ± 20/10، والرضيع بيتنفس من أنفه.",
-   "wrong": "C «النبض 120–150 والحرارة 39» — الحرارة 39 درجة علامة حُمّى مش طبيعية، وحرارة المولود الطبيعية 35.5–37.5.",
+   "wrong": "«النبض 120–150 والحرارة 39» — الحرارة 39 درجة علامة حُمّى مش طبيعية، وحرارة المولود الطبيعية 35.5–37.5.",
    "ar": "أي عبارة صحيحة عن العلامات الحيوية للرضيع؟"
   },
   {
@@ -512,7 +512,7 @@
    ],
    "ans": "A",
    "why": "الخوف من الغرباء (stranger anxiety) والابتسامة الاجتماعية والاستجابة للاسم كلها من التطور الاجتماعي في الرضاعة.",
-   "wrong": "C «التطور المعرفي» — التفكير والاستدلال هو المعرفي. الخوف من الغريب علاقة بالآخرين = اجتماعي.",
+   "wrong": "«التطور المعرفي» — التفكير والاستدلال هو المعرفي. الخوف من الغريب علاقة بالآخرين = اجتماعي.",
    "ar": "الخوف من الغرباء عند الرضيع مثال على:"
   },
   {
