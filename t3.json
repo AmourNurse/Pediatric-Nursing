@@ -626,6 +626,57 @@
    "ar": "يبدأ شفط مجرى الهواء عند المولود بالأنف قبل الفم."
   },
   {
+   "id": "lec3-m41",
+   "k": "mcq",
+   "lec": "lec3",
+   "num": 31,
+   "q": "Which finding on mouth examination is normal in the newborn?",
+   "opts": [
+    "A cleft palate with a split uvula",
+    "An intact, high arched palate",
+    "A protruding tongue with drooling",
+    "Absent sucking pads in the cheeks"
+   ],
+   "ans": "B",
+   "why": "الفم الطبيعي: حنك سليم عالي التقوس، وإفراز لعاب قليل عند الولادة، وخدود ممتلئة بوسادات شحمية للمص، ولسان قصير غير بارز ووردي.",
+   "wrong": "الخيار «حنك مشقوق مع شق اللهاة» — ده عيب خلقي محتاج تقييم، مش طبيعي.",
+   "ar": "أي نتيجة طبيعية عند فحص فم المولود؟"
+  },
+  {
+   "id": "lec3-m42",
+   "k": "mcq",
+   "lec": "lec3",
+   "num": 32,
+   "q": "The newborn's neck is normally:",
+   "opts": [
+    "Swollen with palpable lymph nodes",
+    "Long and thin with visible pulsation",
+    "Fixed and resistant to movement",
+    "Short and thick with skin folds"
+   ],
+   "ans": "D",
+   "why": "رقبة المولود قصيرة وسميكة ومحاطة بثنيات جلدية، وده وصف طبيعي.",
+   "wrong": "الخيار «متورمة مع عقد لمفاوية محسوسة» — ده غير طبيعي ومحتاج تقييم.",
+   "ar": "رقبة المولود الطبيعية تكون:"
+  },
+  {
+   "id": "lec3-m43",
+   "k": "mcq",
+   "lec": "lec3",
+   "num": 33,
+   "q": "The newborn usually voids urine:",
+   "opts": [
+    "At birth or within some hours",
+    "Only after the first 24 hours",
+    "After the first feeding only",
+    "Only after 48 hours of life"
+   ],
+   "ans": "A",
+   "why": "المولود عنده بول في المثانة وبيتبول عند الولادة أو بعدها بساعات قليلة.",
+   "wrong": "الخيار «بعد أول 24 ساعة» — التأخير ده غير متوقع، والطبيعي عند الولادة أو بعدها بساعات.",
+   "ar": "المولود عادةً يتبول:"
+  },
+  {
    "id": "lec3-mat1",
    "k": "mat",
    "lec": "lec3",
