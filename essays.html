@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amour · Essay questions — Respiratory &amp; Urinary</title>
+<style>
+:root{
+  --bg:#f6f5f1; --card:#ffffff; --ink:#17201c; --muted:#6b7a72; --line:#e3e1da;
+  --brand:#1f4d3d; --brand-2:#2f6b53; --ok:#1f6b45; --ok-bg:#e7f2ea; --bad:#a4322a; --bad-bg:#fbeceb;
+  --warn:#b45309; --chip:#efeee8; --shadow:0 1px 2px rgba(20,30,25,.06),0 8px 24px rgba(20,30,25,.05);
+}
+html[data-theme="dark"]{
+  --bg:#101614; --card:#17201d; --ink:#e8eee9; --muted:#93a39a; --line:#26332d;
+  --brand:#7fb59a; --brand-2:#5d9b7e; --ok:#8fd6ae; --ok-bg:#17301f; --bad:#f0a49e; --bad-bg:#33191a;
+  --warn:#e0a15a; --chip:#22302a; --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Naskh Arabic","Segoe UI Arabic",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:18px 16px 96px}
+header.top{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.brand{font-weight:800;letter-spacing:-.4px;font-size:22px}
+.brand span{color:var(--brand)}
+.sub{color:var(--muted);font-size:13px;margin:0 0 18px}
+.iconbtn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 10px;font-size:15px;cursor:pointer;line-height:1}
+.iconbtn[aria-pressed="true"]{border-color:var(--brand);color:var(--brand)}
+.spacer{flex:1}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:22px 0 10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:430px){.grid{grid-template-columns:1fr}}
+.mode{display:flex;flex-direction:column;gap:3px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;cursor:pointer;box-shadow:var(--shadow);color:var(--ink)}
+.mode b{font-size:15px}
+.mode small{color:var(--muted);font-size:12.5px;line-height:1.35}
+.mode:hover{border-color:var(--brand)}
+.lec{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;margin-bottom:8px;color:var(--ink);box-shadow:var(--shadow)}
+.lec .no{width:26px;height:26px;flex:0 0 26px;border-radius:8px;background:var(--brand);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+html[data-theme="dark"] .lec .no{color:#0d1512}
+.lec .t{flex:1;min-width:0}
+.lec .t b{display:block;font-size:14.5px;line-height:1.3}
+.lec .t small{color:var(--muted);font-size:12px}
+.lec .c{font-size:12px;color:var(--muted);white-space:nowrap}
+.lec .pg{font-size:11px;color:var(--brand);background:var(--chip);border-radius:999px;padding:2px 8px;white-space:nowrap}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.bar .meta{font-size:13px;color:var(--muted)}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;color:var(--brand);font-size:14px;background:var(--chip);padding:4px 10px;border-radius:999px}
+.timer[data-low="1"]{color:var(--bad);background:var(--bad-bg)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow)}
+.qhead{display:flex;align-items:center;gap:8px;margin-bottom:10px;font-size:11.5px;color:var(--muted)}
+.qhead .n{background:var(--brand);color:#fff;border-radius:7px;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:11.5px}
+html[data-theme="dark"] .qhead .n{color:#0d1512}
+.chip{background:var(--chip);border-radius:999px;padding:2px 9px}
+.flag{background:#f6e7c8;color:#7a5200;border-radius:999px;padding:2px 9px}
+.qtext{font-size:17px;font-weight:650;line-height:1.4;margin:0 0 12px}
+.arline{margin:0 0 12px;padding:10px 12px;border-radius:12px;background:var(--chip);direction:rtl;text-align:right;font-size:15px;line-height:1.7}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:transparent;border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin-bottom:8px;cursor:pointer;color:var(--ink);font-size:15px;line-height:1.4}
+.opt .l{font-weight:700;color:var(--muted);min-width:14px}
+.opt[data-state="ok"]{background:var(--ok-bg);border-color:var(--ok)}
+.opt[data-state="bad"]{background:var(--bad-bg);border-color:var(--bad)}
+.opt[data-state="pick"]{border-color:var(--brand)}
+.opt:disabled{cursor:default;opacity:.95}
+.btn{border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:12px;padding:11px 16px;font-size:15px;font-weight:600;cursor:pointer}
+html[data-theme="dark"] .btn{color:#0d1512}
+.btn.ghost{background:transparent;color:var(--brand)}
+html[data-theme="dark"] .btn.ghost{color:var(--brand);border-color:var(--brand)}
+.iconbtn svg{width:17px;height:17px;display:block;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:8px;align-items:center;margin-top:12px;flex-wrap:wrap}
+.beats{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);direction:rtl;text-align:right;font-size:14.5px}
+.beat{margin-bottom:7px}
+.beat b{color:var(--brand)}
+.beat.w b{color:var(--warn)}
+.ansbox{display:inline-block;background:var(--brand);color:#fff;border-radius:6px;padding:0 8px;font-weight:700;font-size:13px;margin-inline-start:6px}
+html[data-theme="dark"] .ansbox{color:#0d1512}
+.steps{list-style:none;padding:0;margin:0 0 10px}
+.steps li{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;cursor:pointer;display:flex;gap:10px;font-size:15px}
+.steps li[data-pick="1"]{border-color:var(--brand);background:var(--ok-bg)}
+.steps li .pos{font-weight:700;color:var(--brand);min-width:18px}
+.steps li[data-state="ok"]{background:var(--ok-bg);border-color:var(--ok)}
+.steps li[data-state="bad"]{background:var(--bad-bg);border-color:var(--bad)}
+table.match{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:10px}
+table.match td,table.match th{border:1px solid var(--line);padding:8px;vertical-align:top}
+table.match th{background:var(--chip);font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:14px}
+.essay-en{background:var(--chip);border-inline-start:3px solid var(--brand);border-radius:10px;padding:11px 13px;font-size:15px;margin:10px 0}
+.res{text-align:center;padding:26px 16px}
+.res .big{font-size:46px;font-weight:800;color:var(--brand);line-height:1}
+.res .lbl{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.list{margin-top:16px;text-align:left}
+.wrongitem{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;font-size:14px;background:var(--card)}
+.wrongitem b{color:var(--bad)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:22px;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .25s;z-index:20}
+.toast.show{opacity:1}
+.footnote{color:var(--muted);font-size:12.5px;margin-top:18px;line-height:1.5}
+.hidden{display:none !important}
+.lecwrap{display:flex;gap:8px;align-items:stretch;margin-bottom:8px}
+.lecwrap .lec{margin-bottom:0;flex:1}
+.lecRetry{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;background:var(--card);border:1px solid var(--warn);color:var(--warn);border-radius:14px;padding:8px 12px;cursor:pointer;font-size:12px;font-weight:700;font-family:inherit;box-shadow:var(--shadow);min-width:52px;padding:6px 10px}
+.lecRetry .n{font-size:16px;font-weight:800;line-height:1}
+.lecRetry:hover{background:var(--chip)}
+.lec .best{font-size:11px;color:var(--ok);background:var(--ok-bg);border-radius:999px;padding:2px 8px;white-space:nowrap;font-weight:700}
+.modal{position:fixed;inset:0;background:rgba(10,20,16,.45);display:flex;align-items:center;justify-content:center;padding:18px;z-index:60}
+.modal.hidden{display:none}
+.modalcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 16px;max-width:420px;width:100%;box-shadow:var(--shadow);text-align:center}
+.modalcard b{display:block;font-size:17px;color:var(--brand);margin-bottom:6px}
+.modalcard .meta{color:var(--muted);font-size:13px;line-height:1.6;margin-bottom:14px}
+.modalcard .row{margin-top:0;flex-direction:column;align-items:stretch}
+.retrycard{margin-top:14px;border:1px solid var(--brand);background:var(--card);border-radius:16px;padding:14px;text-align:center;box-shadow:var(--shadow)}
+.retrycard b{display:block;font-size:16px;color:var(--brand);margin-bottom:4px}
+.retrycard .meta{color:var(--muted);font-size:13px;margin-bottom:8px}
+.retrycard .btn{font-size:15.5px;padding:12px 20px}
+.ayahcard{position:relative;margin-top:14px;padding:22px 20px 15px;border:1px solid var(--line);border-radius:16px;background:var(--card);text-align:center;box-shadow:var(--shadow)}
+.ayahcard::before{content:"";position:absolute;inset:5px;border:1px solid var(--warn);border-radius:11px;opacity:.4;pointer-events:none}
+.ayahcard .verse{position:relative;direction:rtl;font-family:"Noto Naskh Arabic","Traditional Arabic","Segoe UI Arabic",Georgia,serif;font-size:21px;line-height:2.1;font-weight:600;color:var(--brand);padding:0 6px}
+.ayahcard .cite{position:relative;display:inline-block;margin-top:10px;padding-top:8px;border-top:1px solid var(--line);direction:rtl;font-size:12.5px;color:var(--muted)}
+.lec.final{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand) inset}
+.lec.locked{opacity:.5;cursor:default;box-shadow:none}
+.lec.locked:hover{border-color:var(--line)}
+</style>
+<style>
+.q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 15px;margin-bottom:12px;box-shadow:var(--shadow)}
+.qhead{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.rank{width:26px;height:26px;flex:0 0 26px;border-radius:8px;background:var(--brand);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+html[data-theme="dark"] .rank{color:#0d1512}
+.band{font-size:12px;color:var(--warn);font-weight:700}
+.chip{background:var(--chip);color:var(--muted);border-radius:8px;padding:3px 8px;font-size:12px}
+.qen{font-weight:700;font-size:15.5px;margin:2px 0 6px;line-height:1.45}
+.qar{color:var(--muted);font-size:14.5px;margin:0 0 10px;line-height:1.6}
+.toggle{border:1px solid var(--line);background:var(--bg);color:var(--brand);border-radius:10px;padding:7px 12px;font-size:13px;font-weight:700;cursor:pointer}
+.toggle:hover{border-color:var(--brand)}
+.ans{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.pts{margin:0;padding-inline-start:22px}
+.pts li{margin-bottom:10px}
+.pt{display:block;font-size:14.5px;line-height:1.5}
+.pta{display:block;color:var(--muted);font-size:14px;line-height:1.65;margin-top:2px}
+.trick{margin-top:12px;background:var(--ok-bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.6;color:var(--ink)}
+.trick b{color:var(--brand)}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.fbtn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 12px;font-size:13px;cursor:pointer}
+.fbtn[aria-pressed="true"]{border-color:var(--brand);color:var(--brand);font-weight:700}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">Amour</div>
+    <div class="spacer"></div>
+    <a class="iconbtn" href="theory.html" title="رجوع لصفحة النظري" style="text-decoration:none;font-size:13px" dir="rtl">النظري</a>
+    <button class="iconbtn" id="btnTheme" title="Dark mode" aria-pressed="false">☾</button>
+  </header>
+  <p dir="rtl" style="text-align:center;color:#1f4d3d;font-size:15px;margin:4px 0 8px;font-family:'Noto Naskh Arabic',system-ui,sans-serif">صلّوا على النبي ﷺ</p>
+  <p class="sub">Essay questions · Respiratory (pp. 42-53) &amp; Urinary (pp. 54-63)</p>
+  <p style="font-weight:700;color:#1f4d3d;font-size:15px;margin:-2px 0 10px">Amour Theory Pediatric · Essay bank</p>
+  <p class="footnote" style="margin-top:0">Predicted essay questions for the two lectures the essay comes from, ranked by how likely each one is. Every question is built from the book pages shown on it, with a model answer in English, the Egyptian Arabic meaning under each point, and a memory trick.</p>
+  <div class="controls">
+    <button class="fbtn" data-filter="all" aria-pressed="true">All (23)</button>
+    <button class="fbtn" data-filter="resp" aria-pressed="false">Respiratory (15)</button>
+    <button class="fbtn" data-filter="urin" aria-pressed="false">Urinary (8)</button>
+    <button class="fbtn" id="showAll" type="button">Show all answers</button>
+    <button class="fbtn" id="hideAll" type="button">Hide all</button>
+  </div>
+  <article class="q" data-lec="resp">
+    <div class="qhead">
+      <span class="rank">1</span>
+      <span class="band">الأكثر ترجيحًا</span>
+      <span class="chip">Respiratory</span>
+      <span class="chip">pp. 51-53</span>
+    </div>
+    <p class="qen">Write the nursing care plan for a child with pneumonia.</p>
+    <p class="qar" dir="rtl">اكتب خطة الرعاية التمريضية لطفل مصاب بالالتهاب الرئوي.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">Assessment: respiration (rate, depth, rhythm), evidence of infection, cough, wheeze, cyanosis, chest pain and sputum.</span><span class="pta" dir="rtl">التقييم: التنفس (المعدل والعمق والانتظام)، علامات العدوى، الكحة والصفير والزرقة، ألم الصدر والبلغم.</span></li>
+      <li><span class="pt">Nursing diagnosis: ineffective breathing pattern related to the inflammatory process.</span><span class="pta" dir="rtl">التشخيص التمريضي: نمط تنفس غير فعّال بسبب العملية الالتهابية.</span></li>
+      <li><span class="pt">Nursing diagnosis: ineffective airway clearance related to obstruction, inflammation, increased secretions and pain.</span><span class="pta" dir="rtl">كمان تشخيص: عدم قدرة على تنظيف مجرى الهوا بسبب الانسداد والالتهاب وزيادة الإفرازات والألم.</span></li>
+      <li><span class="pt">Nursing diagnosis: risk for infection related to the presence of infective organisms, and activity intolerance related to the imbalance between oxygen supply and demand.</span><span class="pta" dir="rtl">وتشخيص تالت: خطر عدوى بسبب الميكروب، وعدم تحمل المجهود بسبب اختلال التوازن بين الأكسجين المطلوب والمتاح.</span></li>
+      <li><span class="pt">Planning: the child will show normal respiratory effort, receive adequate rest, remain comfortable, not spread the infection, keep a normal temperature and maintain adequate nutrition and hydration.</span><span class="pta" dir="rtl">التخطيط: الطفل هيبقى تنفسه طبيعي، ومرتاح، وحرارته منتظمة، وماينقلش العدوى، وتغذيته وسوائله كافية.</span></li>
+      <li><span class="pt">Implementation: ease respiratory effort with warm or cool mist (hot shower steam in the bathroom for 10 to 15 minutes), promote rest, and give vasoconstrictive nose drops to older infants and children 15 to 20 minutes before feeding and at bedtime.</span><span class="pta" dir="rtl">التنفيذ: تسهيل التنفس بالبخار الدافئ أو البارد (ماء ساخن في الحمام 10-15 دقيقة)، وراحة، وقطرات أنف مزيلة للاحتقان قبل الرضاعة بنص ساعة وعند النوم للأطفال الأكبر.</span></li>
+      <li><span class="pt">Implementation: prevent spread by careful hand washing and by not sharing drinking cups, wash clothes or towels; reduce temperature with cool liquids; promote hydration with small amounts of favourite fluids frequently, or oral rehydration solution such as pedialyte.</span><span class="pta" dir="rtl">التنفيذ: منع انتشار العدوى بغسل الإيدين وعدم مشاركة الكوب والفوطة والهدوم، وتخفيض الحرارة بالسوائل الباردة، وتعويض السوائل بكميات صغيرة متكررة أو محلول جفاف زي pedialyte.</span></li>
+      <li><span class="pt">Family support and home care, then evaluation: observe respiratory effort, signs of progress, behaviour and activity, and other family members for evidence of infection.</span><span class="pta" dir="rtl">دعم الأسرة والرعاية في البيت، وبعدها التقييم: ملاحظة مجهود التنفس وعلامات التحسن والسلوك والنشاط، وملاحظة باقي أفراد الأسرة لأي علامات عدوى.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> خطة الرعاية = «قيّم… شخّص… خطط… نفّذ… قيّم» — وكل خطوة اربطها بالهوا: تنفس، بلغم، راحة، سوائل، حرارة، منع عدوى.</div>
+    </div>
+  </article>
+  <article class="q" data-lec="urin">
+    <div class="qhead">
+      <span class="rank">2</span>
+      <span class="band">الأكثر ترجيحًا</span>
+      <span class="chip">Urinary</span>
+      <span class="chip">pp. 55-56</span>
+    </div>
+    <p class="qen">Describe the treatment and nursing care of a child with acute post-streptococcal glomerulonephritis.</p>
+    <p class="qar" dir="rtl">اشرح علاج ورعاية طفل مصاب بالتهاب الكلية الحاد بعد السبتوكوكس.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">There is no specific treatment; management is supportive and symptomatic.</span><span class="pta" dir="rtl">مفيش علاج نوعي؛ العلاج داعم وعلاج للأعراض.</span></li>
+      <li><span class="pt">Hospitalization with monitoring of body weight, blood pressure, urinary output and renal function; a decreasing urine output is an early sign of acute renal failure.</span><span class="pta" dir="rtl">حجز بالمستشفى مع متابعة الوزن والضغط وكمية البول ووظائف الكلى؛ وقلة البول من أول علامات الفشل الكلوي الحاد.</span></li>
+      <li><span class="pt">Treatment of the streptococcal infection.</span><span class="pta" dir="rtl">علاج عدوى السبتوكوكس نفسها.</span></li>
+      <li><span class="pt">Activity: bed rest is essential in the acute phase and until the urine is relatively free from blood cells; prevent chilling by dressing the child warmly and keep him in a well-ventilated room.</span><span class="pta" dir="rtl">النشاط: راحة بالسرير في المرحلة الحادة لحد ما البول يخلو نسبيًا من كرات الدم، ومنع البرد بلبس دافي وأوضة جيدة التهوية.</span></li>
+      <li><span class="pt">Fluid intake as ordered; when fluids are restricted, the 24-hour amount is divided through the day with most given during the day so the child can sleep at night, and intake and output are charted.</span><span class="pta" dir="rtl">السوائل حسب الأمر: لو فيه تقييد، الكمية اليومية تتقسم على اليوم وأغلبها بالنهار عشان ينام بالليل، مع تسجيل الداخل والخارج.</span></li>
+      <li><span class="pt">For edema: keep the skin dry and clean, weigh the child daily at the same time and under the same circumstances, and give a regular diet in mild cases with moderate salt and protein restriction when there is hypertension and edema.</span><span class="pta" dir="rtl">للوذمة: جلد ناشف ونضيف، ووزن يومي في نفس الوقت وبنفس الظروف، ودايت عادي في الحالات البسيطة مع تقليل معتدل للملح والبروتين لو فيه ضغط ووذمة.</span></li>
+      <li><span class="pt">Observation: intake and output, urine and edema, vital signs frequently especially blood pressure, and cerebral manifestations of hypertension; if they occur the child is placed in a crib with raised sides.</span><span class="pta" dir="rtl">الملاحظة: الداخل والخارج والبول والوذمة، والعلامات الحيوية خاصة الضغط، وعلامات المخ من الضغط العالي؛ ولو حصلت يحط في سرير بحواجز مرفوعة.</span></li>
+      <li><span class="pt">Discharge plan: instruct the mother about diet and fluids, careful observation of the urine, and following the doctor's orders about drugs.</span><span class="pta" dir="rtl">خطة الخروج: تعليم الأم الأكل والسوائل، ومراقبة البول، والالتزام بأدوية الدكتور.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> AGN = «ضغط، بول، وزن» — راقب التلاتة، وراحة لحد ما الدم يختفي من البول، وقلل الملح والبروتين لو فيه وذمة وضغط.</div>
+    </div>
+  </article>
+  <article class="q" data-lec="urin">
+    <div class="qhead">
+      <span class="rank">3</span>
+      <span class="band">الأكثر ترجيحًا</span>
+      <span class="chip">Urinary</span>
+      <span class="chip">pp. 59-63</span>
+    </div>
+    <p class="qen">Describe the nursing care of a child with nephrotic syndrome.</p>
+    <p class="qar" dir="rtl">اشرح الرعاية التمريضية لطفل مصاب بالمتلازمة الكلائية (النيفروز).</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">For edema: keep the skin clean and dry and observe the whole body for edema; bathe the genitalia several times a day and support them with a soft pad held by a T-binder.</span><span class="pta" dir="rtl">للوذمة: جلد نضيف وناشف وملاحظة الجسم كله، وغسل المناطق التناسلية كذا مرة في اليوم وسندها بقطنة طرية بحزام T-binder.</span></li>
+      <li><span class="pt">Adhesive tape should never be used on edematous skin; place a pillow between the knees when the child lies on his side, use cotton to separate skin surfaces, irrigate the eyes with warm saline, and change position frequently to prevent tissue breakdown.</span><span class="pta" dir="rtl">ممنوع الشريط اللاصق على الجلد المتوذم، ومخدة بين الرجلين لو نايم على جنبه، وقطن يفصل أسطح الجلد، وغسل العين بمحلول ملح دافئ، وتغيير الوضع كتير لمنع تقرح الأنسجة.</span></li>
+      <li><span class="pt">For weight: weigh the child at the same time every day and record the weight.</span><span class="pta" dir="rtl">للوزن: وزن يومي في نفس الوقت وتسجيله.</span></li>
+      <li><span class="pt">For diet: a regular, well-balanced and complete diet, with protein given according to the degree of kidney dysfunction; if the kidney fails, protein is restricted for the first two days and then given as half a gram per kilogram.</span><span class="pta" dir="rtl">للأكل: دايت عادي متوازن كامل، والبروتين حسب درجة ضعف الكلى؛ ولو الكلى فشلت يقلل البروتين أول يومين وبعدها نص جرام لكل كيلو.</span></li>
+      <li><span class="pt">A high carbohydrate and fat diet prevents the use of protein as a source of energy; salt is limited for a short period, and small frequent meals are given for anorexia.</span><span class="pta" dir="rtl">دايت عالي الكربوهيدرات والدهون عشان البروتين مايتحرقش كطاقة، وتقليل الملح لفترة قصيرة، ووجبات صغيرة متكررة لو فيه فقدان شهية.</span></li>
+      <li><span class="pt">Fluid intake equals the 24-hour urine plus insensible water loss (400 ml), with an accurate record of intake and output.</span><span class="pta" dir="rtl">السوائل = بول 24 ساعة + الفقد غير المحسوس (400 مل)، مع تسجيل دقيق للداخل والخارج.</span></li>
+      <li><span class="pt">Emotional support: allow the parents to visit and stay and help in care, and stay with the child to help him express his fears, especially about body image.</span><span class="pta" dir="rtl">الدعم النفسي: السماح للأهل بالزيارة والبقاء والمشاركة في الرعاية، والبقاء مع الطفل ليساعد على التعبير عن خوفه خاصة من شكل جسمه.</span></li>
+      <li><span class="pt">In ascites: semi-sitting position; before paracentesis the child should void, the nurse assists, an abdominal binder is applied and the amount and colour of drainage are observed and charted. In heart failure: rest, semi-sitting position and oxygen therapy.</span><span class="pta" dir="rtl">في الاستسقاء: وضع نصف جالس؛ وقبل البزل لازم الطفل يتبول، والممرضة تساعد، ويتحط حزام بطني، وتلاحظ كمية ولون السائل. وفي هبوط القلب: راحة ووضع نصف جالس وأكسجين.</span></li>
+      <li><span class="pt">Protect the child from infection by keeping him warm and dry and away from children with colds or sore throat, and teach the discharge plan: diet, medication, prevention of infection, skin care, continued medical supervision, and how to test the urine for protein to detect relapse.</span><span class="pta" dir="rtl">حماية الطفل من العدوى: دافي وناشف وبعيد عن أطفال عندهم برد أو التهاب حلق. وخطة الخروج: الأكل والدوا والوقاية من العدوى والعناية بالجلد والمتابعة المستمرة، وتعليم الأم تحليل البول للبروتين عشان تكتشف الانتكاسة.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> النيفروز كله في 4 كلمات: «جلد، وزن، أكل، سوائل» — والملاحظة عليهم. والشريط اللاصق ممنوع، والبول + 400 = السوائل.</div>
+    </div>
+  </article>
+  <article class="q" data-lec="resp">
+    <div class="qhead">
+      <span class="rank">4</span>
+      <span class="band">الأكثر ترجيحًا</span>
+      <span class="chip">Respiratory</span>
+      <span class="chip">pp. 48-49</span>
+    </div>
+    <p class="qen">Define acute bronchiolitis and mention its incidence, etiology and clinical manifestations.</p>
+    <p class="qar" dir="rtl">عرّف الالتهاب الشعيبي الحاد واذكر معدل حدوثه وأسبابه ومظاهره الإكلينيكية.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">It is an acute viral infection with its maximum effect at the bronchiolar level, where blockage of the air sacs leads to over-distention of the lung, dyspnea and cyanosis because air is not expelled.</span><span class="pta" dir="rtl">عدوى فيروسية حادة تأثيرها الأكبر على الشعيبات، والانسداد بيعمل انتفاخ الرئة وضيق تنفس وزرقة لأن الهوا مش بيطلع.</span></li>
+      <li><span class="pt">The walls of the bronchi and bronchioles are thickened and infiltrated by inflammatory cells, and the onset is gradual.</span><span class="pta" dir="rtl">جدران الشعب والشعيبات بتتخن وتترشح بخلايا التهابية، والبداية تدريجية.</span></li>
+      <li><span class="pt">Incidence: peak incidence at about 6 months of age, and it is rare after 2 years.</span><span class="pta" dir="rtl">الحدوث: أكثر في حدود 6 شهور، ونادر بعد سنتين.</span></li>
+      <li><span class="pt">Etiology: a virus is responsible for over half of all episodes, and up to 80% during epidemics.</span><span class="pta" dir="rtl">السبب: فيروس مسؤول عن أكثر من نص الحالات، ولحد 80% في الأوبئة.</span></li>
+      <li><span class="pt">Respiratory distress: cyanosis, dyspnea, sweating, respiration 60 to 80 per minute, shallow, with grunting and expiratory effort, plus an over-extended chest.</span><span class="pta" dir="rtl">ضيق التنفس: زرقة ونهجان وعرق وتنفس 60-80 في الدقيقة سطحي مع خوار ومجهود في الزفير، وصدر منتفخ زيادة.</span></li>
+      <li><span class="pt">Fever varies from 37.7 to 38.3 °C and is not related to the severity of the disease.</span><span class="pta" dir="rtl">الحرارة من 37.7 لـ38.3 ومش مرتبطة بشدة المرض.</span></li>
+      <li><span class="pt">Dehydration when fluids are not taken properly and water is lost through hyperventilation, with vomiting, diarrhea, abdominal distention, feeding problems because of dyspnea, a dry persistent cough that later becomes productive, and irritability and restlessness.</span><span class="pta" dir="rtl">جفاف لو السوائل مش كفاية ومع فرط التنفس، مع قيء وإسهال وانتفاخ بالبطن ومشاكل في الرضاعة بسبب النهجان وكحة ناشفة مستمرة بتبقى ببلغم، وتهيج وعدم راحة.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> الشعيبات = فيروس + سن 6 شهور + تنفس 60-80 + صدر منتفخ. والحرارة بسيطة ومش مقياس للشدة.</div>
+    </div>
+  </article>
+  <article class="q" data-lec="urin">
+    <div class="qhead">
+      <span class="rank">5</span>
+      <span class="band">الأكثر ترجيحًا</span>
+      <span class="chip">Urinary</span>
+      <span class="chip">pp. 54</span>
+    </div>
+    <p class="qen">Define post-streptococcal acute glomerulonephritis and mention its incidence, etiology and clinical manifestations.</p>
+    <p class="qar" dir="rtl">عرّف التهاب الكلية الحاد بعد السبتوكوكس واذكر معدل حدوثه وأسبابه ومظاهره الإكلينيكية.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">PSAGN is the most common non-infectious renal disease in childhood, secondary to a previous group A beta-haemolytic streptococcal infection of the pharynx or skin.</span><span class="pta" dir="rtl">أشهر مرض كلوي غير معدي في الطفولة، وبنتج عن عدوى سابقة بستربتوكوكس جروب A في الحلق أو الجلد.</span></li>
+      <li><span class="pt">Incidence: usually 5 to 10 years of age, with a male to female ratio of 2 to 1.</span><span class="pta" dir="rtl">الحدوث: غالبًا من 5 لـ10 سنين، والذكور للإناث 2:1.</span></li>
+      <li><span class="pt">Etiology: it occurs 1 to 2 weeks after infection of the pharynx or 3 to 6 weeks after skin infection, and many cases are asymptomatic and discovered accidentally when urine is examined for another reason.</span><span class="pta" dir="rtl">السبب: بيظهر بعد 1-2 أسبوع من عدوى الحلق أو 3-6 أسابيع من عدوى الجلد، وكثير من الحالات بدون أعراض وبتكتشف بالصدفة في تحليل بول.</span></li>
+      <li><span class="pt">Passage of dark-coloured urine (gross haematuria) that is smoky brown and resembles tea or cola, with a decreased volume.</span><span class="pta" dir="rtl">بول غامق (دم واضح) بلون الشاي أو الكولا، وكميته قليلة.</span></li>
+      <li><span class="pt">Edema that is mild (puffiness around the eyes and in the face) to moderate (with mild edema of the extremities), and rarely severe and generalized.</span><span class="pta" dir="rtl">وذمة خفيفة (انتفاخ حول العين والوش) لمتوسطة (مع وذمة بسيطة بالأطراف)، ونادرًا شديدة ومعممة.</span></li>
+      <li><span class="pt">Hypertension, a temperature that rises to 40 °C but falls to 37.5 °C within a week, anorexia, nausea, vomiting, constipation or diarrhea, and cerebral symptoms that disappear when the blood pressure is reduced.</span><span class="pta" dir="rtl">ضغط عالي، وحرارة تطلع 40 وتنزل 37.5 في خلال أسبوع، وفقدان شهية وغثيان وقيء وإمساك أو إسهال، وأعراض مخية بتختفي لما الضغط ينزل.</span></li>
+      <li><span class="pt">Urine contains albumin and red blood cells; in severe cases there may be headache, malaise, high fever, hypertension, oliguria or anuria and cardiac decompensation.</span><span class="pta" dir="rtl">البول فيه ألبيومين وكرات دم حمراء؛ وفي الحالات الشديدة صداع وتعب وحرارة عالية وضغط عالي وقلة أو انعدام بول وهبوط بالقلب.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> AGN = «حلق أو جلد + أسبوعين + بول كولا + وذمة حول العين + ضغط عالي». السن 5-10 وأولاد أكتر.</div>
+    </div>
+  </article>
+  <article class="q" data-lec="resp">
+    <div class="qhead">
+      <span class="rank">6</span>
+      <span class="band">الأكثر ترجيحًا</span>
+      <span class="chip">Respiratory</span>
+      <span class="chip">pp. 49-50</span>
+    </div>
+    <p class="qen">Describe the nursing care and treatment of a child with acute bronchiolitis.</p>
+    <p class="qar" dir="rtl">اشرح الرعاية التمريضية وعلاج طفل مصاب بالالتهاب الشعيبي الحاد.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">Place the child in an oxygen tent which provides oxygen with high humidity.</span><span class="pta" dir="rtl">يحط الطفل في خيمة أكسجين بتوفر أكسجين مع رطوبة عالية.</span></li>
+      <li><span class="pt">Remove secretions from the nostrils with cotton cones, and give mouth care if the child breathes through his mouth.</span><span class="pta" dir="rtl">تنظيف إفرازات الأنف بأقماع قطن، والعناية بالفم لو الطفل بيتنفس من بقه.</span></li>
+      <li><span class="pt">Increase fluid intake by offering water between feedings; if the child is in the oxygen tent, support his head and back with one hand while holding his bottle with the other.</span><span class="pta" dir="rtl">زيادة السوائل بإعطاء ماء بين الرضعات؛ ولو جوه خيمة الأكسجين، تسند راسه وظهره بإيد والزجاجة بالإيد التانية.</span></li>
+      <li><span class="pt">Give small frequent meals for the feeding problem.</span><span class="pta" dir="rtl">وجبات صغيرة متكررة بسبب مشكلة التغذية.</span></li>
+      <li><span class="pt">Apply warmth to the abdomen, and a small enema may be needed for abdominal distention.</span><span class="pta" dir="rtl">تدفئة البطن، وممكن نلجأ لحقنة شرجية صغيرة لانتفاخ البطن.</span></li>
+      <li><span class="pt">Treatment: oxygen therapy, intravenous fluids if the child cannot take enough by mouth, chemotherapy and antibiotics, bronchodilators and sedatives.</span><span class="pta" dir="rtl">العلاج: أكسجين، ومحاليل وريدية لو مش قادر يشرب كفاية، ومضادات حيوية وموسعات شعب ومهدئات.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> خيمة الأكسجين + سوائل + رضعات صغيرة = تلاتة لازم تفتكرهم. وانتفاخ البطن بيتحل بتدفئة وحقنة صغيرة.</div>
+    </div>
+  </article>
+  <article class="q" data-lec="urin">
+    <div class="qhead">
+      <span class="rank">7</span>
+      <span class="band">الأكثر ترجيحًا</span>
+      <span class="chip">Urinary</span>
+      <span class="chip">pp. 57</span>
+    </div>
+    <p class="qen">Define nephrotic syndrome and explain its pathophysiology.</p>
+    <p class="qar" dir="rtl">عرّف المتلازمة الكلائية واشرح الباثوفسيولوجي بتاعها.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">Nephrotic syndrome is a clinical and biochemical state of a glomerular disorder.</span><span class="pta" dir="rtl">المتلازمة الكلائية حالة إكلينيكية وكيميائية ناتجة عن خلل في الكبيبات.</span></li>
+      <li><span class="pt">There is increased glomerular permeability to plasma protein, resulting in massive urinary protein loss (hyperalbuminuria).</span><span class="pta" dir="rtl">زيادة نفاذية الكبيبات لبروتين البلازما، فيحصل فقد ضخم للبروتين في البول.</span></li>
+      <li><span class="pt">The blood protein level falls (hypoalbuminaemia), which decreases the osmotic pressure in the capillaries and leads to accumulation of fluid in the interstitial spaces and body cavities: ascites, hydrothorax and hydrocele.</span><span class="pta" dir="rtl">بروتين الدم بيقل (نقص ألبيومين) فالضغط الأزموزي بيقل والسوائل تتجمع في الأنسجة والتجاويف: استسقاء بطني وهيدروثوراكس وهيدروسيل.</span></li>
+      <li><span class="pt">The shift of fluid from the plasma to the interstitial spaces reduces the vascular fluid volume (hypovolaemia), which stimulates secretion of antidiuretic hormone and aldosterone and leads to reabsorption of sodium and water.</span><span class="pta" dir="rtl">انتقال السوائل من البلازما للأنسجة بيقلل حجم الدم (نقص حجم)، وده بينبه إفراز ADH والألدوستيرون فيرجع الصوديوم والماء للجسم.</span></li>
+      <li><span class="pt">There is elevation of serum cholesterol (hyperlipidaemia).</span><span class="pta" dir="rtl">الكوليسترول في الدم بيرتفع.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> سلسلة النيفروز: «بروتين بيخرج → ألبيومين يقل → ماء يخرج للأنسجة → حجم الدم يقل → ADH وألدوستيرون يزيدوا → كوليسترول يعلى».</div>
+    </div>
+  </article>
+  <article class="q" data-lec="resp">
+    <div class="qhead">
+      <span class="rank">8</span>
+      <span class="band">الأكثر ترجيحًا</span>
+      <span class="chip">Respiratory</span>
+      <span class="chip">pp. 47</span>
+    </div>
+    <p class="qen">Describe the nursing care of a child with acute otitis media.</p>
+    <p class="qar" dir="rtl">اشرح الرعاية التمريضية لطفل مصاب بالتهاب الأذن الوسطى الحاد.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">Apply a hot water bag over the ear with the child lying on the affected side during the attack of pain to reduce discomfort.</span><span class="pta" dir="rtl">كمادة ماء ساخن على الأذن والطفل نايم على الناحية المصابة وقت الألم لتخفيف الانزعاج.</span></li>
+      <li><span class="pt">Put an ice bag over the affected ear between pain attacks to reduce edema.</span><span class="pta" dir="rtl">كمادة تلج على الأذن بين نوبات الألم لتقليل الوذمة.</span></li>
+      <li><span class="pt">For a drained ear, clean the external canal frequently with sterile cotton swabs, dry or soaked in hydrogen peroxide.</span><span class="pta" dir="rtl">لو الأذن بتنزل صديد، تنظيف القناة الخارجية بمسحات قطن معقمة ناشفة أو مبللة بهيدروجين بروكسيد.</span></li>
+      <li><span class="pt">Prevent excoriation of the outer ear by frequent cleansing and application of zinc oxide to the excoriated area.</span><span class="pta" dir="rtl">منع تسلخ الأذن الخارجية بالتنظيف المتكرر ودهان أكسيد الزنك على المنطقة المتسلخة.</span></li>
+      <li><span class="pt">Give special attention to the tympanostomy tube: avoid water entering the middle ear and introducing bacteria.</span><span class="pta" dir="rtl">عناية خاصة بأنبوبة الأذن: منع دخول الماء للأذن الوسطى عشان مايدخلش بكتيريا.</span></li>
+      <li><span class="pt">Educate the family about the care of the child and keep them aware of the potential complications such as conductive hearing loss, and provide emotional support to the child and his family.</span><span class="pta" dir="rtl">تعليم الأسرة رعاية الطفل وتوعيتهم بالمضاعفات زي ضعف السمع التوصيلي، وتقديم دعم نفسي للطفل وأهله.</span></li>
+      <li><span class="pt">Therapeutic management includes an antibiotic (ampicillin or amoxicillin) with an anti-inflammatory, analgesic and antipyretic.</span><span class="pta" dir="rtl">العلاج: مضاد حيوي (أمبيسيلين أو أموكسيسيلين) مع مضاد للالتهاب وخافض حرارة ومسكن.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> الأذن: «سخن وقت الألم، تلج بين النوبات، نظافة جافة، زنك أوكسيد، وممنوع ماء على الأنبوبة».</div>
+    </div>
+  </article>
+  <article class="q" data-lec="resp">
+    <div class="qhead">
+      <span class="rank">9</span>
+      <span class="band">متوقع</span>
+      <span class="chip">Respiratory</span>
+      <span class="chip">pp. 43</span>
+    </div>
+    <p class="qen">Define acute nasopharyngitis and mention its clinical manifestations in the younger and the older child, and its complications.</p>
+    <p class="qar" dir="rtl">عرّف التهاب الأنف والبلعوم الحاد واذكر مظاهره عند الطفل الصغير والكبير ومضاعفاته.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">It is a viral infection of the nose and throat.</span><span class="pta" dir="rtl">عدوى فيروسية في الأنف والحلق.</span></li>
+      <li><span class="pt">In the younger child: fever, sneezing, irritability, vomiting and diarrhea.</span><span class="pta" dir="rtl">عند الطفل الصغير: حرارة وعطس وتهيج وقيء وإسهال.</span></li>
+      <li><span class="pt">In the older child: dryness and irritation of the nose and throat, sneezing and muscular aches.</span><span class="pta" dir="rtl">عند الطفل الكبير: جفاف وتهيج في الأنف والحلق وعطس وآلام عضلية.</span></li>
+      <li><span class="pt">Complications in infants: otitis media and lower respiratory tract infection.</span><span class="pta" dir="rtl">المضاعفات عند الرضع: التهاب الأذن الوسطى وعدوى الجزء السفلي من الجهاز التنفسي.</span></li>
+      <li><span class="pt">In the older child: sinusitis and retro-pharyngeal abscess.</span><span class="pta" dir="rtl">عند الطفل الكبير: التهاب الجيوب الأنفية وخراج خلف البلعوم.</span></li>
+      <li><span class="pt">Complications of group A beta-haemolytic streptococcal infection: rheumatic fever and acute glomerulonephritis.</span><span class="pta" dir="rtl">مضاعفات عدوى السبتوكوكس جروب A: الحمى الروماتيزمية والتهاب الكلية الحاد.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> «الصغير بيستفرغ ويسهل، والكبير بيوجع جسمه» — والمضاعفات: أذن ورئة للصغير، جيوب وخراج للكبير، وقلب وكلى لو ستربتوكوكس.</div>
+    </div>
+  </article>
+  <article class="q" data-lec="resp">
+    <div class="qhead">
+      <span class="rank">10</span>
+      <span class="band">متوقع</span>
+      <span class="chip">Respiratory</span>
+      <span class="chip">pp. 50</span>
+    </div>
+    <p class="qen">Define pneumonia, mention its etiology and classify it.</p>
+    <p class="qar" dir="rtl">عرّف الالتهاب الرئوي واذكر أسبابه وتصنيفاته.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">Pneumonia is inflammation of the pulmonary parenchyma; it is common in childhood and occurs more frequently in infancy and early childhood.</span><span class="pta" dir="rtl">الالتهاب الرئوي التهاب في نسيج الرئة، شائع في الطفولة وأكتر في الرضع والأطفال الصغار.</span></li>
+      <li><span class="pt">Clinically it may occur as a primary disease or as a complication of some other illness.</span><span class="pta" dir="rtl">إكلينيكيًا ممكن يجي كمرض أساسي أو كمضاعفة لمرض تاني.</span></li>
+      <li><span class="pt">According to morphology: lobar pneumonia, in which all or a large segment of one or more lobes is involved, and it is bilateral when both lungs are affected.</span><span class="pta" dir="rtl">حسب الشكل: التهاب فصي بيصيب فص كامل أو جزء كبير من فص أو أكثر، وبيبقى ثنائي لو الرئتين اتأثروا.</span></li>
+      <li><span class="pt">Bronchopneumonia begins in the terminal bronchioles which become clogged with muco-purulent exudate.</span><span class="pta" dir="rtl">الالتهاب الرئوي الشعبي بيبدأ في الشعيبات الطرفية اللي بتتسد بإفرازات مخاطية صديدية.</span></li>
+      <li><span class="pt">Interstitial pneumonia, in which the inflammatory process is confined within the alveolar walls and interlobular tissues.</span><span class="pta" dir="rtl">الالتهاب البيني بيكون الالتهاب محصور في جدران الحويصلات والأنسجة بين الفصوص.</span></li>
+      <li><span class="pt">The most useful classification is based on the etiologic agent: viruses, bacteria, aspiration of a foreign body or substances, and fungi; the pneumococcus organism is the classic cause.</span><span class="pta" dir="rtl">أنفع تصنيف هو حسب المسبب: فيروسات وبكتيريا واستنشاق جسم غريب أو مواد وفطريات، والمكور الرئوي هو المسبب الكلاسيكي.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> تصنيف الرئة: «فصي، شعبي، بيني» + التصنيف الأهم «حسب الميكروب». والسبب الكلاسيكي المكور الرئوي.</div>
+    </div>
+  </article>
+  <article class="q" data-lec="urin">
+    <div class="qhead">
+      <span class="rank">11</span>
+      <span class="band">متوقع</span>
+      <span class="chip">Urinary</span>
+      <span class="chip">pp. 57-58</span>
+    </div>
+    <p class="qen">Mention the incidence, etiology and clinical manifestations of nephrotic syndrome.</p>
+    <p class="qar" dir="rtl">اذكر معدل الحدوث وأسباب ومظاهر المتلازمة الكلائية.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">Incidence: common in the preschool years with an average age of 2 to 7 years, uncommon under one year, and more common in boys than girls with a ratio of 2 to 1.</span><span class="pta" dir="rtl">الحدوث: شائع في سن ما قبل المدرسة بمتوسط 2-7 سنين، نادر تحت سنة، وأكتر في الأولاد بنسبة 2:1.</span></li>
+      <li><span class="pt">The cause is unknown; it may be primary or secondary to chronic nephritis, syphilis, metabolic disease, collagen disease such as SLE, or malignancy such as lymphoma.</span><span class="pta" dir="rtl">السبب غير معروف؛ وممكن يكون أولي أو ثانوي لالتهاب كلية مزمن أو سيفليس أو مرض أيضي أو مرض كولاجين زي SLE أو ورم زي الليمفوما.</span></li>
+      <li><span class="pt">Edema is the main presenting manifestation: it starts as periorbital puffiness and pitting edema of the lower limbs, becomes severe and later generalized.</span><span class="pta" dir="rtl">الوذمة هي العرض الأساسي: بتبدأ انتفاخ حول العين ووذمة ضاغطة في الأطراف السفلية، وبتزيد وتبقى معممة.</span></li>
+      <li><span class="pt">The common sites of fluid collection are the peritoneal cavity (ascites), the thorax (hydrothorax) and the scrotum (hydrocele), with weight gain from the accumulated edema.</span><span class="pta" dir="rtl">أماكن تجمع السوائل: البريتون (استسقاء) والصدر (هيدروثوراكس) وكيس الصفن (هيدروسيل)، مع زيادة وزن من الوذمة.</span></li>
+      <li><span class="pt">Diminished urinary output with the development of edema, pain and respiratory difficulty from ascites and pleural effusion, and vomiting, abdominal distention and diarrhea from edema of the intestinal wall.</span><span class="pta" dir="rtl">قلة البول مع الوذمة، وألم وصعوبة تنفس من الاستسقاء والانصباب البلوري، وقيء وانتفاخ بطن وإسهال من وذمة جدار الأمعاء.</span></li>
+      <li><span class="pt">Blood pressure is normal or slightly decreased, but hypertension is seen with advanced renal insufficiency; there is anorexia and malnutrition, irritability, lassitude and the child is generally afebrile, and in the final stage heart failure, hypertension and haematuria may develop.</span><span class="pta" dir="rtl">الضغط طبيعي أو أقل قليلًا، لكن بيرتفع في القصور الكلوي المتقدم؛ مع فقدان شهية وسوء تغذية وتهيج وخمول والطفل عادةً بدون حرارة، وفي المرحلة الأخيرة ممكن هبوط قلب وضغط عالي ودم في البول.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> النيفروز: «2-7 سنين، أولاد أكتر، وذمة حول العين وبطن وصدر، بول قليل، ضغط طبيعي، وبدون حرارة».</div>
+    </div>
+  </article>
+  <article class="q" data-lec="resp">
+    <div class="qhead">
+      <span class="rank">12</span>
+      <span class="band">متوقع</span>
+      <span class="chip">Respiratory</span>
+      <span class="chip">pp. 45-46</span>
+    </div>
+    <p class="qen">Define otitis media and classify it.</p>
+    <p class="qar" dir="rtl">عرّف التهاب الأذن الوسطى وصنّفه.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">Otitis media is inflammation of the middle ear, and it is the second most common disease of childhood after upper respiratory infection.</span><span class="pta" dir="rtl">التهاب الأذن الوسطى التهاب في الأذن الوسطى، وهو تاني أشهر مرض في الطفولة بعد عدوى الجهاز التنفسي العلوي.</span></li>
+      <li><span class="pt">It is classified on the basis of etiology, duration, symptomatology and physical findings.</span><span class="pta" dir="rtl">بيتصنف حسب السبب والمدة والأعراض والفحص.</span></li>
+      <li><span class="pt">Acute otitis media: rapid onset with otalgia, fever, otorrhea, recent onset of anorexia, irritability, vomiting and diarrhea.</span><span class="pta" dir="rtl">الحاد: بداية سريعة بألم أذن وحرارة وصديد من الأذن وفقدان شهية وتهيج وقيء وإسهال.</span></li>
+      <li><span class="pt">Acute otitis media shows abnormal otoscopic findings of the tympanic membrane: opacity, bulging, erythema and middle ear effusion.</span><span class="pta" dir="rtl">في الحاد منظار الأذن بيورّي تغيرات بالطبلة: عتامة وانتفاخ واحمرار وانصباب بالأذن الوسطى.</span></li>
+      <li><span class="pt">Otitis media with effusion is middle ear effusion of any duration that lacks the signs and symptoms of infection, and it usually follows an episode of acute otitis media.</span><span class="pta" dir="rtl">التهاب الأذن الوسطى بالانصباب: انصباب بدون علامات عدوى وبيكون عادةً بعد نوبة حادة.</span></li>
+      <li><span class="pt">Chronic otitis media is chronic inflammation of the middle ear that persists at least 6 weeks and is associated with otorrhea through a perforated tympanic membrane or an indwelling tympanostomy tube.</span><span class="pta" dir="rtl">المزمن: التهاب مستمر 6 أسابيع على الأقل مع صديد من طبلة مثقوبة أو من أنبوبة الأذن.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> تلات أنواع: «حاد = ألم وحرارة، انصباب = ساكت بدون عدوى، مزمن = 6 أسابيع وصديد».</div>
+    </div>
+  </article>
+  <article class="q" data-lec="resp">
+    <div class="qhead">
+      <span class="rank">13</span>
+      <span class="band">متوقع</span>
+      <span class="chip">Respiratory</span>
+      <span class="chip">pp. 45</span>
+    </div>
+    <p class="qen">Discuss the controversy of tonsillectomy and state when surgery is indicated.</p>
+    <p class="qar" dir="rtl">ناقش الجدل حول استئصال اللوزتين واذكر متى تجرى الجراحة.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">Surgical removal of chronically inflamed tonsils (tonsillectomy) is controversial.</span><span class="pta" dir="rtl">استئصال اللوزتين المزمن الالتهاب موضوع جدلي.</span></li>
+      <li><span class="pt">Generally, the tonsils should not be removed before 3 or 4 years of age.</span><span class="pta" dir="rtl">بصفة عامة مايتشالش قبل 3 أو 4 سنين.</span></li>
+      <li><span class="pt">This is because of the problem of excessive blood loss and the possibility of re-growth or hypertrophy of lymphoid tissue in young children.</span><span class="pta" dir="rtl">بسبب خطر النزيف الشديد واحتمال رجوع نمو النسيج اللمفي في الأطفال الصغار.</span></li>
+      <li><span class="pt">Surgery is considered when the child has around 4 attacks a year for two years or more, and the tonsillitis is recurrent, persistent and troublesome.</span><span class="pta" dir="rtl">الجراحة بتتدرس لو الطفل عنده حوالي 4 نوبات في السنة لمدة سنتين أو أكثر، والالتهاب متكرر ومستمر ومزعج.</span></li>
+      <li><span class="pt">Surgery may also be considered if the tonsils are so large that they cause breathing problems at night.</span><span class="pta" dir="rtl">وممكن كمان لو اللوز كبيرة لدرجة تعمل مشاكل تنفس بالليل.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> «3-4 سنين ممنوع، و4 نوبات في سنتين = فكّر في الجراحة، وكبيرة وبتعمل ضيق نفس بالليل = جراحة».</div>
+    </div>
+  </article>
+  <article class="q" data-lec="urin">
+    <div class="qhead">
+      <span class="rank">14</span>
+      <span class="band">متوقع</span>
+      <span class="chip">Urinary</span>
+      <span class="chip">pp. 55</span>
+    </div>
+    <p class="qen">List the complications and the prognosis of acute post-streptococcal glomerulonephritis.</p>
+    <p class="qar" dir="rtl">اذكر مضاعفات ومآل التهاب الكلية الحاد بعد السبتوكوكس.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">Hypertensive encephalopathy.</span><span class="pta" dir="rtl">اعتلال دماغي بسبب ارتفاع الضغط.</span></li>
+      <li><span class="pt">Heart failure and pulmonary edema.</span><span class="pta" dir="rtl">هبوط القلب ووذمة رئة.</span></li>
+      <li><span class="pt">Acute renal failure.</span><span class="pta" dir="rtl">فشل كلوي حاد.</span></li>
+      <li><span class="pt">Prognosis: complete recovery in more than 95% of cases.</span><span class="pta" dir="rtl">المآل: شفاء كامل في أكثر من 95% من الحالات.</span></li>
+      <li><span class="pt">Frequent glomerulonephritis leads to chronic renal failure.</span><span class="pta" dir="rtl">تكرار التهاب الكلية بيؤدي لفشل كلوي مزمن.</span></li>
+      <li><span class="pt">Death from complications can occur in the acute stage if not properly treated.</span><span class="pta" dir="rtl">الوفاة من المضاعفات ممكن تحصل في المرحلة الحادة لو مفيش علاج سليم.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> المضاعفات: «مخ، قلب، كلى». والمآل: 95% شفاء — والباقي مزمن أو وفاة لو الحالة اتأخرت.</div>
+    </div>
+  </article>
+  <article class="q" data-lec="resp">
+    <div class="qhead">
+      <span class="rank">15</span>
+      <span class="band">متوقع</span>
+      <span class="chip">Respiratory</span>
+      <span class="chip">pp. 51</span>
+    </div>
+    <p class="qen">List the clinical manifestations of pneumonia in a child.</p>
+    <p class="qar" dir="rtl">اذكر المظاهر الإكلينيكية للالتهاب الرئوي عند الطفل.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">Fever, usually quite high.</span><span class="pta" dir="rtl">حرارة عالية غالبًا.</span></li>
+      <li><span class="pt">Cough that is unproductive at first and becomes productive with whitish sputum, and tachypnea.</span><span class="pta" dir="rtl">كحة ناشفة في الأول وبتبقى ببلغم أبيض، مع سرعة في التنفس.</span></li>
+      <li><span class="pt">Breath sounds: rhonchi or fine crackles, dullness on percussion and chest pain.</span><span class="pta" dir="rtl">أصوات التنفس: خراخر أو كراكل ناعم، مع طرق مكتوم وألم في الصدر.</span></li>
+      <li><span class="pt">Retractions, nasal flaring, and pallor to cyanosis depending on severity.</span><span class="pta" dir="rtl">سحب بين الضلوع واتساع فتحتي الأنف، وشحوب لحد الزرقة حسب الشدة.</span></li>
+      <li><span class="pt">Behaviour: irritable, restless, lethargic.</span><span class="pta" dir="rtl">السلوك: تهيج وعدم راحة وخمول.</span></li>
+      <li><span class="pt">Gastrointestinal: anorexia, vomiting, diarrhea and abdominal pain.</span><span class="pta" dir="rtl">الجهاز الهضمي: فقدان شهية وقيء وإسهال وألم بالبطن.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> «حرارة وكحة وبلغم + تنفس سريع وسحب + طفل متضايق + بطن وجعاه» — أربع مجموعات تكفي.</div>
+    </div>
+  </article>
+  <article class="q" data-lec="urin">
+    <div class="qhead">
+      <span class="rank">16</span>
+      <span class="band">متوقع</span>
+      <span class="chip">Urinary</span>
+      <span class="chip">pp. 58-59</span>
+    </div>
+    <p class="qen">List the complications and the lines of treatment of nephrotic syndrome.</p>
+    <p class="qar" dir="rtl">اذكر مضاعفات وخطوط علاج المتلازمة الكلائية.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">Increased susceptibility to infection.</span><span class="pta" dir="rtl">زيادة القابلية للعدوى.</span></li>
+      <li><span class="pt">Arterial or venous thrombosis.</span><span class="pta" dir="rtl">جلطات شريانية أو وريدية.</span></li>
+      <li><span class="pt">The primary goal of treatment is to reduce the excretion of urinary protein and maintain a protein-free urine.</span><span class="pta" dir="rtl">الهدف الأساسي من العلاج تقليل فقد البروتين في البول وخلي البول خالي من البروتين.</span></li>
+      <li><span class="pt">Specific therapy with corticosteroids, whose primary purpose is to decrease proteinuria.</span><span class="pta" dir="rtl">علاج نوعي بالكورتيكوستيرويدات وهدفه الأساسي تقليل البروتين في البول.</span></li>
+      <li><span class="pt">Antimicrobial therapy if an acute infection develops.</span><span class="pta" dir="rtl">مضادات ميكروبات لو حصلت عدوى حادة.</span></li>
+      <li><span class="pt">Efforts to reduce edema by diuretics.</span><span class="pta" dir="rtl">محاولة تقليل الوذمة بمدرات البول.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> «عدوى وجلطات» هي المضاعفات، والعلاج «كورتيزون + مضاد ميكروب + مدر بول» — والهدف: بول بدون بروتين.</div>
+    </div>
+  </article>
+  <article class="q" data-lec="resp">
+    <div class="qhead">
+      <span class="rank">17</span>
+      <span class="band">ممكن</span>
+      <span class="chip">Respiratory</span>
+      <span class="chip">pp. 44-45</span>
+    </div>
+    <p class="qen">Define tonsillitis, mention its causes and the advice and treatment given to the child.</p>
+    <p class="qar" dir="rtl">عرّف التهاب اللوزتين واذكر أسبابه والنصيحة والعلاج المقدم للطفل.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">Tonsillitis is a viral or bacterial infection in the throat that causes inflammation of the tonsils, which are small glands of lymphoid tissue in the pharyngeal cavity.</span><span class="pta" dir="rtl">التهاب اللوزتين عدوى فيروسية أو بكتيرية في الحلق بتعمل التهاب في اللوز، وهي غدد صغيرة من نسيج لمفي في تجويف البلعوم.</span></li>
+      <li><span class="pt">In the first six months of life the tonsils provide a useful defence against infection, and tonsillitis is one of the most common ailments of pre-school children though it can occur at any age.</span><span class="pta" dir="rtl">في أول 6 شهور اللوز بتدي دفاع مفيد ضد العدوى، والالتهاب من أشهر أمراض ما قبل المدرسة وممكن يحصل في أي سن.</span></li>
+      <li><span class="pt">It is caused by a variety of contagious viral and bacterial infections, spread by close contact with other individuals, and occurs more during winter periods.</span><span class="pta" dir="rtl">بيسببه أنواع من العدوى الفيروسية والبكتيرية المعدية، وبيتنقل بالاتصال القريب، وبيزيد في الشتاء.</span></li>
+      <li><span class="pt">The most common bacterium causing tonsillitis is streptococcus.</span><span class="pta" dir="rtl">أشهر بكتيريا بتسببه هي الستربتوكوكس.</span></li>
+      <li><span class="pt">Advice and treatment: encourage bed rest, introduce a soft liquid diet according to the child's preferences, and provide a cool mist atmosphere to keep the mucous membranes moist during periods of mouth breathing.</span><span class="pta" dir="rtl">النصيحة والعلاج: راحة بالسرير، ودايت سائل طري حسب رغبة الطفل، وجو بارد مرطب يحافظ على نضارة الأغشية المخاطية وقت التنفس من الفم.</span></li>
+      <li><span class="pt">Warm saline gargles and paracetamol promote comfort, and if antibiotics are prescribed the parents must be counselled about completing the full course.</span><span class="pta" dir="rtl">غرغرة بمحلول ملح دافئ وباراسيتامول للراحة، ولو فيه مضاد حيوي لازم توعية الأهل بإكمال المدة كاملة.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> اللوز: «فيروس أو بكتيريا، أشهرها ستربتوكوكس، والعلاج راحة + سائل + بخار بارد + غرغرة + باراسيتامول».</div>
+    </div>
+  </article>
+  <article class="q" data-lec="resp">
+    <div class="qhead">
+      <span class="rank">18</span>
+      <span class="band">ممكن</span>
+      <span class="chip">Respiratory</span>
+      <span class="chip">pp. 47-48</span>
+    </div>
+    <p class="qen">Define bronchitis and mention its causes, clinical manifestations and nursing care.</p>
+    <p class="qar" dir="rtl">عرّف التهاب الشعب الهوائية واذكر أسبابه ومظاهره والرعاية التمريضية.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">Bronchitis is inflammation of the large airways (trachea and bronchi), almost invariably associated with an upper respiratory infection; its onset is gradual and it is either primary or secondary.</span><span class="pta" dir="rtl">التهاب الشعب التهاب في مجاري الهوا الكبيرة (القصبة والشعب)، وبيصاحبه دائمًا عدوى بالجزء العلوي، وبدايته تدريجية، وممكن يكون أولي أو ثانوي.</span></li>
+      <li><span class="pt">Primary bronchitis occurs with a common cold when the child is infected with bacteria; secondary bronchitis occurs as a complication of another disease such as diphtheria or measles.</span><span class="pta" dir="rtl">الأولي بيحصل مع نزلة برد مع عدوى بكتيرية، والثانوي كمضاعفة لمرض تاني زي الدفتيريا أو الحصبة.</span></li>
+      <li><span class="pt">It is caused by staphylococci or pneumococci.</span><span class="pta" dir="rtl">بيسببه الستافيلوكوكس أو المكور الرئوي.</span></li>
+      <li><span class="pt">Clinical manifestations: abrupt onset with upper respiratory tract infection, a persistent dry hacking cough that is worse at night and becomes productive in 2 to 3 days, dyspnea, cyanosis, emphysema and fever.</span><span class="pta" dir="rtl">المظاهر: بداية مفاجئة مع عدوى علوية، وكحة ناشفة مستمرة بتزيد بالليل وبتصير ببلغم في 2-3 أيام، مع نهجان وزرقة وانتفاخ رئوي وحرارة.</span></li>
+      <li><span class="pt">Nursing care for dyspnea, cyanosis and emphysema: fresh air and bed rest.</span><span class="pta" dir="rtl">الرعاية للنهجان والزرقة والانتفاخ: هوا نضيف وراحة بالسرير.</span></li>
+      <li><span class="pt">For fever: encourage fluids in small amounts frequently if there is vomiting, and bed rest.</span><span class="pta" dir="rtl">للحرارة: تشجيع السوائل بكميات صغيرة متكررة لو فيه قيء، وراحة بالسرير.</span></li>
+      <li><span class="pt">For cough: keep the room temperature moderate, inhale steam, change position to facilitate drainage of mucus, and reassure the child and his parents especially during postural drainage.</span><span class="pta" dir="rtl">للكحة: درجة حرارة الأوضة معتدلة، واستنشاق بخار، وتغيير الوضع لتصريف البلغم، وطمأنة الطفل وأهله خاصة وقت التصريف الوضعي.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> الشعب: «كحة ناشفة بالليل بتصير بلغم في 2-3 أيام» + علاجها عرضي: هوا وراحة وسوائل وبخار وتغيير وضع.</div>
+    </div>
+  </article>
+  <article class="q" data-lec="resp">
+    <div class="qhead">
+      <span class="rank">19</span>
+      <span class="band">ممكن</span>
+      <span class="chip">Respiratory</span>
+      <span class="chip">pp. 44</span>
+    </div>
+    <p class="qen">Describe the management of a child with pharyngitis.</p>
+    <p class="qar" dir="rtl">اشرح إدارة طفل مصاب بالتهاب البلعوم.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">An antibiotic is needed only if the causative organism is bacterial, and no special treatment is needed if it is caused by a virus.</span><span class="pta" dir="rtl">المضاد الحيوي بس لو السبب بكتيريا، ولو فيروس مفيش علاج خاص.</span></li>
+      <li><span class="pt">Rest as much as possible, and do not smoke around the child.</span><span class="pta" dir="rtl">راحة قدر الإمكان، وممنوع التدخين حول الطفل.</span></li>
+      <li><span class="pt">Introduce soft foods or warm soups, and give the child 6 to 8 glasses of liquids such as water and fruit juices each day.</span><span class="pta" dir="rtl">أكل طري أو شوربة دافية، ومن 6 لـ8 أكواب سوائل يوميًا زي الماء والعصير.</span></li>
+      <li><span class="pt">Humidify the child's room.</span><span class="pta" dir="rtl">ترطيب أوضة الطفل.</span></li>
+      <li><span class="pt">If the child is 8 years or older, have him gargle with a mixture of one teaspoon of salt in one cup of warm water.</span><span class="pta" dir="rtl">لو الطفل 8 سنين أو أكبر يغرغر بملعقة صغيرة ملح في كوب ماء دافئ.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> البلعوم: «مضاد حيوي للبكتيريا بس + راحة + سوائل 6-8 + ترطيب + غرغرة من 8 سنين».</div>
+    </div>
+  </article>
+  <article class="q" data-lec="resp">
+    <div class="qhead">
+      <span class="rank">20</span>
+      <span class="band">ممكن</span>
+      <span class="chip">Respiratory</span>
+      <span class="chip">pp. 46</span>
+    </div>
+    <p class="qen">Mention the predisposing factors for the development of otitis media in children.</p>
+    <p class="qar" dir="rtl">اذكر العوامل المهيئة لالتهاب الأذن الوسطى عند الأطفال.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">Developmental alterations of the Eustachian tube: it is short, wide and straight in children.</span><span class="pta" dir="rtl">تغيرات في قناة استاكيوس: قصيرة وواسعة ومستقيمة عند الأطفال.</span></li>
+      <li><span class="pt">An immature immune system.</span><span class="pta" dir="rtl">جهاز مناعي غير ناضج.</span></li>
+      <li><span class="pt">Frequent infections of the upper respiratory mucosa.</span><span class="pta" dir="rtl">عدوى متكررة في الغشاء المخاطي للجهاز التنفسي العلوي.</span></li>
+      <li><span class="pt">The usual lying-down position of infants favours pooling of fluids such as formula in the middle ear region.</span><span class="pta" dir="rtl">وضع الرضيع المستلقي بيخلي السوائل زي اللبن تتجمع، وده بيسهّل العدوى.</span></li>
+      <li><span class="pt">These factors together make acute otitis media much more common in infants and young children.</span><span class="pta" dir="rtl">العوامل دي مجتمعة بتخلي الالتهاب الحاد أشهر بكتير في الرضع والأطفال الصغار.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> «قناة قصيرة واسعة مستقيمة + مناعة صغيرة + عدوى علوية متكررة + رضيع نايم على ظهره» = أذن وسطى ملتهبة.</div>
+    </div>
+  </article>
+  <article class="q" data-lec="resp">
+    <div class="qhead">
+      <span class="rank">21</span>
+      <span class="band">ممكن</span>
+      <span class="chip">Respiratory</span>
+      <span class="chip">pp. 42</span>
+    </div>
+    <p class="qen">List the factors affecting the type and severity of acute respiratory infection in children.</p>
+    <p class="qar" dir="rtl">اذكر العوامل المؤثرة في نوع وشدة عدوى الجهاز التنفسي الحادة عند الأطفال.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">Age of the child: preschool and school-age children are more often exposed, and after 6 months of age infants have less resistance to infection.</span><span class="pta" dir="rtl">سن الطفل: أطفال ما قبل المدرسة والمدرسة أكتر تعرضًا، وبعد 6 شهور مقاومة الرضيع بتقل.</span></li>
+      <li><span class="pt">Frequency of exposure: the more frequent the exposure to pathogens, as in daycare or school, the greater the likelihood of a significant clinical infection.</span><span class="pta" dir="rtl">معدل التعرض: كل ما التعرض أكتر (حضانة أو مدرسة) احتمال العدوى الواضحة بيزيد.</span></li>
+      <li><span class="pt">Size of the airway: the smaller the airway in young children, the greater the worsening of the condition from narrowing due to edema and inflammation.</span><span class="pta" dir="rtl">حجم مجرى الهوا: كل ما أصغر عند الصغار، التورم والالتهاب بيعملوا ضيق أشد.</span></li>
+      <li><span class="pt">Ability to resist the invading organism: school-age children have a more mature immune system than infants and young children.</span><span class="pta" dir="rtl">القدرة على مقاومة الميكروب: أطفال المدرسة مناعتهم أنضج من الرضع والصغار.</span></li>
+      <li><span class="pt">Presence of other conditions such as malnutrition, congenital heart disease, anaemia or immune deficiency, which decrease normal resistance to infection.</span><span class="pta" dir="rtl">وجود أمراض تانية زي سوء التغذية وعيوب القلب الخلقية والأنيميا ونقص المناعة، ودي بتقلل المقاومة.</span></li>
+      <li><span class="pt">Presence of respiratory disorders such as allergy, which worsens the clinical condition.</span><span class="pta" dir="rtl">وجود أمراض تنفسية زي الحساسية، ودي بتزود سوء الحالة.</span></li>
+      <li><span class="pt">Season: epidemic appearance of respiratory pathogens occurs in the winter and spring months.</span><span class="pta" dir="rtl">الموسم: الأوبئة التنفسية بتحصل في الشتاء والربيع.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> سبعة عوامل: «سن، تعرض، حجم مجرى، مناعة، أمراض تانية، حساسية، موسم» — اربطهم في جملة واحدة.</div>
+    </div>
+  </article>
+  <article class="q" data-lec="resp">
+    <div class="qhead">
+      <span class="rank">22</span>
+      <span class="band">ممكن</span>
+      <span class="chip">Respiratory</span>
+      <span class="chip">pp. 51-53</span>
+    </div>
+    <p class="qen">Mention the preventive measures and the treatment of pneumonia in children.</p>
+    <p class="qar" dir="rtl">اذكر الإجراءات الوقائية وعلاج الالتهاب الرئوي عند الأطفال.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">Prevention: isolate the child to prevent spread of the infection.</span><span class="pta" dir="rtl">الوقاية: عزل الطفل لمنع انتشار العدوى.</span></li>
+      <li><span class="pt">Careful hand washing, and children with respiratory infection should not share drinking cups, wash clothes or towels.</span><span class="pta" dir="rtl">غسل الإيدين بعناية، وعدم مشاركة أكواب الشرب أو فوط الغسيل أو المناشف بين الأطفال.</span></li>
+      <li><span class="pt">Treatment includes antibiotics and sulfonamide.</span><span class="pta" dir="rtl">العلاج بيشمل مضادات حيوية وسلفوناميد.</span></li>
+      <li><span class="pt">Intravenous fluids if vomiting persists, and an enema may be needed if distention occurs.</span><span class="pta" dir="rtl">محاليل وريدية لو القيء مستمر، وممكن حقنة شرجية لو حصل انتفاخ بالبطن.</span></li>
+      <li><span class="pt">An oxygen tent may be needed in severe cases.</span><span class="pta" dir="rtl">خيمة أكسجين في الحالات الشديدة.</span></li>
+      <li><span class="pt">Supportive care: physical and psychological rest with reassurance of the child and his parents, encouragement of fluids, and frequent change of position since the child usually likes to sleep on the affected side.</span><span class="pta" dir="rtl">رعاية داعمة: راحة جسدية ونفسية مع طمأنة الطفل وأهله، وتشجيع السوائل، وتغيير الوضع كتير لأن الطفل بيحب ينام على الناحية المصابة.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> «اعزل + اغسل إيدين + ممنوع مشاركة الكوب والفوطة» للوقاية، والعلاج «مضاد حيوي + سوائل + أكسجين + راحة».</div>
+    </div>
+  </article>
+  <article class="q" data-lec="urin">
+    <div class="qhead">
+      <span class="rank">23</span>
+      <span class="band">ممكن</span>
+      <span class="chip">Urinary</span>
+      <span class="chip">pp. 54-59</span>
+    </div>
+    <p class="qen">Compare between acute glomerulonephritis and nephrotic syndrome.</p>
+    <p class="qar" dir="rtl">قارن بين التهاب الكلية الحاد والمتلازمة الكلائية.</p>
+    <button class="toggle" type="button">Show model answer</button>
+    <div class="ans hidden">
+      <ol class="pts">
+      <li><span class="pt">Cause: glomerulonephritis follows a group A streptococcal infection of the pharynx or skin, while the cause of nephrotic syndrome is unknown though it may be secondary to chronic nephritis, SLE or lymphoma.</span><span class="pta" dir="rtl">السبب: التهاب الكلية بيجي بعد عدوى ستربتوكوكس في الحلق أو الجلد، أما النيفروز فسببه غير معروف وممكن ثانوي لالتهاب كلية مزمن أو SLE أو ليمفوما.</span></li>
+      <li><span class="pt">Age: glomerulonephritis is usual at 5 to 10 years, while nephrotic syndrome is common in preschool years with an average age of 2 to 7 years.</span><span class="pta" dir="rtl">السن: التهاب الكلية غالبًا 5-10 سنين، والنيفروز في سن ما قبل المدرسة بمتوسط 2-7 سنين.</span></li>
+      <li><span class="pt">Urine: glomerulonephritis gives dark smoky brown urine with red cells and albumin and a decreased volume, while nephrotic syndrome gives massive protein loss with a diminished output but no gross haematuria.</span><span class="pta" dir="rtl">البول: في التهاب الكلية غامق بلون الشاي وفيه كرات دم وألبيومين وكميته قليلة، وفي النيفروز فقد بروتين ضخم وكمية بول قليلة لكن بدون دم واضح.</span></li>
+      <li><span class="pt">Edema: in glomerulonephritis it is mild periorbital and facial and rarely severe, while in nephrotic syndrome it is the main manifestation, starts periorbital and becomes severe and generalized with ascites and hydrothorax.</span><span class="pta" dir="rtl">الوذمة: في التهاب الكلية خفيفة حول العين والوش ونادرًا شديدة، وفي النيفروز هي العرض الأساسي وبتزيد وتعمم مع استسقاء وهيدروثوراكس.</span></li>
+      <li><span class="pt">Blood pressure: hypertension is characteristic of glomerulonephritis, while it is normal or slightly decreased in nephrotic syndrome except with advanced renal insufficiency.</span><span class="pta" dir="rtl">الضغط: مرتفع في التهاب الكلية، وطبيعي أو أقل قليلًا في النيفروز إلا مع قصور كلوي متقدم.</span></li>
+      <li><span class="pt">Blood chemistry: nephrotic syndrome shows hypoalbuminaemia and hyperlipidaemia, which are not features of acute glomerulonephritis.</span><span class="pta" dir="rtl">كيمياء الدم: النيفروز فيه نقص ألبيومين وزيادة كوليسترول، ودي مش من سمات التهاب الكلية الحاد.</span></li>
+      <li><span class="pt">Treatment and prognosis: glomerulonephritis needs supportive treatment with bed rest and recovers completely in more than 95%, while nephrotic syndrome is treated mainly with corticosteroids to reduce proteinuria and is prone to relapse and infection.</span><span class="pta" dir="rtl">العلاج والمآل: التهاب الكلية علاجه داعم وراحة وشفاء كامل في أكثر من 95%، والنيفروز علاجه الأساسي كورتيزون لتقليل البروتين ومعرض للانتكاس والعدوى.</span></li>
+      </ol>
+      <div class="trick"><b>حيلة الحفظ:</b> قارن على 5 محاور: «سبب، سن، بول، وذمة، ضغط» — AGN = دم وضغط، والنيفروز = بروتين ووذمة شديدة وضغط طبيعي.</div>
+    </div>
+  </article>
+  <footer style="margin-top:34px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;text-align:center">
+    <b style="color:var(--ink);font-weight:700">Amour</b> &middot; Pediatric Theory Nursing &middot; <span id="cnt">23</span> essay questions<br>
+    Made by Amour for the Pediatric Theory Nursing exam.
+  </footer>
+</div>
+<script>
+document.querySelectorAll('.q').forEach(function(q){
+  var b=q.querySelector('.toggle'), a=q.querySelector('.ans');
+  b.onclick=function(){ var open=a.classList.toggle('hidden'); b.textContent = open ? 'Show model answer' : 'Hide model answer'; };
+});
+document.getElementById('showAll').onclick=function(){
+  document.querySelectorAll('.q').forEach(function(q){ if(q.style.display==='none') return; q.querySelector('.ans').classList.remove('hidden'); q.querySelector('.toggle').textContent='Hide model answer'; });
+};
+document.getElementById('hideAll').onclick=function(){
+  document.querySelectorAll('.q').forEach(function(q){ q.querySelector('.ans').classList.add('hidden'); q.querySelector('.toggle').textContent='Show model answer'; });
+};
+document.querySelectorAll('.fbtn[data-filter]').forEach(function(f){
+  f.onclick=function(){
+    var want=f.dataset.filter;
+    document.querySelectorAll('.fbtn[data-filter]').forEach(function(x){ x.setAttribute('aria-pressed', x===f ? 'true':'false'); });
+    var n=0;
+    document.querySelectorAll('.q').forEach(function(q){
+      var show = (want==='all' || q.dataset.lec===want);
+      q.style.display = show ? '' : 'none'; if(show) n++;
+    });
+    document.getElementById('cnt').textContent=n;
+  };
+});
+var t=document.getElementById('btnTheme');
+t.onclick=function(){
+  var d=document.documentElement.getAttribute('data-theme')==='dark';
+  document.documentElement.setAttribute('data-theme', d?'light':'dark');
+  t.setAttribute('aria-pressed', d?'false':'true'); t.textContent = d?'☾':'☀';
+};
+</script>
+</body>
+</html>
