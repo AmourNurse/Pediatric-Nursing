@@ -12,12 +12,12 @@
    "num": 1,
    "q": "The neonatal period is defined as:",
    "opts": [
-    "Birth up to 12 weeks postnatal",
     "Birth up to 4 weeks postnatal",
+    "Birth up to 12 weeks postnatal",
     "The first 10 days after birth",
     "The first 6 months of life"
    ],
-   "ans": "B",
+   "ans": "A",
    "why": "الفترة الوليدية هي الفترة الحرجة من الولادة لحد 4 أسابيع بعد الولادة، وفيها المولود بيتكيّف من الحياة داخل الرحم للحياة بره.",
    "wrong": "«لحد 12 أسبوع» — ده 3 شهور، والفترة الوليدية 4 أسابيع بس.",
    "ar": "تُعرَّف الفترة الوليدية بأنها:"
@@ -30,11 +30,11 @@
    "q": "The main purpose of the Apgar score is to:",
    "opts": [
     "Measure the newborn's feeding ability and swallowing in the first hours of life",
-    "Determine the newborn's gestational age",
+    "Assess the newborn's immediate adjustment to extra-uterine life",
     "Detect congenital anomalies of the newborn",
-    "Assess the newborn's immediate adjustment to extra-uterine life"
+    "Determine the newborn's gestational age"
    ],
-   "ans": "D",
+   "ans": "B",
    "why": "الـ Apgar بيتعمل عشان نقيّم تكيّف المولود الفوري مع الحياة خارج الرحم، وبناءً عليه نحدد لو محتاج دعم إضافي.",
    "wrong": "«تحديد عمر الحمل» — ده بيتحدد بمقاييس تانية زي Ballard، مش بالـ Apgar.",
    "ar": "الغرض الأساسي من مقياس أبجار هو:"
@@ -46,12 +46,12 @@
    "num": 3,
    "q": "Which five items are scored in the Apgar score?",
    "opts": [
-    "Heart rate, cry and breathing, color, movement and tone, grimace",
-    "Weight, length, head circumference, chest circumference and temperature",
     "Pulse, blood pressure, respiration, reflexes, urine output",
+    "Weight, length, head circumference, chest circumference and temperature",
+    "Heart rate, cry and breathing, color, movement and tone, grimace",
     "Gestational age, birth weight, feeding, crying, sleep"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "عناصر أبجار الخمسة: ضربات القلب، البكاء والتنفس، اللون، الحركة والتوتر العضلي، والـ grimace (استجابة المنعكس).",
    "wrong": "«الوزن والطول والمحيطات» — دي قياسات النمو، مش عناصر أبجار.",
    "ar": "ما هي العناصر الخمسة التي يُقيّمها مقياس أبجار؟"
@@ -65,10 +65,10 @@
    "opts": [
     "0 points",
     "1 point",
-    "2 points",
-    "3 points"
+    "3 points",
+    "2 points"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "في بند ضربات القلب: أكتر من 100 نبضة وقوية = درجتين، أقل من 100 أو ضعيفة = درجة، ومفيش نبض = صفر.",
    "wrong": "«درجة واحدة» — دي للحالة الأضعف (أقل من 100 أو ضعيفة). النبض القوي فوق 100 درجتين.",
    "ar": "مولود نبضه أكثر من 100 نبضة في الدقيقة وقوي يحصل على:"
@@ -80,12 +80,12 @@
    "num": 5,
    "q": "Pink body with blue extremities in the Apgar color item is scored as:",
    "opts": [
-    "It is not scored in Apgar",
+    "1 point",
     "2 points",
     "0 points",
-    "1 point"
+    "It is not scored in Apgar"
    ],
-   "ans": "D",
+   "ans": "A",
    "why": "اللون: جسم ووش وردي = درجتين، جسم وردي والأطراف زرقاء = درجة واحدة، وجسم شاحب أو أزرق = صفر. والزرقة في الأطراف (acrocyanosis) طبيعية في المولود.",
    "wrong": "«درجتين» — الدرجتين للوردي الكامل في الوش والجسم. الأطراف الزرقاء بتنزّل الدرجة لواحدة.",
    "ar": "جسم وردي مع أطراف زرقاء في بند اللون بأبجار يأخذ:"
@@ -97,12 +97,12 @@
    "num": 6,
    "q": "Which finding describes the normal posture of the newborn?",
    "opts": [
-    "Marked flexion of the head and extremities toward the chest and abdomen",
     "Complete extension of all limbs with the arms held away from the trunk",
+    "Marked flexion of the head and extremities toward the chest and abdomen",
     "Asymmetrical posture with one arm extended",
     "Flaccid posture with no resistance"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "الوضع الطبيعي للمولود هو ثني واضح (flexion) للرأس والأطراف ناحية الصدر والبطن.",
    "wrong": "«وضع رخو بدون مقاومة» — الرخاوة (flaccidity) علامة غير طبيعية وبتحسب صفر في أبجار بند التوتر.",
    "ar": "أي وصف يمثل الوضع الطبيعي للمولود؟"
@@ -132,11 +132,11 @@
    "q": "Vernix caseosa is best described as:",
    "opts": [
     "A bluish discoloration over the lower back and buttocks seen at birth",
-    "A soft yellowish cream layer covering the newborn's skin",
+    "Fine downy hair over the shoulders and back",
     "Peeling of the skin over bony prominences",
-    "Fine downy hair over the shoulders and back"
+    "A soft yellowish cream layer covering the newborn's skin"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "الفرنكس كيسيوزا طبقة كريمية صفراء ناعمة بتغطي جلد المولود، أو بتتركز في ثنيات الجسم وبين الشفرين.",
    "wrong": "«شعر ناعم زغبي على الكتف والظهر» — ده اللانوجو (lanugo)، مش الفرنكس.",
    "ar": "الوصف الأدق للفرنكس كيسيوزا (vernix caseosa) هو:"
@@ -166,11 +166,11 @@
    "q": "Mongolian spots in the newborn:",
    "opts": [
     "Are caused by birth trauma",
-    "Are bruises that require investigation",
     "Are bluish marks on the lower back and buttocks that disappear during preschool years",
+    "Are bruises that require investigation",
     "Persist unchanged throughout adult life and require cosmetic treatment"
    ],
-   "ans": "C",
+   "ans": "B",
    "why": "البقع المنغولية لونها أزرق على أسفل الظهر والأرداف، وبتختفي خلال سنوات ما قبل المدرسة من غير أي علاج.",
    "wrong": "«كدمات محتاجة فحص» — مش كدمات ولا trauma؛ هي تغير لوني طبيعي وبيختفي لوحده.",
    "ar": "البقع المنغولية عند المولود:"
@@ -184,10 +184,10 @@
    "opts": [
     "Only in premature infants",
     "On the first day of life over the abdomen and chest wall",
-    "Only after the first year",
-    "Within 2 to 4 weeks of life over bony prominences"
+    "Within 2 to 4 weeks of life over bony prominences",
+    "Only after the first year"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "تقشّر الجلد (desquamation) بيظهر خلال 2–4 أسابيع من العمر فوق النتوءات العظمية، بسبب الضغط وفرش السرير.",
    "wrong": "«أول يوم على البطن» — التوقيت والمكان غلط؛ التوقيت 2–4 أسابيع والمكان النتوءات العظمية.",
    "ar": "تقشُّر جلد المولود (desquamation) يظهر عادةً:"
@@ -200,11 +200,11 @@
    "q": "Physiological jaundice of the newborn appears on the third day and disappears:",
    "opts": [
     "Within 24 hours",
-    "Between the 7th and 10th day",
+    "By the third week",
     "By the end of the first month",
-    "By the third week"
+    "Between the 7th and 10th day"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "الصفراء الفسيولوجية بتظهر في اليوم الثالث وبتروح من غير علاج بين اليوم السابع والعاشر.",
    "wrong": "«خلال 24 ساعة» — الصفراء اللي بتظهر في أول 24 ساعة مش فسيولوجية، ودي علامة محتاجة تقييم فوري.",
    "ar": "الصفراء الفسيولوجية للمولود تظهر في اليوم الثالث وتختفي:"
@@ -216,12 +216,12 @@
    "num": 13,
    "q": "Milia in the newborn are caused by:",
    "opts": [
-    "Maternal hormone withdrawal",
-    "Rupture of blood vessels under the scalp during a prolonged or difficult delivery",
     "Accumulation of secretions from sweat and sebaceous glands that have not drained normally",
+    "Rupture of blood vessels under the scalp during a prolonged or difficult delivery",
+    "Maternal hormone withdrawal",
     "Exposure to cold stress"
    ],
-   "ans": "C",
+   "ans": "A",
    "why": "الميلية نقط بيضاء/صفراء صغيرة على الأنف والجبهة والذقن، سببها تجمع إفرازات الغدد العرقية والدهنية اللي لسه ما صرّفتش، وبتختفي في 1–2 أسبوع بدون عصر.",
    "wrong": "«سحب هرمونات الأم» — ده سبب إفرازات المهبل والنزيف الكاذب، مش الميلية.",
    "ar": "تحدث حبوب الميلية (milia) عند المولود بسبب:"
@@ -252,10 +252,10 @@
    "opts": [
     "Cephalohematoma over the presenting part of the skull",
     "Dehydration",
-    "Normal crying only",
-    "Increased intracranial pressure"
+    "Increased intracranial pressure",
+    "Normal crying only"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "اليافوخ لازم يكون مسطح وطري وثابت، وبيبرز مع البكاء أو مع زيادة الضغط داخل الجمجمة (ICP).",
    "wrong": "«الجفاف» — الجفاف بيخلي اليافوخ غاير (sunken) مش بارز.",
    "ar": "بروز اليافوخ الأمامي عند المولود قد يدل على:"
@@ -267,12 +267,12 @@
    "num": 16,
    "q": "Caput succedaneum is characterized by:",
    "opts": [
-    "Poorly defined margins that cross suture lines",
+    "A subperiosteal collection of blood",
     "Sharp margins that never cross suture lines",
     "Absence at birth with growth on the second day",
-    "A subperiosteal collection of blood"
+    "Poorly defined margins that cross suture lines"
    ],
-   "ans": "A",
+   "ans": "D",
    "why": "الكابوت سوكيدانيوم تورم وذمي على الجزء المقدم من فروة الرأس بسبب الضغط على عنق الرحم، وحوافه مش واضحة لأنه بيعبر خطوط الدرز (suture lines)، وبيتحلل في أول أيام.",
    "wrong": "«حواف واضحة لا تعبر خطوط الدرز» — ده وصف الـ cephalohematoma.",
    "ar": "يتميز الكابوت سوكيدانيوم (caput succedaneum) بـ:"
@@ -284,12 +284,12 @@
    "num": 17,
    "q": "Cephalohematoma differs from caput succedaneum because it:",
    "opts": [
-    "Crosses suture lines freely and resolves within a few days without any treatment",
     "Is limited by suture lines and increases in size on the 2nd or 3rd day",
+    "Crosses suture lines freely and resolves within a few days without any treatment",
     "Is present and maximal at birth",
     "Needs immediate surgical drainage"
    ],
-   "ans": "B",
+   "ans": "A",
    "why": "الـ cephalohematoma تجمع دموي تحت السمحاق محدود بخطوط الدرز (عمره ما بيعبرها)، وحجمه بيكون قليل أو غايب عند الولادة ويزيد في اليوم التاني أو التالت، وبيتمتص في 2 أسبوع لـ 3 شهور.",
    "wrong": "«يعبر خطوط الدرز ويتحلل في أيام» — ده الكابوت سوكيدانيوم.",
    "ar": "يختلف الـ cephalohematoma عن الكابوت سوكيدانيوم في أنه:"
@@ -301,12 +301,12 @@
    "num": 18,
    "q": "Absence of tears in early neonatal life is:",
    "opts": [
-    "Normal",
     "A sign of dehydration",
+    "Normal",
     "A sign of lacrimal duct obstruction",
     "A sign of sepsis"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "غياب الدموع طبيعي في أول أيام الحياة، والحدقتين بتتفاعل مع النور، ولون العين رمادي والحقيقي بيتحدد من 3 لـ 6 شهور.",
    "wrong": "«انسداد القناة الدمعية» — الانسداد بيعمل دمع مستمر مش غياب دموع.",
    "ar": "غياب الدموع في أول أيام الحياة:"
@@ -320,10 +320,10 @@
    "opts": [
     "Level with the tip of the nose when the head is held in the upright position",
     "Below a line through the outer canthi",
-    "At the level of the eyebrows",
-    "Above a horizontal line passing through the inner canthi of the eyes"
+    "Above a horizontal line passing through the inner canthi of the eyes",
+    "At the level of the eyebrows"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "بنرسم خط أفقي من المدمع الداخلي للعينين، وقمة الأذن لازم تكون فوق الخط ده. الأذن المنخفضة علامة مش طبيعية.",
    "wrong": "«تحت خط المدمع الخارجي» — المرجع هو المدمع الداخلي، والمفروض فوق الخط مش تحته.",
    "ar": "عند تقييم وضع أذن المولود، يجب أن تكون قمة الأذن:"
@@ -337,10 +337,10 @@
    "opts": [
     "Checking the gag reflex",
     "Auscultating the chest",
-    "Observing condensation on a metal stethoscope surface",
-    "Measuring oxygen saturation only, without inspecting the nose"
+    "Measuring oxygen saturation only, without inspecting the nose",
+    "Observing condensation on a metal stethoscope surface"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "بنأكد انفتاح الأنف بملاحظة تكوّن بخار/تكثّف على سطح السماعة المعدنية، والإفرازات البيضاء الرقيقة طبيعية.",
    "wrong": "«سماع الصدر» — ده بيقيّم التنفس عموماً، مش انفتاح فتحات الأنف.",
    "ar": "يُتأكد من انفتاح أنف المولود عن طريق:"
@@ -370,11 +370,11 @@
    "q": "The umbilical cord of the normal newborn contains:",
    "opts": [
     "One artery and one vein",
-    "One artery and two veins",
+    "Two arteries and one vein",
     "Two arteries and two veins",
-    "Two arteries and one vein"
+    "One artery and two veins"
    ],
-   "ans": "D",
+   "ans": "B",
    "why": "الحبل السري طبيعي فيه شريانين ووريد واحد، ولونه أبيض مائل للأزرق.",
    "wrong": "«شريان واحد ووريدين» — ده العكس؛ في الحبل السري شريانين ووريد واحد.",
    "ar": "يحتوي الحبل السري للمولود الطبيعي على:"
@@ -387,11 +387,11 @@
    "q": "The stomach capacity of the newborn at birth is approximately:",
    "opts": [
     "100 to 150 ml",
-    "30 to 60 ml",
     "5 to 10 ml",
+    "30 to 60 ml",
     "200 ml"
    ],
-   "ans": "B",
+   "ans": "C",
    "why": "سعة معدة المولود عند الولادة حوالي 30–60 مل وبتزيد بسرعة، وده اللي بيفسر كمية الرضعة الصغيرة وتكرارها.",
    "wrong": "«100–150 مل» — دي أكبر من سعة معدة مولود، وبتناسب عمر أكبر.",
    "ar": "سعة معدة المولود عند الولادة حوالي:"
@@ -405,10 +405,10 @@
    "opts": [
     "Breast-milk stools",
     "Transitional stools",
-    "Meconium",
-    "Melena"
+    "Melena",
+    "Meconium"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "أول براز بعد الولادة ولمدة 3–4 أيام اسمه العقي (meconium)، والحركة الدودية بتعمل من 1 لـ 6 مرات تبرز يوميًا.",
    "wrong": "«براز انتقالي» — ده مرحلة لاحقة بعد العقي.",
    "ar": "أول براز للمولود في أول 3–4 أيام يُسمى:"
@@ -420,12 +420,12 @@
    "num": 25,
    "q": "The most accurate method to assess the newborn's pulse is:",
    "opts": [
-    "Carotid pulse",
+    "Apical pulse at the 4th to 5th intercostal space",
     "Radial pulse counted for one full minute with two fingers",
     "Femoral pulse by palpation only",
-    "Apical pulse at the 4th to 5th intercostal space"
+    "Carotid pulse"
    ],
-   "ans": "D",
+   "ans": "A",
    "why": "النبض القمي (apical) هو الأدق، وبيتسمع عند الرغامى الرابعة أو الخامسة بين الضلوع جوار الحد الأيسر للقص، ومعدل النبض 120–140.",
    "wrong": "«النبض الكعبري لمدة دقيقة» — مش الأدق في المولود؛ القمي هو المعتمد.",
    "ar": "أدق طريقة لتقييم نبض المولود هي:"
@@ -438,11 +438,11 @@
    "q": "The average blood pressure of a healthy term newborn at birth is about:",
    "opts": [
     "100/70 mmHg",
-    "90/60 mmHg",
     "72/42 mmHg",
+    "90/60 mmHg",
     "60/30 mmHg"
    ],
-   "ans": "C",
+   "ans": "B",
    "why": "متوسط ضغط الدم للمولود المكتمل السليم عند الولادة حوالي 72/42 مم زئبق.",
    "wrong": "«90/60» — أعلى من متوسط المولود، وأقرب لعمر أكبر.",
    "ar": "متوسط ضغط الدم لمولود مكتمل سليم عند الولادة حوالي:"
@@ -454,12 +454,12 @@
    "num": 27,
    "q": "Which statement about the newborn's respirations is correct?",
    "opts": [
-    "Rate 30 to 60 per minute, irregular, best observed by abdominal movement",
-    "Rate about 20 per minute, regular, best observed by watching the chest movement",
     "Rate 60 to 80 per minute, always regular",
+    "Rate about 20 per minute, regular, best observed by watching the chest movement",
+    "Rate 30 to 60 per minute, irregular, best observed by abdominal movement",
     "Cough reflex is fully present at birth"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "تنفس المولود 30–60 في الدقيقة وغير منتظم في المعدل والعمق والإيقاع، وأسهل ملاحظة بحركة البطن. منعكس الكحة غايب عند الولادة وبيظهر في أول يوم أو يومين.",
    "wrong": "«منعكس الكحة موجود كامل عند الولادة» — غلط، هو غايب عند الولادة وبيظهر خلال 1–2 يوم.",
    "ar": "أي عبارة صحيحة عن تنفس المولود؟"
@@ -472,11 +472,11 @@
    "q": "Vaginal discharge with a blood-tinged appearance in a female newborn is:",
    "opts": [
     "A sign of vaginal infection",
-    "Pseudo-menstruation due to decline of maternal hormones",
+    "A sign of sexual abuse until another cause is proven otherwise",
     "A sign of bleeding disorder",
-    "A sign of sexual abuse until another cause is proven otherwise"
+    "Pseudo-menstruation due to decline of maternal hormones"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "مع نقص هرمونات الأم، ممكن ينزل إفراز شفاف أو أبيض في آخر الأسبوع الأول، وأحيانًا وردي أو مدمم وده اسمه طمث كاذب (pseudo-menstruation)، وما بيستمرش أكتر من 2–3 أيام.",
    "wrong": "«علامة اضطراب نزف» — النزيف البسيط هنا فسيولوجي بسبب سحب هرمونات الأم، ومحدود بـ 2–3 أيام.",
    "ar": "الإفرازات المهبلية المدممة قليلًا عند المولودة الأنثى:"
@@ -488,12 +488,12 @@
    "num": 29,
    "q": "Swollen breasts in the newborn appear on the third day and:",
    "opts": [
-    "Should be expressed regularly to relieve pressure and prevent engorgement",
-    "Require immediate antibiotic therapy",
     "Last 2 to 3 weeks and disappear without treatment; never express them",
+    "Require immediate antibiotic therapy",
+    "Should be expressed regularly to relieve pressure and prevent engorgement",
     "Last until adolescence"
    ],
-   "ans": "C",
+   "ans": "A",
    "why": "تورم الثديين بيظهر في اليوم الثالث للجنسين، وبيستمر 2–3 أسابيع ويختفي بدون علاج، وممنوع عصر الثدي عشان ما نعملش عدوى أو تلف للنسيج.",
    "wrong": "«يُعصر لتخفيف الضغط» — العصر ممنوع تمامًا، وبيعرّض المولود لعدوى وتلف.",
    "ar": "تورم الثديين عند المولود يظهر في اليوم الثالث و:"
@@ -505,145 +505,35 @@
    "num": 30,
    "q": "The correct order of immediate care of the newborn after delivery begins with:",
    "opts": [
-    "Clear the airway by suctioning the mouth and nose",
     "Administer vitamin K intramuscularly to prevent hemorrhagic disease",
+    "Clear the airway by suctioning the mouth and nose",
     "Apply identification bands",
     "Maintain body temperature"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "أول خطوة هي تأمين مجرى الهواء بشفط الفم ثم الأنف، وبعدها تشجيع التنفس المنتظم، ثم الحفاظ على الحرارة، ثم فيتامين ك لمنع النزف، ثم أشرطة التعريف.",
    "wrong": "«إعطاء فيتامين ك» — ده الخطوة الرابعة بعد الهوا والتنفس والحرارة.",
    "ar": "الترتيب الصحيح للرعاية الفورية للمولود بعد الولادة يبدأ بـ:"
   },
   {
-   "id": "lec3-tf1",
-   "k": "tf",
-   "lec": "lec3",
-   "num": 1,
-   "q": "A grimace in response to stimulation scores 2 points in the Apgar score.",
-   "ans": "F",
-   "why": "بند الاستجابة (grimace): محاولة إبعاد القسطرة = درجتين، مجرد تكشيرة في الوش = درجة واحدة، ومفيش استجابة = صفر. فالتكشيرة لوحدها درجة واحدة.",
-   "wrong": "العبارة ادّت التكشيرة درجتين، والدرجتين للمحاولة الفعلية لإبعاد القسطرة.",
-   "ar": "التكشيرة استجابةً للتنبيه تأخذ درجتين في مقياس أبجار."
-  },
-  {
-   "id": "lec3-tf2",
-   "k": "tf",
-   "lec": "lec3",
-   "num": 2,
-   "q": "The newborn's skin at birth is bright red with a soft texture and good elasticity.",
-   "ans": "T",
-   "why": "لون الجلد عند الولادة أحمر فاتح، والملمس ناعم وله مرونة جيدة.",
-   "wrong": "لو قلت «غلط» يبقى فاتك الوصف الطبيعي للجلد في هذه المحاضرة.",
-   "ar": "جلد المولود عند الولادة أحمر فاتح وناعم الملمس وله مرونة جيدة."
-  },
-  {
-   "id": "lec3-tf3",
-   "k": "tf",
-   "lec": "lec3",
-   "num": 3,
-   "q": "Milia should be expressed to speed up their disappearance.",
-   "ans": "F",
-   "why": "الميلية بتختفي لوحدها في 1–2 أسبوع، وممنوع عصرها.",
-   "wrong": "العبارة بتنصح بالعصر، وده غلط وبيعرّض الجلد للالتهاب.",
-   "ar": "يجب عصر حبوب الميلية لتسريع اختفائها."
-  },
-  {
-   "id": "lec3-tf4",
-   "k": "tf",
-   "lec": "lec3",
-   "num": 4,
-   "q": "The posterior fontanel is triangular, lies between the parietal and occipital bones, and closes 2 to 3 months after birth.",
-   "ans": "T",
-   "why": "اليافوخ الخلفي مثلث، بين العظمتين الجداريتين والقذالي، وبيتقفل بعد 2–3 شهور من الولادة، ولازم يكون مسطح وطري وثابت.",
-   "wrong": "لو قلت «غلط» يبقى خلطت بين صفات الأمامي والخلفي.",
-   "ar": "اليافوخ الخلفي مثلث، ويقع بين العظمتين الجداريتين والقذالي، ويُغلق بعد 2–3 شهور من الولادة."
-  },
-  {
-   "id": "lec3-tf5",
-   "k": "tf",
-   "lec": "lec3",
-   "num": 5,
-   "q": "Caput succedaneum is a subperiosteal collection of blood that never crosses suture lines.",
-   "ans": "F",
-   "why": "الوصف ده للـ cephalohematoma. الكابوت سوكيدانيوم وذمة في الأنسجة فوق العظم، وحوافه غير واضحة وبيعبر خطوط الدرز.",
-   "wrong": "العبارة وصفت الكابوت بصفات الـ cephalohematoma.",
-   "ar": "الكابوت سوكيدانيوم تجمع دموي تحت السمحاق لا يعبر خطوط الدرز أبدًا."
-  },
-  {
-   "id": "lec3-tf6",
-   "k": "tf",
-   "lec": "lec3",
-   "num": 6,
-   "q": "Newborns are able to follow an object with their eyes at birth.",
-   "ans": "F",
-   "why": "المولود مش قادر يتابع جسم بعينه عند الولادة، لكن منعكس الرمش موجود استجابةً للمس أو النور القوي.",
-   "wrong": "العبارة نسبت للمولود قدرة بصرية مش موجودة عند الولادة.",
-   "ar": "يستطيع المولود متابعة جسم بعينيه عند الولادة."
-  },
-  {
-   "id": "lec3-tf7",
-   "k": "tf",
-   "lec": "lec3",
-   "num": 7,
-   "q": "A cough reflex is absent at birth and appears by 1 to 2 days postnatal.",
-   "ans": "T",
-   "why": "منعكس الكحة غايب عند الولادة وبيظهر خلال 1–2 يوم، وده مهم في تقييم الجهاز التنفسي.",
-   "wrong": "لو قلت «غلط» يبقى افتكرت إن الكحة موجودة من أول لحظة.",
-   "ar": "منعكس الكحة غائب عند الولادة ويظهر خلال 1–2 يوم بعد الولادة."
-  },
-  {
-   "id": "lec3-tf8",
-   "k": "tf",
-   "lec": "lec3",
-   "num": 8,
-   "q": "The Moro reflex usually disappears by 8 to 10 weeks of age.",
-   "ans": "T",
-   "why": "منعكس مورو بيظهر مع الحركة المفاجئة أو فقدان الدعم، وبيختفي عادةً عند 8–10 أسابيع.",
-   "wrong": "لو قلت «غلط» يبقى محتاج تراجع ميعاد اختفاء مورو.",
-   "ar": "عادةً يختفي منعكس مورو عند عمر 8–10 أسابيع."
-  },
-  {
-   "id": "lec3-tf9",
-   "k": "tf",
-   "lec": "lec3",
-   "num": 9,
-   "q": "Plantar creases are present on the anterior two-thirds or the entire soles of the normal newborn.",
-   "ans": "T",
-   "why": "ثنيات باطن القدم موجودة على الثلثين الأماميين أو كل الباطن، وأظافر الأصابع وردية نتيجة التروية المحيطية الكافية.",
-   "wrong": "لو قلت «غلط» يبقى فاتك علامة نضوج مهمة في تقييم الأطراف.",
-   "ar": "توجد ثنيات باطن القدم على الثلثين الأماميين أو على كامل الباطن في المولود الطبيعي."
-  },
-  {
-   "id": "lec3-tf10",
-   "k": "tf",
-   "lec": "lec3",
-   "num": 10,
-   "q": "Suctioning the newborn's airway should start with the nose before the mouth.",
-   "ans": "F",
-   "why": "الشفط بيبدأ بالفم ثم الأنف، لأن شفط الأنف الأول ممكن يخلي المولود يشهق ويسحب إفرازات الفم للداخل.",
-   "wrong": "العبارة عكست الترتيب: الفم الأول وبعدين الأنف.",
-   "ar": "يبدأ شفط مجرى الهواء عند المولود بالأنف قبل الفم."
-  },
-  {
-   "id": "lec3-m41",
+   "id": "lec3-m31",
    "k": "mcq",
    "lec": "lec3",
    "num": 31,
    "q": "Which finding on mouth examination is normal in the newborn?",
    "opts": [
     "A cleft palate with a split uvula",
-    "An intact, high arched palate",
     "A protruding tongue with drooling",
+    "An intact, high arched palate",
     "Absent sucking pads in the cheeks"
    ],
-   "ans": "B",
+   "ans": "C",
    "why": "الفم الطبيعي: حنك سليم عالي التقوس، وإفراز لعاب قليل عند الولادة، وخدود ممتلئة بوسادات شحمية للمص، ولسان قصير غير بارز ووردي.",
    "wrong": "الخيار «حنك مشقوق مع شق اللهاة» — ده عيب خلقي محتاج تقييم، مش طبيعي.",
    "ar": "أي نتيجة طبيعية عند فحص فم المولود؟"
   },
   {
-   "id": "lec3-m42",
+   "id": "lec3-m32",
    "k": "mcq",
    "lec": "lec3",
    "num": 32,
@@ -660,7 +550,7 @@
    "ar": "رقبة المولود الطبيعية تكون:"
   },
   {
-   "id": "lec3-m43",
+   "id": "lec3-m33",
    "k": "mcq",
    "lec": "lec3",
    "num": 33,
@@ -675,6 +565,146 @@
    "why": "المولود عنده بول في المثانة وبيتبول عند الولادة أو بعدها بساعات قليلة.",
    "wrong": "الخيار «بعد أول 24 ساعة» — التأخير ده غير متوقع، والطبيعي عند الولادة أو بعدها بساعات.",
    "ar": "المولود عادةً يتبول:"
+  },
+  {
+   "k": "mcq",
+   "q": "A newborn grimaces when stimulated but does not try to push the catheter away. How many points does this Apgar item receive?",
+   "opts": [
+    "0 points",
+    "1 point",
+    "2 points",
+    "3 points"
+   ],
+   "ans": "B",
+   "why": "بند الاستجابة: محاولة إبعاد القسطرة = درجتين، تكشيرة بس = درجة واحدة، مفيش استجابة = صفر.",
+   "wrong": "حسابها درجتين معناه إن الطفل بيرد بفعل، وده مش اللي بيحصل هنا.",
+   "ar": "مولود يعبس عند التنبيه لكنه لا يحاول دفع القسطرة. كم درجة يأخذ هذا البند في أبجار؟",
+   "num": 34,
+   "id": "lec3-m34",
+   "lec": "lec3"
+  },
+  {
+   "k": "mcq",
+   "q": "In which order should the newborn's airway be suctioned after birth?",
+   "opts": [
+    "Nose first, then mouth",
+    "Nose and mouth at the same time",
+    "Mouth first, then nose",
+    "Only the nose is suctioned"
+   ],
+   "ans": "C",
+   "why": "الشفط بيبدأ بالفم ثم الأنف، لأن شفط الأنف الأول بيخلي المولود يشهق ويسحب إفرازات فمه للداخل.",
+   "wrong": "البدء بالأنف هو اللي بيعمل الشهقة والشفط، وده اللي بيسبب شرقة وإفرازات في الرئة.",
+   "ar": "بأي ترتيب يُشفط مجرى الهواء للمولود بعد الولادة؟",
+   "num": 35,
+   "id": "lec3-m35",
+   "lec": "lec3"
+  },
+  {
+   "k": "mcq",
+   "q": "What is the correct care of milia on a newborn's face?",
+   "opts": [
+    "Express them daily to speed disappearance",
+    "Wash the face with an antiseptic solution",
+    "Apply an antibiotic ointment twice a day",
+    "Leave them; they fade in 1-2 weeks"
+   ],
+   "ans": "D",
+   "why": "الميلية انسداد في الغدد العرقية والدهنية، وبتختفي لوحدها في 1-2 أسبوع، والعصر ممنوع لأنه بيعمل عدوى وتليف.",
+   "wrong": "العصر أو الدهان بمضاد حيوي بيعرّض جلد المولود لالتهاب وتندب من غير داعي.",
+   "ar": "ما الرعاية الصحيحة لحبوب الميلية في وجه المولود؟",
+   "num": 36,
+   "id": "lec3-m36",
+   "lec": "lec3"
+  },
+  {
+   "k": "mcq",
+   "q": "Which description fits caput succedaneum?",
+   "opts": [
+    "Soft tissue edema with ill-defined margins crossing sutures",
+    "Subperiosteal blood collection limited by suture lines",
+    "A collection that increases in size on the second or third day",
+    "A swelling that requires aspiration to relieve pressure"
+   ],
+   "ans": "A",
+   "why": "الكابوت سوكيدانيوم وذمة في الأنسجة الطرية فوق العظم، حوافها غير واضحة وبتعبر خطوط الدرز، وبتختفي في أيام.",
+   "wrong": "التجمع الدموي المحدود بالدرزات واللي بيكبر في اليوم التاني أو التالت ده cephalohematoma مش كابوت.",
+   "ar": "أي وصف ينطبق على الكابوت سوكيدانيوم؟",
+   "num": 37,
+   "id": "lec3-m37",
+   "lec": "lec3"
+  },
+  {
+   "k": "mcq",
+   "q": "Which statement about the newborn's vision at birth is correct?",
+   "opts": [
+    "The newborn can follow a moving object with his eyes",
+    "The newborn cannot follow an object",
+    "The newborn sees as clearly as an adult",
+    "The newborn has no response to light at all"
+   ],
+   "ans": "B",
+   "why": "المولود مش قادر يتابع جسم بعينه عند الولادة، لكن منعكس الرمش موجود استجابة للمس أو النور القوي.",
+   "wrong": "توقع متابعة الأجسام في أول يوم بيخلي الأم تتخض من عدم قدرة طفلها، والواقع إن ده طبيعي.",
+   "ar": "أي عبارة عن رؤية المولود عند الولادة صحيحة؟",
+   "num": 38,
+   "id": "lec3-m38",
+   "lec": "lec3"
+  },
+  {
+   "id": "lec3-tf1",
+   "k": "tf",
+   "lec": "lec3",
+   "num": 1,
+   "q": "The newborn's skin at birth is bright red with a soft texture and good elasticity.",
+   "ans": "T",
+   "why": "لون الجلد عند الولادة أحمر فاتح، والملمس ناعم وله مرونة جيدة.",
+   "wrong": "لو قلت «غلط» يبقى فاتك الوصف الطبيعي للجلد في هذه المحاضرة.",
+   "ar": "جلد المولود عند الولادة أحمر فاتح وناعم الملمس وله مرونة جيدة."
+  },
+  {
+   "id": "lec3-tf2",
+   "k": "tf",
+   "lec": "lec3",
+   "num": 2,
+   "q": "The posterior fontanel is triangular, lies between the parietal and occipital bones, and closes 2 to 3 months after birth.",
+   "ans": "T",
+   "why": "اليافوخ الخلفي مثلث، بين العظمتين الجداريتين والقذالي، وبيتقفل بعد 2–3 شهور من الولادة، ولازم يكون مسطح وطري وثابت.",
+   "wrong": "لو قلت «غلط» يبقى خلطت بين صفات الأمامي والخلفي.",
+   "ar": "اليافوخ الخلفي مثلث، ويقع بين العظمتين الجداريتين والقذالي، ويُغلق بعد 2–3 شهور من الولادة."
+  },
+  {
+   "id": "lec3-tf3",
+   "k": "tf",
+   "lec": "lec3",
+   "num": 3,
+   "q": "A cough reflex is absent at birth and appears by 1 to 2 days postnatal.",
+   "ans": "T",
+   "why": "منعكس الكحة غايب عند الولادة وبيظهر خلال 1–2 يوم، وده مهم في تقييم الجهاز التنفسي.",
+   "wrong": "لو قلت «غلط» يبقى افتكرت إن الكحة موجودة من أول لحظة.",
+   "ar": "منعكس الكحة غائب عند الولادة ويظهر خلال 1–2 يوم بعد الولادة."
+  },
+  {
+   "id": "lec3-tf4",
+   "k": "tf",
+   "lec": "lec3",
+   "num": 4,
+   "q": "The Moro reflex usually disappears by 8 to 10 weeks of age.",
+   "ans": "T",
+   "why": "منعكس مورو بيظهر مع الحركة المفاجئة أو فقدان الدعم، وبيختفي عادةً عند 8–10 أسابيع.",
+   "wrong": "لو قلت «غلط» يبقى محتاج تراجع ميعاد اختفاء مورو.",
+   "ar": "عادةً يختفي منعكس مورو عند عمر 8–10 أسابيع."
+  },
+  {
+   "id": "lec3-tf5",
+   "k": "tf",
+   "lec": "lec3",
+   "num": 5,
+   "q": "Plantar creases are present on the anterior two-thirds or the entire soles of the normal newborn.",
+   "ans": "T",
+   "why": "ثنيات باطن القدم موجودة على الثلثين الأماميين أو كل الباطن، وأظافر الأصابع وردية نتيجة التروية المحيطية الكافية.",
+   "wrong": "لو قلت «غلط» يبقى فاتك علامة نضوج مهمة في تقييم الأطراف.",
+   "ar": "توجد ثنيات باطن القدم على الثلثين الأماميين أو على كامل الباطن في المولود الطبيعي."
   },
   {
    "id": "lec3-mat1",
