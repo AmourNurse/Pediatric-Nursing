@@ -12,52 +12,52 @@
    "num": 1,
    "q": "Which statement best defines growth?",
    "opts": [
-    "A progressive increase in skill and capacity of function",
     "An increase in the physical size of the whole body or any of its parts",
+    "A progressive increase in skill and capacity of function",
     "A qualitative change in the child's functioning",
     "A change in body proportions without a change in size"
    ],
-   "ans": "B",
+   "ans": "A",
    "why": "النمو (growth) هو زيادة في الحجم الجسماني للجسم كله أو لأي جزء منه، وناتج عن انقسام الخلايا وتكوين البروتين، فتغيُّره كمّي (quantitative) وينقاس بالكيلوجرام والسنتيمتر. أما زيادة المهارة والقدرة على أداء الوظيفة فهي التطور (development).",
    "wrong": "«زيادة تدريجية في المهارة والقدرة على أداء الوظيفة» — ده تعريف التطور مش النمو. الفرق بينهم هو أهم سؤال في أول المحاضرة: النمو كمّي (حجم) والتطور نوعي (مهارة).",
    "ar": "أي العبارات التالية تُعرّف النمو تعريفًا صحيحًا؟"
   },
   {
-   "id": "lec1-m3",
+   "id": "lec1-m2",
    "k": "mcq",
    "lec": "lec1",
    "num": 2,
    "q": "Development is defined as:",
    "opts": [
     "An increase in kilograms and centimetres",
-    "A temporary change in vital signs",
+    "A progressive increase in skill and capacity of function",
     "An increase in the number of body cells",
-    "A progressive increase in skill and capacity of function"
+    "A temporary change in vital signs"
    ],
-   "ans": "D",
+   "ans": "B",
    "why": "التطور (development) هو زيادة تدريجية في المهارة والقدرة على أداء الوظيفة، يعني تغيُّر نوعي (qualitative) في طريقة عمل الطفل — زي إنه يمسك ويجلس ويفهم.",
    "wrong": "«زيادة في الكيلوجرامات والسنتيمترات» — ده قياس النمو. التطور مالوش وحدة قياس، وبيتقاس بالملاحظة المنظمة.",
    "ar": "التطور يُعرَّف بأنه:"
   },
   {
-   "id": "lec1-m5",
+   "id": "lec1-m3",
    "k": "mcq",
    "lec": "lec1",
    "num": 3,
    "q": "Which of the following is an example of physiological growth?",
    "opts": [
-    "Vital signs",
-    "Chest circumference",
     "Head circumference",
+    "Chest circumference",
+    "Vital signs",
     "Body weight"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "النمو الفسيولوجي (physiological growth) هو تغيُّر العلامات الحيوية — النبض والتنفس والحرارة وضغط الدم. أما الوزن ومحيط الرأس ومحيط الصدر فهي نمو جسماني (physical).",
    "wrong": "«وزن الجسم» — الوزن نمو جسماني، مش فسيولوجي. أي حاجة بتتقاس بشريط أو ميزان = physical، والعلامات الحيوية = physiological.",
    "ar": "أي مما يلي يُعد مثالًا على النمو الفسيولوجي؟"
   },
   {
-   "id": "lec1-m6",
+   "id": "lec1-m4",
    "k": "mcq",
    "lec": "lec1",
    "num": 4,
@@ -65,50 +65,50 @@
    "opts": [
     "Cognitive development",
     "Emotional development",
-    "Motor development",
-    "Social development"
+    "Social development",
+    "Motor development"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "الجلوس والمشي مهارات حركية، فهي من التطور الحركي (motor development). التطور المعرفي تفكير واستدلال، والعاطفي حب وخوف، والاجتماعي مفهوم الذات والصداقة.",
    "wrong": "«التطور المعرفي» — ده التفكير والاستدلال، مش الحركة. أي مهارة فيها عضلات ووضع جسم = motor.",
    "ar": "الجلوس والمشي مثالان على أي نوع من التطور؟"
   },
   {
-   "id": "lec1-m8",
+   "id": "lec1-m5",
    "k": "mcq",
    "lec": "lec1",
    "num": 5,
    "q": "Love and fear are examples of:",
    "opts": [
-    "Social development",
+    "Emotional development",
     "Cognitive development",
     "Motor development",
-    "Emotional development"
+    "Social development"
    ],
-   "ans": "D",
+   "ans": "A",
    "why": "الحب والخوف انفعالات، فهي من التطور العاطفي (emotional development).",
    "wrong": "«التطور الاجتماعي» — قريب منه لكن مختلف: العاطفي انفعال جوهري (حب، خوف)، والاجتماعي علاقة ومفهوم ذات وصداقة.",
    "ar": "الحب والخوف مثالان على:"
   },
   {
-   "id": "lec1-m10",
+   "id": "lec1-m6",
    "k": "mcq",
    "lec": "lec1",
    "num": 6,
    "q": "The embryonic stage of the prenatal period extends from:",
    "opts": [
-    "Conception to 8 weeks",
     "8 weeks to birth",
+    "Conception to 8 weeks",
     "Conception to 4 weeks",
     "12 weeks to 40 weeks"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "فترة ما قبل الولادة (prenatal) بتنقسم لمرحلتين: الجنينية المبدئية (embryonic) من التلقيح لحد 8 أسابيع، والجنينية (fetal) من 8 أسابيع لحد الولادة (40–42 أسبوع).",
    "wrong": "«من 8 أسابيع للولادة» — دي المرحلة الجنينية fetal مش embryonic. الـ 8 أسابيع هي الفاصل بينهم.",
    "ar": "المرحلة الجنينية المبدئية (embryonic) من فترة ما قبل الولادة تمتد من:"
   },
   {
-   "id": "lec1-m11",
+   "id": "lec1-m7",
    "k": "mcq",
    "lec": "lec1",
    "num": 7,
@@ -125,24 +125,24 @@
    "ar": "المرحلة الوليدية في تصنيف مراحل التطور تشمل:"
   },
   {
-   "id": "lec1-m12",
+   "id": "lec1-m8",
    "k": "mcq",
    "lec": "lec1",
    "num": 8,
    "q": "Which age group is described as the toddler stage?",
    "opts": [
     "3 to 6 years",
-    "1 to 3 years",
+    "10 to 13 years",
     "6 to 12 years",
-    "10 to 13 years"
+    "1 to 3 years"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "الطفولة المبكرة (early childhood) من سنة لـ 6 سنين، وجواها الطودلر (toddler) من 1 لـ 3 سنين، والبري سكول (preschool) من 3 لـ 6 سنين.",
    "wrong": "«من 3 لـ 6 سنين» — دي مرحلة ما قبل المدرسة preschool. الطودلر 1–3 بس.",
    "ar": "أي فئة عمرية تُوصف بمرحلة الطودلر (toddler)؟"
   },
   {
-   "id": "lec1-m13",
+   "id": "lec1-m9",
    "k": "mcq",
    "lec": "lec1",
    "num": 9,
@@ -159,24 +159,24 @@
    "ar": "مرحلة سن المدرسة (middle childhood) هي الفترة من:"
   },
   {
-   "id": "lec1-m14",
+   "id": "lec1-m10",
    "k": "mcq",
    "lec": "lec1",
    "num": 10,
    "q": "The pre-pubertal period is:",
    "opts": [
     "6 to 10 years",
-    "13 to 18 years",
     "10 to 13 years",
+    "13 to 18 years",
     "8 to 12 years"
    ],
-   "ans": "C",
+   "ans": "B",
    "why": "مرحلة المراهقة المتأخرة في التصنيف من 10 لـ 18 سنة (أو 20/21 في بعض البلدان)، وجواها: فترة ما قبل البلوغ 10–13 سنة، وفترة المراهقة من 13 لـ 18 تقريبًا.",
    "wrong": "«من 13 لـ 18» — دي فترة المراهقة نفسها (adolescence) مش ما قبل البلوغ.",
    "ar": "فترة ما قبل البلوغ (pre-pubertal) هي:"
   },
   {
-   "id": "lec1-m15",
+   "id": "lec1-m11",
    "k": "mcq",
    "lec": "lec1",
    "num": 11,
@@ -184,50 +184,50 @@
    "opts": [
     "Proximodistal direction",
     "Individual variation",
-    "General to specific direction",
-    "Cephalocaudal direction"
+    "Cephalocaudal direction",
+    "General to specific direction"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "الاتجاه الرأسي-الذَّيلي (cephalocaudal) معناه إن النمو بيمشي من الرأس للقدمين، فالطفل بيتحكم في راسه قبل جذعه.",
    "wrong": "«الاتجاه من المركز للأطراف» — ده proximodistal، ومعناه إن التحكم في الجذع والكتف بيسبق الذراع واليد. سؤال الرأس والجذع = cephalocaudal.",
    "ar": "أي مبدأ يفسر أن التحكم في الرأس يسبق التحكم في الجذع؟"
   },
   {
-   "id": "lec1-m16",
+   "id": "lec1-m12",
    "k": "mcq",
    "lec": "lec1",
    "num": 12,
    "q": "Trunk and shoulder control appearing before arm and hand control is an example of:",
    "opts": [
     "Cephalocaudal direction",
-    "Proximodistal direction",
+    "Hereditary influence",
     "Fixed rate of growth",
-    "Hereditary influence"
+    "Proximodistal direction"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "الـ proximodistal معناه إن النمو بيمشي من مركز الجسم للطرف، فالجذع والكتف بيتحكموا قبل الذراع واليد.",
    "wrong": "«الاتجاه الرأسي-الذَّيلي» — ده من الرأس للقدمين. أي حاجة من المركز للطرف = proximodistal.",
    "ar": "تحكم الجذع والكتف قبل تحكم الذراع واليد مثال على:"
   },
   {
-   "id": "lec1-m17",
+   "id": "lec1-m13",
    "k": "mcq",
    "lec": "lec1",
    "num": 13,
    "q": "Random body movements preceding specific purposeful actions illustrates:",
    "opts": [
-    "Cephalocaudal direction",
-    "Proximodistal direction",
     "General to specific direction",
+    "Proximodistal direction",
+    "Cephalocaudal direction",
     "Individual variation"
    ],
-   "ans": "C",
+   "ans": "A",
    "why": "مبدأ العام للخاص (general to specific): الحركات العشوائية العامة بتيجي الأول، وبعدين تتحدد لحركات هادفة متخصصة.",
    "wrong": "«من المركز للأطراف» — ده مكاني (الجذع قبل اليد). سؤال الحركة العشوائية مقابل الحركة الهادفة = general to specific.",
    "ar": "تسبُّق الحركات العشوائية للحركات الهادفة المتخصصة يوضح مبدأ:"
   },
   {
-   "id": "lec1-m19",
+   "id": "lec1-m14",
    "k": "mcq",
    "lec": "lec1",
    "num": 14,
@@ -244,7 +244,7 @@
    "ar": "وفقًا لمبدأ اختلاف المعدل، فإن النمو:"
   },
   {
-   "id": "lec1-m21",
+   "id": "lec1-m15",
    "k": "mcq",
    "lec": "lec1",
    "num": 15,
@@ -252,67 +252,67 @@
    "opts": [
     "The season of birth",
     "The child's blood group",
-    "The order of the child among siblings only",
-    "Exposure to radiation during pregnancy and German measles infection"
+    "Exposure to radiation during pregnancy and German measles infection",
+    "The order of the child among siblings only"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "من العوامل المؤثرة: الوراثة والعرق والجنس، ونقص التغذية، والتعرض للأشعة في الحمل والإصابة بالحصبة الألمانية (German measles)، والتدخين والمشيمة غير الطبيعية، والحالة الاجتماعية والاقتصادية وعدد الإخوة، والتأثيرات الهرمونية.",
    "wrong": "«فصيلة دم الطفل» — مش من العوامل المذكورة. العوامل الهرمونية (هرمون النمو والغدة الدرقية) هي اللي مذكورة، مش فصيلة الدم.",
    "ar": "أي مما يلي يُذكر كعامل مؤثر في النمو والتطور؟"
   },
   {
-   "id": "lec1-m22",
+   "id": "lec1-m16",
    "k": "mcq",
    "lec": "lec1",
    "num": 16,
    "q": "The normal birth weight of most newborn infants is:",
    "opts": [
-    "2.700 to 4 kg",
+    "2 to 2.5 kg",
     "1.500 to 2.500 kg",
     "4 to 5 kg",
-    "2 to 2.5 kg"
+    "2.700 to 4 kg"
    ],
-   "ans": "A",
+   "ans": "D",
    "why": "معظم المواليد وزنهم من 2.7 لـ 4 كجم عند الولادة.",
    "wrong": "«من 1.5 لـ 2.5 كجم» — ده وزن طفل ناقص وزن الولادة (low birth weight)، وده من موضوع المواليد عالي الخطورة مش الطبيعي.",
    "ar": "وزن الولادة الطبيعي لمعظم المواليد هو:"
   },
   {
-   "id": "lec1-m23",
+   "id": "lec1-m17",
    "k": "mcq",
    "lec": "lec1",
    "num": 17,
    "q": "Physiological weight loss in the newborn occurs by 3 to 4 days and equals:",
    "opts": [
-    "15% to 20% of birth weight",
     "5% to 10% of birth weight",
+    "15% to 20% of birth weight",
     "1% to 2% of birth weight",
     "20% to 25% of birth weight"
    ],
-   "ans": "B",
+   "ans": "A",
    "why": "المولود بيفقد من 5% لـ 10% من وزنه بحلول اليوم الثالث أو الرابع، وده فسيولوجي طبيعي مش مرضي.",
    "wrong": "«من 15% لـ 20%» — النسبة دي كبيرة وتعتبر فقد وزن مرضي محتاج تقييم، مش الفقد الفسيولوجي.",
    "ar": "نزول الوزن الفسيولوجي للمولود يحدث بحلول اليوم الثالث إلى الرابع ويُعادل:"
   },
   {
-   "id": "lec1-m25",
+   "id": "lec1-m18",
    "k": "mcq",
    "lec": "lec1",
    "num": 18,
    "q": "Head circumference of a normal newborn at birth is:",
    "opts": [
-    "33 to 35 cm",
     "30.5 to 33 cm",
+    "33 to 35 cm",
     "36 to 38 cm",
     "28 to 30 cm"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "محيط الرأس عند الولادة 33–35 سم، وبيزيد 2 سم بنهاية الشهر الأول، ورأس المولود بيساوي ربع طول الجسم.",
    "wrong": "«من 30.5 لـ 33 سم» — ده محيط الصدر عند الولادة، وهو أقل من محيط الرأس بـ 2–3 سم. أشهر لبس بين الرقمين.",
    "ar": "محيط رأس المولود الطبيعي عند الولادة هو:"
   },
   {
-   "id": "lec1-m26",
+   "id": "lec1-m19",
    "k": "mcq",
    "lec": "lec1",
    "num": 19,
@@ -320,16 +320,16 @@
    "opts": [
     "2 to 3 years of age",
     "By the end of the first month",
-    "6 to 8 weeks of age",
-    "12 to 18 months of age"
+    "12 to 18 months of age",
+    "6 to 8 weeks of age"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "اليافوخ الأمامي بيتقفل من 12 لـ 18 شهر. أما الخلفي فبيتقفل بنهاية الشهر الأول (أو 6–8 أسابيع).",
    "wrong": "«من 6 لـ 8 أسابيع» — ده اليافوخ الخلفي (posterior). الأمامي أطول بكتير: 12–18 شهر.",
    "ar": "اليافوخ الأمامي يُغلق في:"
   },
   {
-   "id": "lec1-m27",
+   "id": "lec1-m20",
    "k": "mcq",
    "lec": "lec1",
    "num": 20,
@@ -337,16 +337,16 @@
    "opts": [
     "Diamond shaped, between the two frontal and two parietal bones",
     "Rectangular, between the two parietal bones only",
-    "Triangular shaped, between the occipital and two parietal bones",
-    "Circular, at the junction of the frontal bones"
+    "Circular, at the junction of the frontal bones",
+    "Triangular shaped, between the occipital and two parietal bones"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "اليافوخ الخلفي مثلثي الشكل وموجود بين العظم القذالي والعظمتين الجداريتين، وبيتقفل بنهاية الشهر الأول.",
    "wrong": "«معيّن الشكل بين عظمتين جبهيتين وعظمتين جداريتين» — ده وصف اليافوخ الأمامي. الخلفي مثلث.",
    "ar": "يوصف اليافوخ الخلفي بأنه:"
   },
   {
-   "id": "lec1-m28",
+   "id": "lec1-m21",
    "k": "mcq",
    "lec": "lec1",
    "num": 21,
@@ -363,41 +363,41 @@
    "ar": "محيط الصدر عند الولادة هو:"
   },
   {
-   "id": "lec1-m29",
+   "id": "lec1-m22",
    "k": "mcq",
    "lec": "lec1",
    "num": 22,
    "q": "The normal pulse rate of a newborn is:",
    "opts": [
     "160 to 180 beats per minute",
-    "80 to 100 beats per minute",
+    "120 to 150 beats per minute",
     "60 to 90 beats per minute",
-    "120 to 150 beats per minute"
+    "80 to 100 beats per minute"
    ],
-   "ans": "D",
+   "ans": "B",
    "why": "نبض المولود 120–150 نبضة/دقيقة وغالبًا سريع وغير منتظم. والتنفس 35–50 دورة/دقيقة وغير منتظم في العمق والمعدل والإيقاع.",
    "wrong": "«من 80 لـ 100» — ده معدل أبطأ من الطبيعي في الوليد، وأقرب لمعدل طفل أكبر. الوليد نبضه سريع.",
    "ar": "معدل النبض الطبيعي للمولود هو:"
   },
   {
-   "id": "lec1-m30",
+   "id": "lec1-m23",
    "k": "mcq",
    "lec": "lec1",
    "num": 23,
    "q": "Which primitive reflex is known as the fencer's pose?",
    "opts": [
     "Moro reflex",
-    "Tonic-neck reflex",
     "Palmar grasp reflex",
+    "Tonic-neck reflex",
     "Gagging reflex"
    ],
-   "ans": "B",
+   "ans": "C",
    "why": "المنعكس الرقبي (tonic-neck reflex) معروف بوضع المبارز (fencer's pose). أما Moro فهو منعكس الفزع، والـ palmar grasp هو القبض بالكف.",
    "wrong": "«منعكس مورو» — ده منعكس الفزع (startle)، وفيه الطفل بيفرد ضهره ويرمي إيديه. وضع المبارز اسمه tonic-neck.",
    "ar": "أي منعكس بدائي يُعرف بوضع المبارز (fencer's pose)؟"
   },
   {
-   "id": "lec1-m31",
+   "id": "lec1-m24",
    "k": "mcq",
    "lec": "lec1",
    "num": 24,
@@ -405,245 +405,135 @@
    "opts": [
     "2 to 3 months",
     "10 to 12 months",
-    "4 to 5 months",
-    "7 to 8 months"
+    "7 to 8 months",
+    "4 to 5 months"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "الرضيع بيضاعف وزن الولادة في 4–5 شهور، وبيضاعفه ثلاث مرات (triple) في 10–12 شهر.",
    "wrong": "«من 10 لـ 12 شهر» — دي مرحلة التضعيف الثلاثي (triple) مش المضاعفة.",
    "ar": "الرضيع عادةً يضاعف وزن ولادته في:"
   },
   {
-   "id": "lec1-m32",
+   "id": "lec1-m25",
    "k": "mcq",
    "lec": "lec1",
    "num": 25,
    "q": "Using the weight formula for infants, the expected weight of a 5-month-old infant with unknown birth weight is:",
    "opts": [
-    "12 kg",
+    "7 kg",
     "10 kg",
     "5 kg",
-    "7 kg"
+    "12 kg"
    ],
-   "ans": "D",
+   "ans": "A",
    "why": "القانون: الوزن بالكيلو = (العمر بالشهور + 9) ÷ 2. يعني (5 + 9) ÷ 2 = 7 كجم.",
    "wrong": "«10 كجم» — ده ناتج لو حسبنا (5 + 15) ÷ 2 أو حسبنا عمر أكبر. القانون ثابت: (العمر + 9) ÷ 2.",
    "ar": "باستخدام قانون وزن الرضيع، الوزن المتوقع لطفل عمره 5 شهور ووزن ولادته غير معروف هو:"
   },
   {
-   "id": "lec1-m33",
+   "id": "lec1-m26",
    "k": "mcq",
    "lec": "lec1",
    "num": 26,
    "q": "Average length of an infant at 12 months of age is:",
    "opts": [
     "50 cm",
-    "65 cm",
     "74 cm",
+    "65 cm",
     "85 cm"
    ],
-   "ans": "C",
+   "ans": "B",
    "why": "الطول بيزيد 2.5 سم/شهر في أول 6 شهور و1.25 سم/شهر في الـ 6 التانيين، ومتوسط الطول 65 سم عند 6 شهور و74 سم عند 12 شهر.",
    "wrong": "«65 سم» — ده متوسط الطول عند 6 شهور مش 12 شهر.",
    "ar": "متوسط طول الرضيع عند عمر 12 شهرًا هو:"
   },
   {
-   "id": "lec1-m35",
+   "id": "lec1-m27",
    "k": "mcq",
    "lec": "lec1",
    "num": 27,
    "q": "Eruption of the primary (deciduous) teeth begins at:",
    "opts": [
-    "5 to 6 months of age",
-    "2 to 3 months of age",
     "9 to 10 months of age",
+    "2 to 3 months of age",
+    "5 to 6 months of age",
     "At birth"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "التسنين بيبدأ من 5–6 شهور، والأسنان اللبنية عددها 20 سن (10 في كل فك): 4 قواطع و2 أنياب و4 أضراس في كل فك.",
    "wrong": "«من 9 لـ 10 شهور» — متأخر عن الطبيعي. بداية التسنين 5–6 شهور.",
    "ar": "يبدأ ظهور الأسنان اللبنية في:"
   },
   {
-   "id": "lec1-m36",
+   "id": "lec1-m28",
    "k": "mcq",
    "lec": "lec1",
    "num": 28,
    "q": "At 8 months, an infant is expected to:",
    "opts": [
     "Sit alone briefly",
-    "Sit alone steadily",
+    "Stand alone for a variable time",
     "Walk holding on furniture",
-    "Stand alone for a variable time"
+    "Sit alone steadily"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "عند 6 شهور بيقعد لوحده لفترة قصيرة، وعند 8 شهور بيقعد لوحده بثبات، وعند 11 شهر بيمشي مستندًا على الأثاث، وعند 12 شهر بيقف لوحده.",
    "wrong": "«يقعد لوحده لفترة قصيرة» — دي حاجة 6 شهور. 8 شهور = ثبات في الجلوس.",
    "ar": "عند عمر 8 شهور يُتوقع من الرضيع أن:"
   },
   {
-   "id": "lec1-m38",
+   "id": "lec1-m29",
    "k": "mcq",
    "lec": "lec1",
    "num": 29,
    "q": "Which statement about the infant's vital signs is correct?",
    "opts": [
-    "Pulse 120 to 150 beats/minute and temperature 39 °C",
-    "Pulse 60 to 90 beats/minute and respiration 20 cycles/minute",
     "Pulse 110 to 150 beats/minute and respiration 35 ± 10 cycles/minute",
+    "Pulse 60 to 90 beats/minute and respiration 20 cycles/minute",
+    "Pulse 120 to 150 beats/minute and temperature 39 °C",
     "Blood pressure 120/80 mmHg is normal in infancy"
    ],
-   "ans": "C",
+   "ans": "A",
    "why": "في الرضاعة: النبض 110–150، والتنفس 35 ± 10، وضغط الدم 80/50 ± 20/10، والرضيع بيتنفس من أنفه.",
    "wrong": "«النبض 120–150 والحرارة 39» — الحرارة 39 درجة علامة حُمّى مش طبيعية، وحرارة المولود الطبيعية 35.5–37.5.",
    "ar": "أي عبارة صحيحة عن العلامات الحيوية للرضيع؟"
   },
   {
-   "id": "lec1-m39",
+   "id": "lec1-m30",
    "k": "mcq",
    "lec": "lec1",
    "num": 30,
    "q": "Stranger anxiety in an infant is an example of:",
    "opts": [
-    "Social development",
     "Motor development",
+    "Social development",
     "Cognitive development",
     "Physiological growth"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "الخوف من الغرباء (stranger anxiety) والابتسامة الاجتماعية والاستجابة للاسم كلها من التطور الاجتماعي في الرضاعة.",
    "wrong": "«التطور المعرفي» — التفكير والاستدلال هو المعرفي. الخوف من الغريب علاقة بالآخرين = اجتماعي.",
    "ar": "الخوف من الغرباء عند الرضيع مثال على:"
   },
   {
-   "id": "lec1-tf1",
-   "k": "tf",
-   "lec": "lec1",
-   "num": 1,
-   "q": "Growth causes a qualitative change in the child's functioning.",
-   "ans": "F",
-   "why": "النمو بيعمل تغيُّر كمّي (quantitative) في حجم الجسم، واللي بيعمل تغيُّر نوعي في طريقة عمل الطفل هو التطور.",
-   "wrong": "لو قلت «صح» يبقى خلطت بين النمو والتطور: النمو كمّي والتطور نوعي.",
-   "ar": "النمو يحدث تغيُّرًا نوعيًا في وظائف الطفل."
-  },
-  {
-   "id": "lec1-tf2",
-   "k": "tf",
-   "lec": "lec1",
-   "num": 2,
-   "q": "Measurement of development is as accurate as measurement of growth.",
-   "ans": "F",
-   "why": "قياسات التطور مش دقيقة زي قياسات النمو، لأن التطور بيتقاس بالملاحظة المنظمة مش بوحدة قياس.",
-   "wrong": "العبارة غلط لأنها بتساوي بين دقة الاتنين، والكتاب بيقول صريح إن قياسات التطور أقل دقة.",
-   "ar": "قياس التطور بنفس دقة قياس النمو."
-  },
-  {
-   "id": "lec1-tf3",
-   "k": "tf",
-   "lec": "lec1",
-   "num": 3,
-   "q": "Growth and development are continuous processes and follow predictable sequences.",
-   "ans": "T",
-   "why": "المبدأ الأول إن النمو والتطور عمليتان مستمرتان، والمبدأ الثاني إن لهما تسلسل متوقع، وكل البشر بيمروا بنفس المراحل.",
-   "wrong": "لو قلت «غلط» يبقى تجاهلت أول مبدأين من مبادئ النمو.",
-   "ar": "النمو والتطور عمليتان مستمرتان وتتبعان تسلسلًا متوقعًا."
-  },
-  {
-   "id": "lec1-tf4",
-   "k": "tf",
-   "lec": "lec1",
-   "num": 4,
-   "q": "The newborn's head represents about one quarter of the total body length at birth.",
-   "ans": "T",
-   "why": "رأس المولود بيساوي حوالي ربع طول الجسم عند الولادة، وده اللي بيفسر كبر الرأس نسبيًا في الوليد.",
-   "wrong": "لو قلت «غلط» يبقى فاتك رقم الربع، وهو من الأرقام اللي بتتسأل.",
-   "ar": "رأس المولود تمثل حوالي ربع طول الجسم الكلي عند الولادة."
-  },
-  {
-   "id": "lec1-tf5",
-   "k": "tf",
-   "lec": "lec1",
-   "num": 5,
-   "q": "The anterior fontanel is triangular in shape and closes by the end of the first month.",
-   "ans": "F",
-   "why": "اليافوخ الأمامي معيّن الشكل (diamond) وبيتقفل 12–18 شهر. المثلث والانغلاق بنهاية الشهر الأول هما صفات اليافوخ الخلفي.",
-   "wrong": "العبارة وصفت الأمامي بصفات الخلفي. الأمامي معيّن وبيتقفل 12–18 شهر.",
-   "ar": "اليافوخ الأمامي مثلث الشكل ويُغلق بنهاية الشهر الأول."
-  },
-  {
-   "id": "lec1-tf6",
-   "k": "tf",
-   "lec": "lec1",
-   "num": 6,
-   "q": "The newborn's movements are random, diffuse, and uncoordinated.",
-   "ans": "T",
-   "why": "حركات المولود عشوائية ومنتشرة وغير متناسقة، ومع النضج بتتحول لحركات هادفة.",
-   "wrong": "لو قلت «غلط» يبقى افترضت إن المولود بيتحكم في حركاته، وده مش صحيح قبل النضج.",
-   "ar": "حركات المولود عشوائية ومنتشرة وغير متناسقة."
-  },
-  {
-   "id": "lec1-tf7",
-   "k": "tf",
-   "lec": "lec1",
-   "num": 7,
-   "q": "The infant's length increases by 2.5 cm per month during the second six months.",
-   "ans": "F",
-   "why": "2.5 سم/شهر دي زيادة الـ 6 شهور الأولى، أما الـ 6 شهور التانية فالزيادة 1.25 سم/شهر.",
-   "wrong": "العبارة بدّلت بين النصفين: الأول 2.5 سم والتاني 1.25 سم.",
-   "ar": "يزيد طول الرضيع 2.5 سم شهريًا خلال الستة أشهر الثانية."
-  },
-  {
-   "id": "lec1-tf8",
-   "k": "tf",
-   "lec": "lec1",
-   "num": 8,
-   "q": "The infant breathes through the nose, and the normal respiratory rate is 35 ± 10 cycles per minute.",
-   "ans": "T",
-   "why": "الرضيع بيتنفس من أنفه، ومعدل التنفس الطبيعي 35 ± 10 دورة/دقيقة.",
-   "wrong": "لو قلت «غلط» يبقى فاتك إن التنفس الأنفي من صفات الرضيع، وإن الرقم 35 ± 10 هو الصحيح.",
-   "ar": "الرضيع يتنفس من الأنف، ومعدل التنفس الطبيعي 35 ± 10 دورة في الدقيقة."
-  },
-  {
-   "id": "lec1-tf9",
-   "k": "tf",
-   "lec": "lec1",
-   "num": 9,
-   "q": "The number of deciduous teeth is 20 teeth, divided into 4 incisors, 2 canines, and 4 molars in each jaw.",
-   "ans": "T",
-   "why": "الأسنان اللبنية 20 سن، 10 في كل فك: 4 قواطع + 2 أنياب + 4 أضراس.",
-   "wrong": "لو قلت «غلط» يبقى محتاج تراجع توزيع الأسنان في الفك الواحد.",
-   "ar": "عدد الأسنان اللبنية 20 سنًا، موزعة إلى 4 قواطع و2 أنياب و4 أضراس في كل فك."
-  },
-  {
-   "id": "lec1-tf10",
-   "k": "tf",
-   "lec": "lec1",
-   "num": 10,
-   "q": "By the end of the first year, the infant's chest circumference equals the head circumference.",
-   "ans": "T",
-   "why": "عند الولادة محيط الصدر أقل من الرأس بـ 2–3 سم، وبنهاية السنة الأولى الاتنين بيتساووا، وده من علامات النمو الطبيعية اللي بتتسأل.",
-   "wrong": "لو قلت «غلط» يبقى وقفت عند مقارنة الولادة (الصدر أقل بـ 2–3 سم) ونسيت إن التساوي بيحصل بنهاية السنة.",
-   "ar": "بنهاية السنة الأولى يتساوى محيط صدر الرضيع مع محيط الرأس."
-  },
-  {
-   "id": "lec1-m41",
+   "id": "lec1-m31",
    "k": "mcq",
    "lec": "lec1",
    "num": 31,
    "q": "An infant usually triples his birth weight by:",
    "opts": [
     "4 to 5 months of age",
-    "10 to 12 months",
     "6 to 8 months of age",
+    "10 to 12 months",
     "2 to 3 months of age"
    ],
-   "ans": "B",
+   "ans": "C",
    "why": "الرضيع بيضاعف وزن الولادة في 4–5 شهور، وبيضاعفه تلات مرات في 10–12 شهر.",
    "wrong": "الخيار «4–5 شهور» — دي مرحلة المضاعفة (double) مش التضعيف الثلاثي.",
    "ar": "الرضيع عادةً يضاعف وزن ولادته ثلاث مرات في:"
   },
   {
-   "id": "lec1-m42",
+   "id": "lec1-m32",
    "k": "mcq",
    "lec": "lec1",
    "num": 32,
@@ -658,6 +548,146 @@
    "why": "من التطور الاجتماعي في الرضاعة: الطفل بيتعلم إن البكاء بيجيب انتباه، وبيبتسم ردًا على ابتسامة الآخرين (social smile)، وبيظهر خوف من الغرباء، وبيستجيب لاسمه.",
    "wrong": "الخيار «المرحلة الوليدية فقط» — المولود بيبكي للتعبير عن الانفعال، والابتسامة الاجتماعية بتظهر في الرضاعة.",
    "ar": "تظهر الابتسامة الاجتماعية ردًا على ابتسامة الآخرين خلال:"
+  },
+  {
+   "k": "mcq",
+   "q": "Which statement about growth and development is correct?",
+   "opts": [
+    "Growth causes a quantitative change in body size",
+    "Growth causes a qualitative change in the child's function",
+    "Development is measured in kilograms and centimetres",
+    "Development is the increase in body proportions"
+   ],
+   "ans": "A",
+   "why": "النمو تغيُّر كمّي في حجم الجسم كله أو أي جزء منه، والتطور تغيُّر نوعي في المهارة والقدرة على أداء الوظيفة.",
+   "wrong": "خلط النمو بالتطور هو أشهر خطأ: الكمّي نمو (كيلوجرام وسنتيمتر)، والنوعي تطور.",
+   "ar": "أي عبارة عن النمو والتطور صحيحة؟",
+   "num": 33,
+   "id": "lec1-m33",
+   "lec": "lec1"
+  },
+  {
+   "k": "mcq",
+   "q": "Which statement about measuring growth and development is correct?",
+   "opts": [
+    "Growth is measured by organised observation, not by a unit",
+    "Development is measured by organised observation",
+    "Both are measured with the same accuracy and the same units",
+    "Development is measured in centimetres and growth in skills"
+   ],
+   "ans": "B",
+   "why": "قياسات النمو دقيقة لأن ليها وحدات (كجم، سم)، أما التطور فبيتقاس بالملاحظة المنظمة ومش بوحدة قياس، فدقته أقل.",
+   "wrong": "افتراض إن الاثنين بنفس الدقة غلط؛ ده اللي بيخلي البعض يقيس التطور برقم ثابت وده مش صحيح.",
+   "ar": "أي عبارة عن قياس النمو والتطور صحيحة؟",
+   "num": 34,
+   "id": "lec1-m34",
+   "lec": "lec1"
+  },
+  {
+   "k": "mcq",
+   "q": "Which statement about the newborn's fontanels is correct?",
+   "opts": [
+    "The anterior fontanel is triangular and closes by the end of the first month",
+    "The posterior fontanel is diamond shaped and closes at 18 months",
+    "The anterior fontanel is diamond shaped and closes at 12 to 18 months",
+    "Both fontanels close together during the first year"
+   ],
+   "ans": "C",
+   "why": "اليافوخ الأمامي معيّن الشكل وبيتقفل بين 12 و18 شهر، والخلفي مثلث وبيتقفل في أول 1-2 شهر.",
+   "wrong": "وصف الأمامي بالمثلث أو بقفلة في أول شهر هو وصف اليافوخ الخلفي، وده أشهر لبس في الموضوع.",
+   "ar": "أي عبارة عن يافوخي المولود صحيحة؟",
+   "num": 35,
+   "id": "lec1-m35",
+   "lec": "lec1"
+  },
+  {
+   "k": "mcq",
+   "q": "How much does an infant's length increase each month during the second six months?",
+   "opts": [
+    "2.5 cm per month",
+    "0.5 cm per month",
+    "5 cm per month",
+    "1.25 cm/month"
+   ],
+   "ans": "D",
+   "why": "في الستة شهور الأولى الطول بيزيد 2.5 سم شهريًا، وفي الستة التانية 1.25 سم شهريًا لأن سرعة النمو بتقل.",
+   "wrong": "استخدام 2.5 سم للستة التانية بيضاعف الزيادة المتوقعة، وده يخليك تشوف نمو طبيعي كأنه تأخر.",
+   "ar": "كم يزيد طول الرضيع شهريًا خلال الستة أشهر الثانية؟",
+   "num": 36,
+   "id": "lec1-m36",
+   "lec": "lec1"
+  },
+  {
+   "k": "mcq",
+   "q": "How are the 20 primary teeth distributed in each jaw?",
+   "opts": [
+    "4 incisors, 2 canines and 4 molars",
+    "6 incisors, 2 canines and 2 molars",
+    "4 incisors, 4 canines and 2 molars",
+    "2 incisors, 2 canines and 6 molars"
+   ],
+   "ans": "A",
+   "why": "الأسنان اللبنية 20 سن، 10 في كل فك: 4 قواطع + 2 أنياب + 4 أضراس.",
+   "wrong": "الخلط بين عدد القواطع والأضراس بيغير المجموع، والمجموع لازم يطلع 10 في الفك الواحد.",
+   "ar": "كيف تتوزع العشرون سنًا اللبنية في كل فك؟",
+   "num": 37,
+   "id": "lec1-m37",
+   "lec": "lec1"
+  },
+  {
+   "id": "lec1-tf1",
+   "k": "tf",
+   "lec": "lec1",
+   "num": 1,
+   "q": "Growth and development are continuous processes and follow predictable sequences.",
+   "ans": "T",
+   "why": "المبدأ الأول إن النمو والتطور عمليتان مستمرتان، والمبدأ الثاني إن لهما تسلسل متوقع، وكل البشر بيمروا بنفس المراحل.",
+   "wrong": "لو قلت «غلط» يبقى تجاهلت أول مبدأين من مبادئ النمو.",
+   "ar": "النمو والتطور عمليتان مستمرتان وتتبعان تسلسلًا متوقعًا."
+  },
+  {
+   "id": "lec1-tf2",
+   "k": "tf",
+   "lec": "lec1",
+   "num": 2,
+   "q": "The newborn's head represents about one quarter of the total body length at birth.",
+   "ans": "T",
+   "why": "رأس المولود بيساوي حوالي ربع طول الجسم عند الولادة، وده اللي بيفسر كبر الرأس نسبيًا في الوليد.",
+   "wrong": "لو قلت «غلط» يبقى فاتك رقم الربع، وهو من الأرقام اللي بتتسأل.",
+   "ar": "رأس المولود تمثل حوالي ربع طول الجسم الكلي عند الولادة."
+  },
+  {
+   "id": "lec1-tf3",
+   "k": "tf",
+   "lec": "lec1",
+   "num": 3,
+   "q": "The newborn's movements are random, diffuse, and uncoordinated.",
+   "ans": "T",
+   "why": "حركات المولود عشوائية ومنتشرة وغير متناسقة، ومع النضج بتتحول لحركات هادفة.",
+   "wrong": "لو قلت «غلط» يبقى افترضت إن المولود بيتحكم في حركاته، وده مش صحيح قبل النضج.",
+   "ar": "حركات المولود عشوائية ومنتشرة وغير متناسقة."
+  },
+  {
+   "id": "lec1-tf4",
+   "k": "tf",
+   "lec": "lec1",
+   "num": 4,
+   "q": "The infant breathes through the nose, and the normal respiratory rate is 35 ± 10 cycles per minute.",
+   "ans": "T",
+   "why": "الرضيع بيتنفس من أنفه، ومعدل التنفس الطبيعي 35 ± 10 دورة/دقيقة.",
+   "wrong": "لو قلت «غلط» يبقى فاتك إن التنفس الأنفي من صفات الرضيع، وإن الرقم 35 ± 10 هو الصحيح.",
+   "ar": "الرضيع يتنفس من الأنف، ومعدل التنفس الطبيعي 35 ± 10 دورة في الدقيقة."
+  },
+  {
+   "id": "lec1-tf5",
+   "k": "tf",
+   "lec": "lec1",
+   "num": 5,
+   "q": "By the end of the first year, the infant's chest circumference equals the head circumference.",
+   "ans": "T",
+   "why": "عند الولادة محيط الصدر أقل من الرأس بـ 2–3 سم، وبنهاية السنة الأولى الاتنين بيتساووا، وده من علامات النمو الطبيعية اللي بتتسأل.",
+   "wrong": "لو قلت «غلط» يبقى وقفت عند مقارنة الولادة (الصدر أقل بـ 2–3 سم) ونسيت إن التساوي بيحصل بنهاية السنة.",
+   "ar": "بنهاية السنة الأولى يتساوى محيط صدر الرضيع مع محيط الرأس."
   },
   {
    "id": "lec1-mat1",
