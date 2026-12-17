@@ -12,12 +12,12 @@
    "num": 1,
    "q": "In pulmonary circulation, unoxygenated blood is pumped to the lungs by:",
    "opts": [
-    "The left ventricle of the heart",
     "The right ventricle",
+    "The left ventricle of the heart",
     "The left atrium",
     "The aorta"
    ],
-   "ans": "B",
+   "ans": "A",
    "why": "الدورة الرئوية: الدم غير المؤكسج يرجع من الجسم للجانب الأيمن، والبطين الأيمن بيضخه عبر الشريان الرئوي للرئتين، ويرجع مؤكسجًا للأذين الأيسر عبر الأوردة الرئوية.",
    "wrong": "الخيار «البطين الأيسر» — ده بيضخ الدم المؤكسج للجسم في الدورة الجهازية.",
    "ar": "في الدورة الرئوية، يُضخ الدم غير المؤكسج إلى الرئتين بواسطة:"
@@ -30,11 +30,11 @@
    "q": "Congenital heart disease refers to:",
    "opts": [
     "An acquired arrhythmia after rheumatic fever",
-    "Inflammation of the valves after infection",
+    "Structural abnormalities present at birth",
     "Disease of the heart muscle in adulthood",
-    "Structural abnormalities present at birth"
+    "Inflammation of the valves after infection"
    ],
-   "ans": "D",
+   "ans": "B",
    "why": "عيوب القلب الخلقية هي تشوهات تركيبية في حجرات القلب أو الأوعية الكبيرة موجودة عند الولادة، وهي السبب الرئيسي للوفيات الناتجة عن العيوب الخلقية.",
    "wrong": "الخيار «التهاب الصمامات بعد العدوى» — ده مرض مكتسب زي الحمى الروماتيزمية.",
    "ar": "تشير عيوب القلب الخلقية إلى:"
@@ -46,12 +46,12 @@
    "num": 3,
    "q": "The incidence of congenital heart disease is:",
    "opts": [
-    "8 to 9 per 1000 live births",
-    "1 per 1000 live births",
     "50 per 1000 live births",
+    "1 per 1000 live births",
+    "8 to 9 per 1000 live births",
     "8 to 9 per 100,000 live births"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "الحدوث 8–9 لكل 1000 مولود حي، وأكثر شيوعًا في المبتسرين، ومعاه عيوب خلقية مصاحبة زي فتق الحجاب الحاجز وناسور الرغامى والمريء وانسداد الشرج.",
    "wrong": "الخيار «1 لكل 1000» — رقم أقل من الواقع بكثير.",
    "ar": "معدل حدوث عيوب القلب الخلقية هو:"
@@ -65,10 +65,10 @@
    "opts": [
     "2 to 4%",
     "10%",
-    "85%",
-    "50%"
+    "50%",
+    "85%"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "الأسباب: 10% عوامل جينية أولية (داون مرتبط بـ50% عيوب قلب)، و2–4% عوامل بيئية، و85% أسباب متعددة العوامل (تفاعل الاستعداد الوراثي مع البيئة).",
    "wrong": "الخيار «10%» — دي نسبة العوامل الجينية.",
    "ar": "ما نسبة عيوب القلب الخلقية التي تُعزى للأسباب متعددة العوامل؟"
@@ -80,12 +80,12 @@
    "num": 5,
    "q": "Which maternal condition is associated with congenital heart disease?",
    "opts": [
-    "Seasonal allergy",
+    "Diabetes mellitus and SLE",
     "Gestational hypertension only",
     "Mild anemia in pregnancy",
-    "Diabetes mellitus and SLE"
+    "Seasonal allergy"
    ],
-   "ans": "D",
+   "ans": "A",
    "why": "من الحالات الأمومية المؤثرة: السكر والذئبة الحمراء، والحصبة الألمانية الخلقية، والأشعة في الثلث الأول، والأدوية المضادة للصرع والأسبرين، وإدمان الكحول، وسن الأم فوق 40.",
    "wrong": "الخيار «حساسية موسمية» — مش من العوامل المذكورة.",
    "ar": "أي حالة أمومية ترتبط بعيوب القلب الخلقية؟"
@@ -97,12 +97,12 @@
    "num": 6,
    "q": "Which defects are more common in males?",
    "opts": [
-    "Transposition of vessels",
     "Ventricular septal defect",
+    "Transposition of vessels",
     "Atrial septal defect",
     "Patent ductus arteriosus"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "في الذكور أكتر: TGA والعيوب الانسدادية اليسرى (تضيق الأبهر وتضيق الصمام الأبهري). وفي الإناث أكتر: VSD وASD.",
    "wrong": "الخيار «VSD وASD» — دول أكتر في الإناث.",
    "ar": "أي العيوب أكثر شيوعًا في الذكور؟"
@@ -132,11 +132,11 @@
    "q": "In a ventricular septal defect, blood flows from:",
    "opts": [
     "Right to left during diastole",
-    "Left to right during systole",
+    "Right to left during systole",
     "Left to right during diastole",
-    "Right to left during systole"
+    "Left to right during systole"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "VSD فتحة بين البطينين، والدم بيمر من البطين الأيسر الأعلى ضغطًا للأيمن الأقل أثناء الانقباض.",
    "wrong": "الخيار «من اليسار لليمين أثناء الانبساط» — ده توقيت ASD.",
    "ar": "في عيب الحاجز البطيني يمر الدم من:"
@@ -166,11 +166,11 @@
    "q": "Absent or markedly diminished femoral pulses suggest:",
    "opts": [
     "Atrial septal defect",
-    "Patent ductus arteriosus",
     "Coarctation of the aorta",
+    "Patent ductus arteriosus",
     "Tricuspid atresia"
    ],
-   "ans": "C",
+   "ans": "B",
    "why": "في تضيق الأبهر: علامات النصف العلوي بضغط مرتفع (صداع ورعاف وسكتة دماغية)، وعلامات النصف السفلي بضغط منخفض (غياب أو نقص شديد في النبض الفخذي، وبرودة الأطراف السفلية، وتقلصات عضلية شديدة أثناء المجهود).",
    "wrong": "الخيار «القناة الشريانية السالكة» — بتعمل نبضًا واسعًا مش غياب النبض الفخذي.",
    "ar": "غياب أو نقص شديد في النبض الفخذي يوحي بـ:"
@@ -184,10 +184,10 @@
    "opts": [
     "Heart block",
     "Bradycardia",
-    "Normal rate",
-    "Tachycardia"
+    "Tachycardia",
+    "Normal rate"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "من العلامات العامة في العيوب غير المزرقة: لغط قلبي، وتسرع نبض (أكثر من 150 في الراحة)، وضيق نفس مع المجهود أو الرضاعة، وسهولة التعب.",
    "wrong": "الخيار «معدل طبيعي» — فوق 150 في الراحة تسرع.",
    "ar": "معدل نبض في الراحة أكثر من 150 في الدقيقة في العيوب غير المزرقة يعني:"
@@ -200,11 +200,11 @@
    "q": "Small congenital heart defects may close spontaneously:",
    "opts": [
     "After 10 years of age during adolescence",
-    "Before 1 to 2 years of age",
+    "Never",
     "Only after surgery",
-    "Never"
+    "Before 1 to 2 years of age"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "الإغلاق التلقائي ممكن يحصل للعيوب الصغيرة طبيعيًا قبل عمر سنة لسنتين، ومعاه دعم طبي: تقييد سوائل ومدرات ورقمنة القلب في هبوط القلب.",
    "wrong": "الخيار «بعد 10 سنين» — الإغلاق التلقائي بيتوقع في أول سنتين.",
    "ar": "قد تُغلق عيوب القلب الخلقية الصغيرة تلقائيًا:"
@@ -216,12 +216,12 @@
    "num": 13,
    "q": "The standard timing for surgical repair of congenital heart defects is:",
    "opts": [
-    "12 years",
-    "At birth",
     "6 months",
+    "At birth",
+    "12 years",
     "Adulthood"
    ],
-   "ans": "C",
+   "ans": "A",
    "why": "التوقيت الجراحي القياسي 6 شهور، وبيكون أبكر لو الرضيع بيعاني من مضاعفات خطيرة (زي PDA)، وإصلاح ASD قبل سن المدرسة لمنع هبوط القلب في الكبر.",
    "wrong": "الخيار «عند الولادة» — مش القاعدة إلا لحالات معينة.",
    "ar": "التوقيت الجراحي القياسي لإصلاح عيوب القلب الخلقية هو:"
@@ -252,10 +252,10 @@
    "opts": [
     "The aorta is normally placed",
     "The pulmonary stenosis is absent at birth",
-    "The ventricular septum is intact at birth",
-    "The ductus arteriosus is still open"
+    "The ductus arteriosus is still open",
+    "The ventricular septum is intact at birth"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "المولود برباعية فالو ما بيكونش مزرق في البداية لوجود القناة الشريانية السالكة، وبعد ما تقفل (بعد أول شهور) بتظهر الزرقة.",
    "wrong": "الخيار «التضيق الرئوي مش موجود عند الولادة» — التضيق موجود من الأول.",
    "ar": "لا يكون المولود المصاب برباعية فالو مزرقًا في البداية لأن:"
@@ -267,12 +267,12 @@
    "num": 16,
    "q": "Older children with tetralogy of Fallot squat to:",
    "opts": [
-    "Raise systemic vascular resistance",
+    "Decrease blood pressure",
     "Reduce the heart rate during exercise",
     "Increase pulmonary stenosis",
-    "Decrease blood pressure"
+    "Raise systemic vascular resistance"
    ],
-   "ans": "A",
+   "ans": "D",
    "why": "الأطفال الأكبر بيتعلموا وضع القرفصاء لزيادة المقاومة الوعائية الجهازية وتحسين التدفق الرئوي، والصغار بيفضلوا وضع الركوع على الصدر أو الجلوس وراس السرير مرفوعة 45 درجة.",
    "wrong": "الخيار «تقليل معدل النبض» — الهدف زيادة المقاومة الجهازية.",
    "ar": "يأخذ الأطفال الأكبر المصابون برباعية فالو وضع القرفصاء من أجل:"
@@ -284,12 +284,12 @@
    "num": 17,
    "q": "In transposition of the great vessels:",
    "opts": [
-    "The aorta arises from the left ventricle",
     "The aorta arises from the right ventricle",
+    "The aorta arises from the left ventricle",
     "The pulmonary artery arises from the right ventricle",
     "Both vessels arise from the left ventricle"
    ],
-   "ans": "B",
+   "ans": "A",
    "why": "في انقلاب الأوعية الكبيرة: الأبهر بيطلع من البطين الأيمن، والشريان الرئوي بيطلع من البطين الأيسر، وده عيب خلقي جنيني.",
    "wrong": "الخيار «الأبهر من البطين الأيسر» — ده الوضع الطبيعي.",
    "ar": "في انقلاب الأوعية الكبيرة:"
@@ -301,12 +301,12 @@
    "num": 18,
    "q": "Tricuspid atresia means:",
    "opts": [
-    "No opening between the right chambers",
     "Narrowing of the tricuspid valve leaflets only",
+    "No opening between the right chambers",
     "Absence of the left atrium",
     "A hole between the two ventricles"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "رتق الصمام ثلاثي الشرف: غياب أو عدم وجود فتحة بين الأذين الأيمن والبطين الأيمن، فالدم بيمر عبر عيب حاجز أذيني للأذين الأيسر ويختلط بالدم المؤكسج، وينتج بطين أيمن صغير وبطين أيسر كبير وزرقة شديدة.",
    "wrong": "الخيار «تضيق وريقات الصمام فقط» — الرتق غياب فتحة مش تضيق.",
    "ar": "يعني رتق الصمام ثلاثي الشرف:"
@@ -320,10 +320,10 @@
    "opts": [
     "Iron overload",
     "Acute infection",
-    "High blood pressure",
-    "Chronic hypoxia"
+    "Chronic hypoxia",
+    "High blood pressure"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "تعجر الأصابع في العيوب المزرقة ناتج عن نقص الأكسجين المزمن، ومعه زرقة معممة خصوصًا في الأغشية المخاطية والشفاه والملتحمة.",
    "wrong": "الخيار «ارتفاع ضغط الدم» — مش سبب التعجر في الحالات دي.",
    "ar": "ينتج تعجر الأصابع في العيوب المزرقة عن:"
@@ -337,10 +337,10 @@
    "opts": [
     "When lying prone",
     "During deep sleep only",
-    "After feeding or crying",
-    "After a full night of rest"
+    "After a full night of rest",
+    "After feeding or crying"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "الرضيع المزرق: زرقة معممة، وضيق نفس خصوصًا بعد الرضاعة أو البكاء أو الإجهاد، وتعب، وسوء نمو، وعدوى تنفسية متكررة، وصعوبة رضاعة، وتعرق زائد.",
    "wrong": "الخيار «أثناء النوم العميق فقط» — الضيق بيزيد مع المجهود والرضاعة.",
    "ar": "في الرضيع المصاب بعيب قلب مزرق يظهر ضيق النفس أكثر:"
@@ -370,11 +370,11 @@
    "q": "Which is a sign of digoxin toxicity?",
    "opts": [
     "Polyuria and thirst",
-    "Tachycardia and diarrhea",
+    "Bradycardia and vomiting",
     "Hypertension and headache",
-    "Bradycardia and vomiting"
+    "Tachycardia and diarrhea"
    ],
-   "ans": "D",
+   "ans": "B",
    "why": "من علامات سمية الديجوكسين: غثيان وقيء وفقد شهية وبطء نبض واضطراب نظم.",
    "wrong": "الخيار «تسرع نبض وإسهال» — التسرع مش من علامات السمية المذكورة.",
    "ar": "أي مما يلي يُعد من علامات سمية الديجوكسين؟"
@@ -387,11 +387,11 @@
    "q": "If a digoxin dose is missed by more than 4 hours, the parent should:",
    "opts": [
     "Give the missed dose immediately at once",
-    "Withhold it and continue the schedule",
     "Double the next dose",
+    "Withhold it and continue the schedule",
     "Stop the drug permanently"
    ],
-   "ans": "B",
+   "ans": "C",
    "why": "لو الفوات أقل من 4 ساعات: يتعطى فورًا ويُعدل الجدول. ولو أكتر من 4 ساعات: يُلغى الجرعة الحالية ويتعطى التالي في وقته. وأكتر من جرعتين فايتين: إبلاغ الطبيب فورًا، وممنوع مضاعفة الجرعة.",
    "wrong": "الخيار «مضاعفة الجرعة التالية» — ممنوع تمامًا.",
    "ar": "إذا فاتت جرعة الديجوكسين أكثر من 4 ساعات يجب على الوالدين:"
@@ -405,10 +405,10 @@
    "opts": [
     "Never recurs after treatment",
     "Affects only the skin and joints without heart involvement",
-    "Licks joints, bites the heart",
-    "Spares the heart valves"
+    "Spares the heart valves",
+    "Licks joints, bites the heart"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "الحمى الروماتيزمية مرض التهابي للأنسجة الضامة بيصيب المفاصل والقلب، ووصفه الشهير: «يلحس المفاصل ويعض القلب»، وله ميل شديد للتكرار.",
    "wrong": "الخيار «لا يتكرر بعد العلاج» — المرض له ميل قوي للانتكاس.",
    "ar": "تُوصف الحمى الروماتيزمية بأنها مرض:"
@@ -420,12 +420,12 @@
    "num": 25,
    "q": "Acute rheumatic fever results from:",
    "opts": [
-    "An allergic reaction to penicillin",
+    "An autoimmune reaction to GABHS",
     "A direct viral infection of the heart",
     "A congenital valve defect",
-    "An autoimmune reaction to GABHS"
+    "An allergic reaction to penicillin"
    ],
-   "ans": "D",
+   "ans": "A",
    "why": "الحمى الروماتيزمية تفاعل مناعي ذاتي ضد المكور العقدي بيتا الانحلالي من المجموعة A اللي بيسبب التهاب بلعوم، وذروتها بين 5 و10 سنين، والذكور والإناث متساوون.",
    "wrong": "الخيار «عدوى فيروسية مباشرة للقلب» — الأساس مناعي ذاتي بعد عدوى بكتيرية.",
    "ar": "تنتج الحمى الروماتيزمية الحادة عن:"
@@ -438,11 +438,11 @@
    "q": "Migratory polyarthritis in rheumatic fever responds to salicylates within:",
    "opts": [
     "One month",
-    "Within one week of starting therapy",
     "12 to 24 hours",
+    "Within one week of starting therapy",
     "Two hours"
    ],
-   "ans": "C",
+   "ans": "B",
    "why": "التهاب المفاصل المهاجر أشهر معيار (70% من الحالات)، بيصيب المفاصل الكبيرة (ركبة، كاحل، رسغ، كوع) اللي بتظهر حمراء دافئة متورمة ومؤلمة، وبيختفي خلال 12–24 ساعة من العلاج بالساليسيلات من غير أي إعاقة متبقية.",
    "wrong": "الخيار «أسبوع» — الاستجابة أسرع من كده بكتير.",
    "ar": "يستجيب التهاب المفاصل المهاجر في الحمى الروماتيزمية للساليسيلات خلال:"
@@ -454,12 +454,12 @@
    "num": 27,
    "q": "The main manifestation of pericarditis in rheumatic carditis is:",
    "opts": [
-    "A friction rub",
-    "A muffled first sound only",
     "Bradycardia",
+    "A muffled first sound only",
+    "A friction rub",
     "Hypertension"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "في التهاب القلب الروماتيزمي بتتأثر الصمامات المترالية والأبهريّة أكثر، والعلامات: تسرع نبض وتضخم قلب ولغط جديد وتغيرات في تخطيط القلب، والاحتكاك (friction rub) هو المظهر الرئيسي لالتهاب التامور، مع أصوات قلب مكتومة.",
    "wrong": "الخيار «بطء النبض» — التسرع هو المتوقع في التهاب القلب.",
    "ar": "المظهر الرئيسي لالتهاب التامور في التهاب القلب الروماتيزمي هو:"
@@ -472,11 +472,11 @@
    "q": "Erythema marginatum in rheumatic fever appears:",
    "opts": [
     "On the face and the palms of the hands only",
-    "On the trunk and inner limbs",
+    "On the scalp only",
     "On the palms and soles only",
-    "On the scalp only"
+    "On the trunk and inner limbs"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "الحمامى الحدودية: بقع غير مثيرة للحكة وغير محددة الملامح على الجذع والسطح الداخلي للأطراف، ومبتظهرش أبدًا على الوجه، وبتختفي تدريجيًا في فترة قصيرة.",
    "wrong": "الخيار «على الوجه فقط» — الوجه مستثنى صريحًا.",
    "ar": "تظهر الحمامى الحدودية في الحمى الروماتيزمية:"
@@ -488,12 +488,12 @@
    "num": 29,
    "q": "Subcutaneous nodules in rheumatic fever, when palpated, indicate:",
    "opts": [
-    "Penicillin allergy",
-    "A mild self-limited course",
     "Severe carditis",
+    "A mild self-limited course",
+    "Penicillin allergy",
     "Iron deficiency"
    ],
-   "ans": "C",
+   "ans": "A",
    "why": "العقد تحت الجلد صغيرة (0.5–1 سم) وصلبة وغير مؤلمة وغير ملتصقة بالجلد، وبتتحس على الأسطح الباسطة للمفاصل والرأس والنواتئ الشوكية، ووجودها بيشير لالتهاب قلب شديد أو نوبات متكررة، وبتختفي تدريجيًا بدون بقايا.",
    "wrong": "الخيار «مسار خفيف محدود ذاتيًا» — العكس؛ بتشير لشدة.",
    "ar": "عند تحسس العقيدات تحت الجلد في الحمى الروماتيزمية فإنها تشير إلى:"
@@ -505,15 +505,100 @@
    "num": 30,
    "q": "To prevent recurrence of rheumatic fever, the child receives:",
    "opts": [
-    "Monthly IM benzathine penicillin",
     "A single oral dose of aspirin repeated every month",
+    "Monthly IM benzathine penicillin",
     "Daily digoxin",
     "Yearly influenza vaccine"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "الوقاية من الانتكاس: حقنة عضلية شهرية من بنزاثين بنسلين، وفحص دوري بمزرعة الحلق، وعلاج مضاد للميكروبات عند اكتشاف التهاب بلعوم عقدي.",
    "wrong": "الخيار «جرعة أسبرين فموية واحدة» — الأسبرين للالتهاب مش للوقاية من الانتكاس.",
    "ar": "لمنع تكرار الحمى الروماتيزمية يتلقى الطفل:"
+  },
+  {
+   "k": "mcq",
+   "q": "Congenital heart disease occurs in about what percentage of children with Down syndrome?",
+   "opts": [
+    "5%",
+    "20%",
+    "50%",
+    "90%"
+   ],
+   "ans": "C",
+   "why": "حوالي 50% من أطفال متلازمة داون عندهم عيب قلبي خلقي، فكل طفل داون لازم يتفحص قلبه.",
+   "wrong": "النسب الأقل بتقلل من أهمية فحص القلب في متلازمة داون.",
+   "ar": "تحدث عيوب القلب الخلقية في حوالي كم نسبة من أطفال متلازمة داون؟",
+   "num": 31,
+   "id": "lec9-m31",
+   "lec": "lec9"
+  },
+  {
+   "k": "mcq",
+   "q": "Ventricular septal defect is more common in:",
+   "opts": [
+    "Only in preterm infants",
+    "Males",
+    "Both sexes equally",
+    "Females"
+   ],
+   "ans": "D",
+   "why": "من الكتاب: عيب الحاجز البطيني أكتر شيوعًا في الإناث، وبعض العيوب التانية زي تبدل الأوعية أكتر في الذكور.",
+   "wrong": "افتراض التساوي بيخليك تنسى الفروق بين الجنسين في أنواع العيوب.",
+   "ar": "عيب الحاجز البطيني أكثر شيوعًا في:",
+   "num": 32,
+   "id": "lec9-m32",
+   "lec": "lec9"
+  },
+  {
+   "k": "mcq",
+   "q": "A toddler with tetralogy of Fallot becomes cyanotic and prefers to squat. What does squatting do?",
+   "opts": [
+    "Raises systemic resistance and cuts the shunt",
+    "Lowers systemic resistance and increases the shunt",
+    "Increases the heart rate to improve output",
+    "Closes the ventricular septal defect"
+   ],
+   "ans": "A",
+   "why": "القرفصاء بتزود المقاومة الطرفية فيقل مرور الدم من اليمين للشمال ويزيد الدم للرئتين، فالزرقة بتتحسن.",
+   "wrong": "افتراض إنها بتزود الشنت بيقلب النتيجة، والواقع إنها بتقلله.",
+   "ar": "طفل طودلر مصاب برباعية فالو يصير مزرقًا ويفضل القرفصاء. ماذا يفعل القرفصاء؟",
+   "num": 33,
+   "id": "lec9-m33",
+   "lec": "lec9"
+  },
+  {
+   "k": "mcq",
+   "q": "How should digoxin be given to an infant?",
+   "opts": [
+    "Mixed with milk to improve absorption",
+    "On an empty stomach, not with milk",
+    "With a large volume of water",
+    "Only with meals"
+   ],
+   "ans": "B",
+   "why": "الديجوكسين بيتاخد على معدة فاضية، وخلطه باللبن أو الأكل بيقلل امتصاصه وبيغير مستواه في الدم.",
+   "wrong": "الخلط باللبن عادة مريحة لكنها بتقلل الفعالية وتخليك تشك في الجرعة.",
+   "ar": "كيف يُعطى الديجوكسين للرضيع؟",
+   "num": 34,
+   "id": "lec9-m34",
+   "lec": "lec9"
+  },
+  {
+   "k": "mcq",
+   "q": "The child vomits a digoxin dose. What should be done?",
+   "opts": [
+    "Give half the dose immediately",
+    "Give a second full dose immediately",
+    "Skip it; give the next on time",
+    "Stop digoxin permanently"
+   ],
+   "ans": "C",
+   "why": "لو الطفل رجّع الجرعة بنسيبها ونكمل على الميعاد التالي، لأن إعادة الجرعة بيعمل تسمم.",
+   "wrong": "إعطاء جرعة تانية أو نصف جرعة بيزود مستوى الديجوكسين ويعرض الطفل لبطء القلب والقيء.",
+   "ar": "تقيأ الطفل جرعة الديجوكسين. ماذا نفعل؟",
+   "num": 35,
+   "id": "lec9-m35",
+   "lec": "lec9"
   },
   {
    "id": "lec9-tf1",
@@ -531,28 +616,6 @@
    "k": "tf",
    "lec": "lec9",
    "num": 2,
-   "q": "Down syndrome is associated with congenital heart disease in about 50% of cases.",
-   "ans": "T",
-   "why": "العوامل الجينية الأولية تمثل 10%، ومتلازمة داون مرتبطة بعيوب القلب في 50% من حالاتها.",
-   "wrong": "لو قلت «غلط» يبقى فاتك نسبة الارتباط بداون.",
-   "ar": "ترتبط متلازمة داون بعيوب القلب الخلقية في حوالي 50% من الحالات."
-  },
-  {
-   "id": "lec9-tf3",
-   "k": "tf",
-   "lec": "lec9",
-   "num": 3,
-   "q": "Ventricular septal defect is more common in females.",
-   "ans": "T",
-   "why": "VSD وASD أكتر في الإناث، وTGA والعيوب الانسدادية اليسرى أكتر في الذكور.",
-   "wrong": "لو قلت «غلط» يبقى عكست توزيع الجنس.",
-   "ar": "عيب الحاجز البطيني أكثر شيوعًا في الإناث."
-  },
-  {
-   "id": "lec9-tf4",
-   "k": "tf",
-   "lec": "lec9",
-   "num": 4,
    "q": "In cyanotic congenital heart disease, oxygen-poor blood bypasses the lungs and enters the systemic circulation.",
    "ans": "T",
    "why": "العيوب المزرقة بتحويل من اليمين للشمال: الدم غير المؤكسج بيتجاوز الرئتين ويدخل الدورة الجهازية، فتظهر الزرقة.",
@@ -560,43 +623,10 @@
    "ar": "في عيوب القلب الخلقية المزرقة يتجاوز الدم غير المؤكسج الرئتين ويدخل الدورة الجهازية."
   },
   {
-   "id": "lec9-tf5",
+   "id": "lec9-tf3",
    "k": "tf",
    "lec": "lec9",
-   "num": 5,
-   "q": "A toddler with tetralogy of Fallot may prefer a knee-chest position.",
-   "ans": "T",
-   "why": "الأطفال الصغار بيفضلوا وضع الركوع على الصدر أو الجلوس وراس السرير مرفوعة 45 درجة، والكبار بيتعلموا القرفصاء لزيادة المقاومة الوعائية الجهازية وتحسين التدفق الرئوي.",
-   "wrong": "لو قلت «غلط» يبقى فاتك وضعية الراحة المميزة في فالو.",
-   "ar": "قد يفضل الطفل الصغير المصاب برباعية فالو وضع الركوع على الصدر."
-  },
-  {
-   "id": "lec9-tf6",
-   "k": "tf",
-   "lec": "lec9",
-   "num": 6,
-   "q": "Digoxin should be mixed with food or milk to improve absorption.",
-   "ans": "F",
-   "why": "ممنوع خلط الديجوكسين مع أي طعام أو سوائل، وبيتعطى في مواعيد منتظمة دقيقة.",
-   "wrong": "العبارة نصحت بالخلط، والصح عدم الخلط.",
-   "ar": "يجب خلط الديجوكسين مع الطعام أو اللبن لتحسين الامتصاص."
-  },
-  {
-   "id": "lec9-tf7",
-   "k": "tf",
-   "lec": "lec9",
-   "num": 7,
-   "q": "If the child vomits a digoxin dose, a second dose should be given.",
-   "ans": "F",
-   "why": "لو الطفل رجّع الجرعة ما بتتعادش، وممنوع مضاعفة الجرعات.",
-   "wrong": "العبارة أوصت بإعادة الجرعة، وده خطر سمية.",
-   "ar": "إذا قاء الطفل جرعة الديجوكسين يجب إعطاء جرعة ثانية."
-  },
-  {
-   "id": "lec9-tf8",
-   "k": "tf",
-   "lec": "lec9",
-   "num": 8,
+   "num": 3,
    "q": "The incidence of acute rheumatic fever is still high in developing countries because of overcrowding and poor socioeconomic conditions.",
    "ans": "T",
    "why": "الحدوث لسه عالي في الدول النامية بسبب الزحام في المعيشة وسوء المستوى الاجتماعي والاقتصادي والتعليمي.",
@@ -604,10 +634,10 @@
    "ar": "لا يزال حدوث الحمى الروماتيزمية الحادة مرتفعًا في الدول النامية بسبب الزحام وسوء الأحوال الاجتماعية والاقتصادية."
   },
   {
-   "id": "lec9-tf9",
+   "id": "lec9-tf4",
    "k": "tf",
    "lec": "lec9",
-   "num": 9,
+   "num": 4,
    "q": "During the acute febrile phase of rheumatic fever, bed rest is recommended.",
    "ans": "T",
    "why": "الراحة في السرير مطلوبة في المرحلة الحادة الحموية لتقليل تأثير الالتهاب على القلب وتقليل الاحتياجات الأيضية واستهلاك الأكسجين وتخفيف الحمل على القلب.",
@@ -615,10 +645,10 @@
    "ar": "يُنصح بالراحة في السرير خلال المرحلة الحادة المصحوبة بالحمى في الحمى الروماتيزمية."
   },
   {
-   "id": "lec9-tf10",
+   "id": "lec9-tf5",
    "k": "tf",
    "lec": "lec9",
-   "num": 10,
+   "num": 5,
    "q": "Overhydration should be avoided in rheumatic fever because hypervolemia increases the load on the heart.",
    "ans": "T",
    "why": "لازم سوائل كافية أثناء الحمى لمنع الجفاف، لكن الإفراط في السوائل ممنوع لأن زيادة حجم الدم بتحمل القلب أكثر.",
