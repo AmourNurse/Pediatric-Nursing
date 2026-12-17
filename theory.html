@@ -113,7 +113,6 @@ select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);bac
 .ayahcard .verse{position:relative;direction:rtl;font-family:"Noto Naskh Arabic","Traditional Arabic","Segoe UI Arabic",Georgia,serif;font-size:21px;line-height:2.1;font-weight:600;color:var(--brand);padding:0 6px}
 .ayahcard .cite{position:relative;display:inline-block;margin-top:10px;padding-top:8px;border-top:1px solid var(--line);direction:rtl;font-size:12.5px;color:var(--muted)}
 .lec.final{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand) inset}
-a.lec{text-decoration:none;color:var(--ink)}
 .lec.locked{opacity:.5;cursor:default;box-shadow:none}
 .lec.locked:hover{border-color:var(--line)}
 </style>
@@ -344,11 +343,6 @@ function renderHome(){
     }
     list.appendChild(fw);
   }
-  const ew=document.createElement('div'); ew.className='lecwrap';
-  const ea=document.createElement('a'); ea.className='lec'; ea.href='essays.html';
-  ea.innerHTML = `<span class="no">✎</span><span class="t"><b>Essay questions — Respiratory &amp; Urinary</b><small dir="rtl">أسئلة المقال المتوقعة — التنفسي والبولي</small></span>`+
-    `<span class="pg">pp. 42-63</span><span class="c">23</span>`;
-  ew.appendChild(ea); list.appendChild(ew);
   const fc=el('footCount'); if(fc) fc.textContent=DATA.items.filter(i=>i.lec!=='final').length;
 }
 let activeMode='study';
