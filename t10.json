@@ -12,12 +12,12 @@
    "num": 1,
    "q": "The central nervous system consists of:",
    "opts": [
-    "The cranial and spinal nerves",
     "The brain and spinal cord",
+    "The cranial and spinal nerves",
     "The sympathetic and parasympathetic nerves",
     "The meninges and cerebrospinal fluid"
    ],
-   "ans": "B",
+   "ans": "A",
    "why": "الجهاز العصبي المركزي = المخ والحبل الشوكي. والطرفي = الأعصاب القحفية والنخاعية، وفيها ألياف واردة بتنقل المعلومات للمركز وألياف صادرة بتنقلها منه.",
    "wrong": "الخيار «الأعصاب القحفية والنخاعية» — دي الجهاز العصبي الطرفي.",
    "ar": "يتكون الجهاز العصبي المركزي من:"
@@ -30,11 +30,11 @@
    "q": "The speech center is located in the:",
    "opts": [
     "Occipital lobe",
-    "Parietal lobe",
+    "Frontal lobe",
     "Temporal lobe",
-    "Frontal lobe"
+    "Parietal lobe"
    ],
-   "ans": "D",
+   "ans": "B",
    "why": "مراكز الحركة وحركة العين والكلام في الفص الجبهي، والمنطقة الحسية في الجداري، والسمع في الصدغي، والبصر في القذالي.",
    "wrong": "الخيار «الفص الصدغي» — ده مركز السمع.",
    "ar": "يقع مركز الكلام في:"
@@ -46,12 +46,12 @@
    "num": 3,
    "q": "The visual center is located in the:",
    "opts": [
-    "Occipital lobe",
-    "Frontal lobe of the cerebrum",
     "Parietal lobe",
+    "Frontal lobe of the cerebrum",
+    "Occipital lobe",
     "Temporal lobe"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "مركز البصر في الفص القذالي، والسمع في الصدغي، والحس في الجداري، والحركة والكلام في الجبهي.",
    "wrong": "الخيار «الفص الجبهي» — ده للحركة والكلام.",
    "ar": "يقع مركز البصر في:"
@@ -65,10 +65,10 @@
    "opts": [
     "24 segments",
     "12 segments",
-    "31 segments",
-    "40 segments"
+    "40 segments",
+    "31 segments"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "الحبل الشوكي 31 قطعة: 8 عنقية، و12 صدرية، و5 قطنية، و5 عجزية، و1 عصعصية.",
    "wrong": "الخيار «12 قطعة» — ده عدد الفقرات الصدرية فقط.",
    "ar": "عدد قطع الحبل الشوكي هو:"
@@ -80,12 +80,12 @@
    "num": 5,
    "q": "Cerebrospinal fluid performs all the following except:",
    "opts": [
-    "Carrying nutrients and removing waste",
+    "Producing red blood cells",
     "Cushioning the CNS from injury",
     "Regulating intracranial pressure",
-    "Producing red blood cells"
+    "Carrying nutrients and removing waste"
    ],
-   "ans": "D",
+   "ans": "A",
    "why": "السائل النخاعي سائل صافٍ عديم اللون بيحيط بالمخ والحبل الشوكي، وفيه بروتين وجلوكوز وإلكتروليتات وأكسجين وثاني أكسيد كربون، ووظائفه: حماية الجهاز العصبي من الإصابة، وتنظيم الضغط داخل الجمجمة، وتوصيل المواد الغذائية وإزالة الفضلات. تصنيع كريات الدم الحمراء مش من وظائفه.",
    "wrong": "الخيار «تنظيم الضغط داخل الجمجمة» — دي وظيفة مؤكدة للسائل النخاعي.",
    "ar": "يقوم السائل النخاعي بكل ما يلي ما عدا:"
@@ -97,12 +97,12 @@
    "num": 6,
    "q": "The subarachnoid space contains:",
    "opts": [
-    "Cerebrospinal fluid",
     "Blood from the dural sinuses",
+    "Cerebrospinal fluid",
     "Only air",
     "Lymph nodes"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "الأغشية السحائية تلاتة: الأم الجافية والعنكبوتية والحنون، والفراغ تحت العنكبوتية بيحتوي على السائل النخاعي.",
    "wrong": "الخيار «دم فقط» — الفراغ تحت العنكبوتية بيحتوي السائل النخاعي.",
    "ar": "يحتوي الفراغ تحت العنكبوتية على:"
@@ -132,11 +132,11 @@
    "q": "In non-communicating hydrocephalus there is:",
    "opts": [
     "Normal communication with blocked absorption",
-    "Blockage between the two CSF systems",
+    "Absence of the ventricles",
     "Overproduction of CSF only",
-    "Absence of the ventricles"
+    "Blockage between the two CSF systems"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "النوع غير المتصل: انسداد بين الجهاز البطيني والفراغ تحت العنكبوتية. والنوع المتصل: الاتصال طبيعي لكن الامتصاص متعطل بسبب آفات خلقية أو مكتسبة أو فرط إنتاج السائل.",
    "wrong": "الخيار «اتصال طبيعي مع امتصاص متعطل» — ده النوع المتصل.",
    "ar": "في استسقاء الرأس غير المتصل يوجد:"
@@ -166,11 +166,11 @@
    "q": "The most common cause of acquired hydrocephalus is:",
    "opts": [
     "Rubella infection",
-    "Congenital stenosis of the aqueduct only",
     "CNS infections like meningitis",
+    "Congenital stenosis of the aqueduct only",
     "Malnutrition"
    ],
-   "ans": "C",
+   "ans": "B",
    "why": "المكتسب أشهر أسبابه عدوى الجهاز العصبي المركزي زي التهاب السحايا البكتيري، والأورام، واضطرابات النزف، والنزف بعد الصدمات.",
    "wrong": "الخيار «التضيق الخلقي فقط» — ده سبب خلقي مش أشهر سبب مكتسب.",
    "ar": "أشهر أسباب استسقاء الرأس المكتسب هو:"
@@ -184,10 +184,10 @@
    "opts": [
     "A scalp infection only",
     "Normal development",
-    "Dehydration with sunken fontanel",
-    "Raised intracranial pressure"
+    "Raised intracranial pressure",
+    "Dehydration with sunken fontanel"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "في الرضاعة المبكرة: يافوخ مشدود وبارز، وزيادة قطر الرأس، وفروة رأس لامعة وأوردة بارزة، وتهيج أو خمول، ونقص مستوى الوعي، وقيء شائع.",
    "wrong": "الخيار «جفاف» — الجفاف بيعمل يافوخ غائر مش بارز.",
    "ar": "اليافوخ المشدود البارز في استسقاء الرأس في الرضاعة المبكرة يعني:"
@@ -200,11 +200,11 @@
    "q": "Frontal bossing and a high-pitched cry are signs of hydrocephalus in:",
    "opts": [
     "Early infancy",
-    "Late infancy",
+    "Adolescence",
     "School age",
-    "Adolescence"
+    "Late infancy"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "في الرضاعة المتأخرة: صرخة عالية النبرة، وبروز الجبهة (frontal bossing)، وصعوبة المص والتغذية، وإجهاد قلبي تنفسي (بطء نبض وارتفاع ضغط وتغير معدل التنفس).",
    "wrong": "الخيار «الرضاعة المبكرة» — دي علامات متأخرة.",
    "ar": "بروز الجبهة والصرخة عالية النبرة من علامات استسقاء الرأس في:"
@@ -216,12 +216,12 @@
    "num": 13,
    "q": "Projectile vomiting and papilledema in a child with hydrocephalus indicate:",
    "opts": [
-    "Iron deficiency",
-    "Gastrointestinal infection with diarrhea",
     "Increased intracranial pressure",
+    "Gastrointestinal infection with diarrhea",
+    "Iron deficiency",
     "Normal growth"
    ],
-   "ans": "C",
+   "ans": "A",
    "why": "في الأطفال: صداع جبهي شديد، وغثيان وقيء، وتهيج وعدم راحة، واضطراب المنعكسات والتوتر العضلي، وصعوبات بصرية ومشية، وعلامات زيادة الضغط داخل الجمجمة (يافوخ بارز، صداع، قيء نافوري، وذمة حليمة، تشوش رؤية، تغير النبض والضغط، تهيج).",
    "wrong": "الخيار «عدوى معوية» — القيء النافوري مع وذمة الحليمة علامة ضغط داخل الجمجمة.",
    "ar": "القيء النافوري ووذمة حليمة العصب البصري في طفل مصاب باستسقاء الرأس يعنيان:"
@@ -252,10 +252,10 @@
    "opts": [
     "Close the fontanel",
     "Remove the cerebral hemisphere",
-    "Decrease the head size",
-    "Bypass the block and shunt CSF"
+    "Bypass the block and shunt CSF",
+    "Decrease the head size"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "الهدف من الجراحة تجاوز نقطة الانسداد و/أو تحويل السائل الزائد، والتحويلة البطينية بتخفف السائل المتجمع، والتحويلة البطينية الصفاقية بتصرف السائل لتجويف الصفاق.",
    "wrong": "الخيار «إغلاق اليافوخ» — مش هدف الجراحة.",
    "ar": "الهدف من العلاج الجراحي لاستسقاء الرأس هو:"
@@ -267,12 +267,12 @@
    "num": 16,
    "q": "A ventriculo-peritoneal shunt drains cerebrospinal fluid into the:",
    "opts": [
-    "Peritoneal cavity",
+    "Bladder",
     "The right atrium of the heart",
     "Pleural cavity",
-    "Bladder"
+    "Peritoneal cavity"
    ],
-   "ans": "A",
+   "ans": "D",
    "why": "التحويلة البطينية الصفاقية بتصرف السائل النخاعي لتجويف الصفاق.",
    "wrong": "الخيار «الأذين الأيمن» — ده مسار تحويلة تانية مش المذكورة هنا.",
    "ar": "تصرف التحويلة البطينية الصفاقية السائل النخاعي إلى:"
@@ -284,12 +284,12 @@
    "num": 17,
    "q": "Medical treatment of hydrocephalus aims to:",
    "opts": [
-    "Increase CSF absorption instantly",
     "Decrease CSF production",
+    "Increase CSF absorption instantly",
     "Increase the head circumference",
     "Replace the CSF weekly"
    ],
-   "ans": "B",
+   "ans": "A",
    "why": "العلاج الدوائي بيقلل إنتاج السائل النخاعي بأدوية، ونجاحه عادةً لفترة قصيرة نسبيًا، وفي حالة العدوى بتتعطى جرعات كبيرة من المضادات الحيوية وريديًا أو مباشرة في البطينات.",
    "wrong": "الخيار «زيادة الامتصاص فورًا» — الأدوية بتقلل الإنتاج مش بتزود الامتصاص.",
    "ar": "يهدف العلاج الدوائي لاستسقاء الرأس إلى:"
@@ -301,12 +301,12 @@
    "num": 18,
    "q": "Head circumference in hydrocephalus is measured daily:",
    "opts": [
-    "Above eyebrows, around the occiput",
     "Around the neck just below the chin line",
+    "Above eyebrows, around the occiput",
     "From the nose to the occiput",
     "Across the cheeks only"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "قياس محيط الرأس يوميًا بمرور الشريط فوق الحاجبين مباشرة وحول أبرز جزء خلفي من الرأس، مع ملاحظة وتسجيل وإبلاغ علامات زيادة الضغط داخل الجمجمة.",
    "wrong": "الخيار «حول الرقبة» — القياس الصحيح للرأس مش الرقبة.",
    "ar": "يُقاس محيط الرأس في استسقاء الرأس يوميًا:"
@@ -320,10 +320,10 @@
    "opts": [
     "Keep the head unsupported",
     "Turn the head first then the body",
-    "Lift the child by the head",
-    "Move the head and body together"
+    "Move the head and body together",
+    "Lift the child by the head"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "من الرعاية العامة: تحريك الرأس والجسم مع بعض، ورعاية جيدة للجلد، والجلوس في كرسي هزاز بدعم للذراع، وتغذية كافية، ودعم الطفل والأهل.",
    "wrong": "الخيار «تحريك الرأس أولًا ثم الجسم» — ده خطر على الرقبة والرأس.",
    "ar": "عند تحريك طفل مصاب باستسقاء الرأس يجب على التمريض:"
@@ -337,10 +337,10 @@
    "opts": [
     "A chronic headache disorder",
     "A permanent loss of muscle power in one limb",
-    "A sudden transient loss of consciousness",
-    "A behavioral problem of childhood"
+    "A behavioral problem of childhood",
+    "A sudden transient loss of consciousness"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "التشنج نوبة مفاجئة، واحدة أو متكررة وعابرة، بفقدان لا إرادي للوعي ونشاط حركي متغير ووظيفة ذاتية مضطربة وإحساس مضطرب.",
    "wrong": "الخيار «فقد دائم للقوة العضلية» — التشنج عابر مش دائم.",
    "ar": "يُعرَّف التشنج بأنه:"
@@ -370,11 +370,11 @@
    "q": "During a seizure, the nurse must ensure that:",
    "opts": [
     "The child is given oral fluids",
-    "A tongue blade is placed between the teeth",
+    "Nothing is placed in the child's mouth",
     "The child is restrained tightly",
-    "Nothing is placed in the child's mouth"
+    "A tongue blade is placed between the teeth"
    ],
-   "ans": "D",
+   "ans": "B",
    "why": "أثناء التشنج ممنوع وضع أي شيء في فم الطفل، مع مراقبة الأكسجين ولون الطفل (لازم يبقى وردي) ومعدل النبض، وتجهيز جهاز شفط وأكسجين طوارئ.",
    "wrong": "الخيار «وضع شيء بين الأسنان» — خطر شديد وممنوع.",
    "ar": "أثناء التشنج يجب على التمريض التأكد من:"
@@ -387,11 +387,11 @@
    "q": "If a child begins a seizure while sitting in a wheelchair, the nurse should:",
    "opts": [
     "Hold the child upright in the chair",
-    "Ease the child down to the floor",
     "Give a sedative immediately",
+    "Ease the child down to the floor",
     "Place a spoon in the mouth"
    ],
-   "ans": "B",
+   "ans": "C",
    "why": "لو الطفل واقف أو قاعد على كرسي متحرك في بداية النوبة، بيتنزّل على الأرض بلطف عشان ما يقعش، ولو أمكن بيتحط بطانية تحته، والتمريض بيفضل مع الطفل ويخفف الملابس الضيقة ويرفع حواجز السرير.",
    "wrong": "الخيار «تثبيت الطفل في الكرسي» — خطر إصابة.",
    "ar": "إذا بدأ التشنج والطفل جالس على كرسي متحرك يجب على التمريض:"
@@ -405,10 +405,10 @@
    "opts": [
     "Regular sleep",
     "Quiet dim rooms with soft music",
-    "Flashing lights and loud noise",
-    "Soft music"
+    "Soft music",
+    "Flashing lights and loud noise"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "بيتجنب المواقف اللي معروف إنها بتحفز التشنج زي الأضواء الوامضة والضغط النفسي والصوت العالي، ومعاها إزالة المخاطر والأثاث وإبعاد الطفل عن الأشياء الحادة.",
    "wrong": "الخيار «الغرف الهادئة الخفيفة» — دي مريحة مش محفزة.",
    "ar": "أي موقف يجب تجنبه لأنه قد يحفز التشنج؟"
@@ -420,12 +420,12 @@
    "num": 25,
    "q": "Intravenous drugs for acute seizure control must be given:",
    "opts": [
-    "After the seizure ends",
+    "Very slowly",
     "As a rapid bolus",
     "By intramuscular route only",
-    "Very slowly"
+    "After the seizure ends"
    ],
-   "ans": "D",
+   "ans": "A",
    "why": "أدوية التشنج الوريدية بتتعطى ببطء شديد لتقليل خطر الانهيار التنفسي أو الدوري، مع تعليم الطفل والأهل ببرنامج الدواء والغرض من كل دواء ومواعيده.",
    "wrong": "الخيار «دفعة سريعة» — السريع خطر انهيار تنفسي.",
    "ar": "يجب إعطاء الأدوية الوريدية للسيطرة على التشنج الحاد:"
@@ -438,11 +438,11 @@
    "q": "The nurse's color observation during a seizure should confirm that the child is:",
    "opts": [
     "Pale",
-    "Cyanosed",
     "Pink",
+    "Cyanosed",
     "Flushed"
    ],
-   "ans": "C",
+   "ans": "B",
    "why": "المراقبة بتهدف للتأكد من أكسجة كافية: لون الطفل لازم يبقى وردي، ومعدل النبض طبيعي أو أعلى قليلًا من الطبيعي لعمره.",
    "wrong": "الخيار «مزرق» — الزرقة علامة نقص أكسجة تحتاج تدخل.",
    "ar": "يجب أن يؤكد مراقب لون الطفل أثناء التشنج أن الطفل:"
@@ -454,12 +454,12 @@
    "num": 27,
    "q": "Which equipment should be ready at the bedside of a child with seizures?",
    "opts": [
-    "Suction and oxygen set",
-    "A wheelchair and restraints",
     "A glucometer only",
+    "A wheelchair and restraints",
+    "Suction and oxygen set",
     "An enema set"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "لازم يكون جاهز جهاز شفط وطقم أكسجين للطوارئ عند سرير الطفل المصاب بالتشنجات.",
    "wrong": "الخيار «كرسي متحرك وأربطة تثبيت» — التثبيت ممنوع أثناء النوبة.",
    "ar": "أي معدات يجب أن تكون جاهزة بجوار سرير الطفل المصاب بالتشنجات؟"
@@ -472,11 +472,11 @@
    "q": "Side rails are kept raised in the care of a child with seizures to:",
    "opts": [
     "Restrict movement permanently",
-    "Avoid falls",
+    "Reduce medication doses",
     "Prevent speech",
-    "Reduce medication doses"
+    "Avoid falls"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "حواجز السرير مرفوعة لتجنب السقوط، مع إبعاد الأشياء الحادة والأثاث اللي ممكن يصطدم بها الطفل.",
    "wrong": "الخيار «تقييد الحركة بشكل دائم» — الهدف منع السقوط أثناء النوبة مش التقييد الدائم.",
    "ar": "تُرفع حواجز السرير في رعاية طفل مصاب بالتشنجات من أجل:"
@@ -488,12 +488,12 @@
    "num": 29,
    "q": "The child with seizures may fear having a seizure in front of friends because it means:",
    "opts": [
-    "Loss of hearing",
-    "Permanent loss of memory for recent events",
     "Loss of control of the body",
+    "Permanent loss of memory for recent events",
+    "Loss of hearing",
     "Inability to speak forever"
    ],
-   "ans": "C",
+   "ans": "A",
    "why": "الطفل ممكن يخاف من حدوث النوبة قدام أصحابه لأنها بمعنى فقد التحكم في حركات الجسم ومستوى الوعي، فلازم طمأنته هو وأسرته إن الالتزام بالأدوية بانتظام بيسيطر على التشنجات.",
    "wrong": "الخيار «فقد دائم للذاكرة» — مش ده مصدر الخوف المذكور.",
    "ar": "قد يخاف الطفل من حدوث النوبة أمام أصدقائه لأنها تعني:"
@@ -505,15 +505,100 @@
    "num": 30,
    "q": "Teaching the family about anti-seizure medication should include:",
    "opts": [
-    "The purpose and schedule of each drug",
     "Stopping the drug as soon as seizures stop",
+    "The purpose and schedule of each drug",
     "Doubling doses after a missed one",
     "Using the drug only during a seizure"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "التعليم بيتضمن الغرض من كل دواء وجدول إعطائه والالتزام بيه، لأن الالتزام المنتظم هو اللي بيسيطر على التشنجات.",
    "wrong": "الخيار «إيقاف الدواء عند توقف التشنجات» — خطر عودة النوبات.",
    "ar": "يجب أن يشمل تعليم الأسرة عن أدوية التشنج:"
+  },
+  {
+   "k": "mcq",
+   "q": "The spinal cord consists of how many segments?",
+   "opts": [
+    "33 segments including 14 thoracic",
+    "28 segments including 10 thoracic",
+    "31 segments including 12 thoracic",
+    "24 segments including 8 thoracic"
+   ],
+   "ans": "C",
+   "why": "الحبل الشوكي 31 قطعة، منها 8 عنقية و12 صدرية و5 قطنية و5 عجزية و1 عصعصية.",
+   "wrong": "الرقم الأقل أو الأكبر بيغير توزيع القطع، وده مهم في تحديد مستوى الإصابة.",
+   "ar": "من كم قطعة يتكون الحبل الشوكي؟",
+   "num": 31,
+   "id": "lec10-m31",
+   "lec": "lec10"
+  },
+  {
+   "k": "mcq",
+   "q": "What is the normal cerebrospinal fluid level?",
+   "opts": [
+    "400 to 500 ml/dl",
+    "5 to 15 ml/dl",
+    "150 to 300 ml/dl",
+    "50 to 130 ml/dl"
+   ],
+   "ans": "D",
+   "why": "المستوى الطبيعي للسائل الدماغي الشوكي من 50 لـ130 مل/دل حسب الكتاب.",
+   "wrong": "الأرقام الأقل أو الأعلى بتخليك تفسر نتيجة طبيعية كأنها غير طبيعية.",
+   "ar": "ما المستوى الطبيعي للسائل الدماغي الشوكي؟",
+   "num": 32,
+   "id": "lec10-m32",
+   "lec": "lec10"
+  },
+  {
+   "k": "mcq",
+   "q": "In communicating hydrocephalus:",
+   "opts": [
+    "The pathway between ventricles and subarachnoid space is open",
+    "The pathway between ventricles and subarachnoid space is blocked",
+    "The choroid plexus stops producing fluid",
+    "The skull sutures are fused before birth"
+   ],
+   "ans": "A",
+   "why": "في النوع المتصل المسار بين البطينات وتحت العنكبوتية مفتوح، والمشكلة في الامتصاص؛ أما الانسداد فيبقى غير متصل.",
+   "wrong": "عكس الوصف بيقلب نوع الاستسقاء، وده بيغير تفسير الأشعة والخطة.",
+   "ar": "في الاستسقاء الدماغي المتصل:",
+   "num": 33,
+   "id": "lec10-m33",
+   "lec": "lec10"
+  },
+  {
+   "k": "mcq",
+   "q": "What is true about medical treatment of hydrocephalus?",
+   "opts": [
+    "It cures hydrocephalus permanently in most children",
+    "Temporary; surgery is the definitive treatment",
+    "It replaces the need for a shunt",
+    "It is the only treatment used in infants"
+   ],
+   "ans": "B",
+   "why": "العلاج الدوائي بيقلل إفراز السائل بشكل مؤقت، والعلاج النهائي جراحي بتحويل السائل (شنت).",
+   "wrong": "الاعتماد على الدواء لوحده بيأخر الجراحة ويسمح بزيادة الضغط داخل الجمجمة.",
+   "ar": "ما الصحيح عن العلاج الدوائي للاستسقاء الدماغي؟",
+   "num": 34,
+   "id": "lec10-m34",
+   "lec": "lec10"
+  },
+  {
+   "k": "mcq",
+   "q": "How should restraints be used during a child's seizure?",
+   "opts": [
+    "They should be applied to the head only",
+    "They should hold the limbs firmly",
+    "They should be avoided",
+    "They should be used after the seizure"
+   ],
+   "ans": "C",
+   "why": "ممنوع تقييد الطفل أثناء التشنج، لأن التقييد بيكسر العظام ويسبب إصابات؛ المطلوب حماية الرأس وتفريغ المكان.",
+   "wrong": "التقييد بالقوة من الأخطاء الشائعة اللي بتسبب كسور وإصابات للطفل.",
+   "ar": "كيف تُستخدم أدوات التقييد أثناء تشنج الطفل؟",
+   "num": 35,
+   "id": "lec10-m35",
+   "lec": "lec10"
   },
   {
    "id": "lec10-tf1",
@@ -531,39 +616,6 @@
    "k": "tf",
    "lec": "lec10",
    "num": 2,
-   "q": "The spinal cord consists of 31 segments including 12 thoracic segments.",
-   "ans": "T",
-   "why": "31 قطعة: 8 عنقية و12 صدرية و5 قطنية و5 عجزية و1 عصعصية.",
-   "wrong": "لو قلت «غلط» يبقى محتاج تراجع توزيع القطع.",
-   "ar": "يتكون الحبل الشوكي من 31 قطعة منها 12 قطعة صدرية."
-  },
-  {
-   "id": "lec10-tf3",
-   "k": "tf",
-   "lec": "lec10",
-   "num": 3,
-   "q": "The normal level of cerebrospinal fluid is 50 to 130 ml/dl.",
-   "ans": "T",
-   "why": "المستوى الطبيعي للسائل النخاعي من 50 لـ 130 مل/دل، والزيادة عن كده بتشير لاستسقاء الرأس.",
-   "wrong": "لو قلت «غلط» يبقى فاتك الرقم المرجعي.",
-   "ar": "المستوى الطبيعي للسائل النخاعي من 50 إلى 130 مل/دل."
-  },
-  {
-   "id": "lec10-tf4",
-   "k": "tf",
-   "lec": "lec10",
-   "num": 4,
-   "q": "In communicating hydrocephalus the communication between the ventricles and the subarachnoid space is blocked.",
-   "ans": "F",
-   "why": "في النوع المتصل الاتصال طبيعي لكن الامتصاص هو اللي متعطل؛ والانسداد بين الجهاز البطيني وتحت العنكبوتية هو النوع غير المتصل.",
-   "wrong": "العبارة نسبت الانسداد للنوع المتصل، والصح العكس.",
-   "ar": "في استسقاء الرأس المتصل يكون الاتصال بين البطينات والفراغ تحت العنكبوتية مسدودًا."
-  },
-  {
-   "id": "lec10-tf5",
-   "k": "tf",
-   "lec": "lec10",
-   "num": 5,
    "q": "Bradycardia with hypertension in late infancy hydrocephalus is a sign of cardiopulmonary embarrassment.",
    "ans": "T",
    "why": "من علامات الرضاعة المتأخرة: إجهاد قلبي تنفسي يتمثل في بطء النبض وارتفاع الضغط وتغير معدل التنفس، مع صرخة عالية وبروز الجبهة وصعوبة التغذية.",
@@ -571,21 +623,10 @@
    "ar": "بطء النبض مع ارتفاع الضغط في استسقاء الرأس في الرضاعة المتأخرة علامة على إجهاد قلبي تنفسي."
   },
   {
-   "id": "lec10-tf6",
+   "id": "lec10-tf3",
    "k": "tf",
    "lec": "lec10",
-   "num": 6,
-   "q": "Medical therapy for hydrocephalus is usually successful for a long period of time.",
-   "ans": "F",
-   "why": "العلاج الدوائي لتقليل إنتاج السائل ناجح عادةً لفترة قصيرة نسبيًا، والجراحة هي الحل الأساسي.",
-   "wrong": "العبارة وصفت النجاح بالطويل، والصح أنه قصير نسبيًا.",
-   "ar": "العلاج الدوائي لاستسقاء الرأس ناجح عادةً لفترة طويلة من الزمن."
-  },
-  {
-   "id": "lec10-tf7",
-   "k": "tf",
-   "lec": "lec10",
-   "num": 7,
+   "num": 3,
    "q": "Massive doses of antibiotics may be given intravenously or directly into the ventricles in hydrocephalus with infection.",
    "ans": "T",
    "why": "في حالة العدوى بتتعطى جرعات كبيرة من المضادات الحيوية وريديًا أو مباشرة في البطينات.",
@@ -593,10 +634,10 @@
    "ar": "قد تُعطى جرعات كبيرة من المضادات الحيوية وريديًا أو مباشرة في البطينات في استسقاء الرأس المصحوب بعدوى."
   },
   {
-   "id": "lec10-tf8",
+   "id": "lec10-tf4",
    "k": "tf",
    "lec": "lec10",
-   "num": 8,
+   "num": 4,
    "q": "A blanket may be placed under the child during a seizure to reduce injury.",
    "ans": "T",
    "why": "من إجراءات السلامة: تنزيل الطفل على الأرض بلطف، ووضع بطانية تحته لو أمكن، والبقاء معه، وتخفيف الملابس الضيقة.",
@@ -604,21 +645,10 @@
    "ar": "يمكن وضع بطانية تحت الطفل أثناء التشنج لتقليل الإصابة."
   },
   {
-   "id": "lec10-tf9",
+   "id": "lec10-tf5",
    "k": "tf",
    "lec": "lec10",
-   "num": 9,
-   "q": "Restraints should be used to hold the child still during a seizure.",
-   "ans": "F",
-   "why": "التمريض بيمنع الطفل من إصابة رأسه بالأشياء الحادة وبيشيل المخاطر، لكن التثبيت العنيف أثناء النوبة مش من الإجراءات المذكورة، والصح تنزيله على الأرض بلطف ورفع حواجز السرير.",
-   "wrong": "العبارة أوصت بالتثبيت، وهو غير صحيح.",
-   "ar": "يجب استخدام الأربطة لتثبيت الطفل ساكنًا أثناء التشنج."
-  },
-  {
-   "id": "lec10-tf10",
-   "k": "tf",
-   "lec": "lec10",
-   "num": 10,
+   "num": 5,
    "q": "Regular medication helps control seizures and should be explained to the child and family.",
    "ans": "T",
    "why": "طمأنة الطفل والأسرة إن الالتزام بالأدوية بانتظام بيسيطر على التشنج، مع شرح الغرض من كل دواء وجدوله.",
