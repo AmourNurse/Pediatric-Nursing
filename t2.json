@@ -12,12 +12,12 @@
    "num": 1,
    "q": "Growth during the toddler stage is best described as:",
    "opts": [
-    "Faster than during infancy",
     "Slowing considerably compared with infancy",
+    "Faster than during infancy",
     "Equal to the growth rate at school age",
     "Absent until the second year"
    ],
-   "ans": "B",
+   "ans": "A",
    "why": "مرحلة الطودلر من سنة لـ 3 سنين، والنمو فيها بيقل بشكل واضح (slows considerably) مقارنة بالرضاعة.",
    "wrong": "«أسرع من الرضاعة» — العكس؛ أسرع فترة نمو هي الرضاعة والمراهقة، والطودلر فترة نمو بطيء.",
    "ar": "يوصف النمو في مرحلة الطودلر بأنه:"
@@ -30,11 +30,11 @@
    "q": "The average weight gain of a toddler per year is:",
    "opts": [
     "5 to 6 kg",
-    "3 to 4 kg",
+    "1.8 to 2.7 kg",
     "0.5 to 1 kg",
-    "1.8 to 2.7 kg"
+    "3 to 4 kg"
    ],
-   "ans": "D",
+   "ans": "B",
    "why": "الطودلر بيكسب من 1.8 لـ 2.7 كجم في السنة، وطوله بيزيد حوالي 7.5 سم في السنة.",
    "wrong": "«3–4 كجم» — أعلى من الطبيعي للطودلر، وأقرب لمعدلات عمر أكبر.",
    "ar": "متوسط زيادة وزن الطودلر سنويًا هو:"
@@ -46,12 +46,12 @@
    "num": 3,
    "q": "Using the formula for children over one year, the expected weight of a 3-year-old child is:",
    "opts": [
-    "14 kg",
-    "20 kg",
     "11 kg",
+    "20 kg",
+    "14 kg",
     "17 kg"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "القانون: العمر بالسنين × 2 + 8 = الوزن بالكجم. يعني 3 × 2 + 8 = 14 كجم.",
    "wrong": "«20 كجم» — ده ناتج لو جمعنا 8 على 12 أو حسبنا عمر أكبر. القانون: (العمر × 2) + 8.",
    "ar": "باستخدام قانون الوزن للأطفال أكبر من سنة، الوزن المتوقع لطفل عمره 3 سنوات هو:"
@@ -65,10 +65,10 @@
    "opts": [
     "12 cm",
     "2.5 cm",
-    "7.5 cm",
-    "5 cm"
+    "5 cm",
+    "7.5 cm"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "طول الطودلر بيزيد حوالي 7.5 سم في السنة، والزيادة بتحصل أساسًا في استطالة الساقين مش الجذع.",
    "wrong": "«12 سم» — زيادة كبيرة جدًا لهذا العمر؛ 7.5 سم هي الرقم المذكور.",
    "ar": "الزيادة المعتادة في طول الطودلر سنويًا حوالي:"
@@ -80,12 +80,12 @@
    "num": 5,
    "q": "Using the height formula for children over one year, the expected height of a 2-year-old child is:",
    "opts": [
-    "85 cm",
+    "90 cm",
     "80 cm",
     "100 cm",
-    "90 cm"
+    "85 cm"
    ],
-   "ans": "D",
+   "ans": "A",
    "why": "القانون: العمر بالسنين × 5 + 80 = الطول بالسنتيمتر. يعني 2 × 5 + 80 = 90 سم. ولاحظ إن طول الطفل عند سنتين بيساوي حوالي نص طوله لما يكبر.",
    "wrong": "«80 سم» — ده ناتج نسيان إضافة (العمر × 5).",
    "ar": "باستخدام قانون الطول للأطفال أكبر من سنة، الطول المتوقع لطفل عمره سنتان هو:"
@@ -97,12 +97,12 @@
    "num": 6,
    "q": "The total increase in head circumference during the second year is about:",
    "opts": [
-    "2.5 cm",
     "10 cm",
+    "2.5 cm",
     "5 cm",
     "0.5 cm"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "محيط الرأس بيزيد 2.5 سم إجمالًا في السنة التانية، وبعد كده المعدل بيقل لأقل من 1.25 سم في السنة لحد سن 5 سنين.",
    "wrong": "«5 سم» — أكبر من الزيادة الفعلية في السنة التانية.",
    "ar": "الزيادة الكلية في محيط الرأس خلال السنة الثانية حوالي:"
@@ -132,11 +132,11 @@
    "q": "By 2 years of age the toddler has how many primary teeth?",
    "opts": [
     "20 teeth",
-    "16 teeth",
+    "10 teeth",
     "12 teeth",
-    "10 teeth"
+    "16 teeth"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "عند سنتين الطودلر عنده 16 سن لبني، وبيوصل لـ 20 سن عند 30 شهر (سنتين ونص).",
    "wrong": "«20 سن» — ده عند 30 شهر، مش عند سنتين.",
    "ar": "عند عمر سنتين يكون لدى الطودلر:"
@@ -166,11 +166,11 @@
    "q": "Daytime control of the bladder in the toddler is usually achieved by:",
    "opts": [
     "36 to 40 months",
-    "12 to 18 months",
     "24 to 30 months",
+    "12 to 18 months",
     "6 months"
    ],
-   "ans": "C",
+   "ans": "B",
    "why": "التحكم في الأمعاء من 12–18 شهر (أو 24 شهر)، والتحكم النهاري في المثانة من 24–30 شهر.",
    "wrong": "«12–18 شهر» — ده توقيت التحكم في الأمعاء (bowel) مش المثانة.",
    "ar": "عادةً يتحقق التحكم النهاري في المثانة عند الطودلر في:"
@@ -184,10 +184,10 @@
    "opts": [
     "Riding a tricycle",
     "Jumping with both feet",
-    "Going up and down stairs with one foot per step",
-    "Walking alone and creeping upstairs"
+    "Walking alone and creeping upstairs",
+    "Going up and down stairs with one foot per step"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "عند 15 شهر: يمشي لوحده، يزحف على السلم، يقف لوحده من غير ما يقع، ويمسك الكوب بكل الصوابع.",
    "wrong": "«القفز بالقدمين» — ده عند 30 شهر.",
    "ar": "أي مهارة حركية يُتوقع ظهورها عند 15 شهرًا؟"
@@ -200,11 +200,11 @@
    "q": "Walking up and down stairs with one foot on each step belongs to which age?",
    "opts": [
     "18 months",
-    "30 months",
+    "15 months",
     "24 months",
-    "15 months"
+    "30 months"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "عند 30 شهر: يقفز بالقدمين، ينط من كرسي، يطلع وينزل السلم بقدم واحدة على كل درجة، ويشرب لوحده. أما 24 شهر فبقدمين على كل درجة.",
    "wrong": "«24 شهر» — في 24 شهر بيطلع وينزل بقدمين على كل درجة، والقدم الواحدة على كل درجة عند 30 شهر.",
    "ar": "صعود ونزول السلم بقدم واحدة على كل درجة يخص عمر:"
@@ -216,12 +216,12 @@
    "num": 13,
    "q": "Separation anxiety in the toddler is best described as:",
    "opts": [
-    "A sign of insecure attachment only",
-    "A sign of autistic spectrum disorder",
     "A new emotional finding while fear of strangers decreases",
+    "A sign of autistic spectrum disorder",
+    "A sign of insecure attachment only",
     "A regression to newborn behavior"
    ],
-   "ans": "C",
+   "ans": "A",
    "why": "الطودلر بيقل عنده الخوف من الغرباء لكن بيظهر عنده قلق الانفصال (separation anxiety)، ومعاه نوبات الغضب كتعبير عن الغضب.",
    "wrong": "«علامة اضطراب طيف التوحد» — ده سلوك تطوري طبيعي في مرحلة الطودلر، مش علامة مرضية.",
    "ar": "يوصف قلق الانفصال عند الطودلر بأنه:"
@@ -252,10 +252,10 @@
    "opts": [
     "No interest in other people",
     "Complete sharing with peers",
-    "Full understanding of others' viewpoints",
-    "Being very social but still egocentric"
+    "Being very social but still egocentric",
+    "Full understanding of others' viewpoints"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "الطودلر كائن اجتماعي جدًا لكنه لسه أناني/مركزي (egocentric)، وبيقلد الوالدين في الملابس وتنظيف البيت، وبيعرف جنسه.",
    "wrong": "«فهم كامل لوجهات نظر الآخرين» — ده مش بيحصل في السن ده، وده الفرق بينه وبين طفل ما قبل المدرسة اللي لسه egocentric برضه.",
    "ar": "يتميز التطور الاجتماعي للطودلر بـ:"
@@ -267,12 +267,12 @@
    "num": 16,
    "q": "The preschool stage covers the ages of:",
    "opts": [
-    "3 to 6 years",
+    "2 to 4 years",
     "1 to 3 years",
     "6 to 12 years",
-    "2 to 4 years"
+    "3 to 6 years"
    ],
-   "ans": "A",
+   "ans": "D",
    "why": "مرحلة ما قبل المدرسة من 3 لـ 6 سنين، والنمو فيها بطيء نسبيًا.",
    "wrong": "«1–3 سنين» — دي مرحلة الطودلر.",
    "ar": "تشمل مرحلة ما قبل المدرسة الأعمار من:"
@@ -284,12 +284,12 @@
    "num": 17,
    "q": "The preschooler gains approximately how much weight per year?",
    "opts": [
-    "1.8 to 2.7 kg",
     "2 to 3 kg",
+    "1.8 to 2.7 kg",
     "5 kg",
     "0.5 kg"
    ],
-   "ans": "B",
+   "ans": "A",
    "why": "طفل ما قبل المدرسة بيكسب 2–3 كجم في السنة، وطوله بيزيد 6.5–9 سم في السنة.",
    "wrong": "«1.8–2.7 كجم» — ده معدل الطودلر، وهو أقل.",
    "ar": "يكسب طفل ما قبل المدرسة سنويًا حوالي:"
@@ -301,12 +301,12 @@
    "num": 18,
    "q": "The average pulse rate of a preschooler is:",
    "opts": [
-    "100 beats per minute",
     "110 beats per minute",
+    "100 beats per minute",
     "80 beats per minute",
     "60 beats per minute"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "نبض ما قبل المدرسة 80–120 بمتوسط 100، والتنفس 20–30، والضغط 100/67 ± 24/25.",
    "wrong": "«110» — ده متوسط نبض الطودلر مش البري سكول.",
    "ar": "متوسط معدل النبض عند طفل ما قبل المدرسة هو:"
@@ -320,10 +320,10 @@
    "opts": [
     "Catching a ball with an extended arm",
     "Riding a bicycle",
-    "Walking on a balance beam",
-    "Riding a tricycle using pedals"
+    "Riding a tricycle using pedals",
+    "Walking on a balance beam"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "عند 3 سنين: يمشي على خط مستقيم وللخلف وعلى أطراف الصوابع، يرفس كرة، يسوق تريسيكل بالبدالات، ويقلع هدومه لوحده.",
    "wrong": "«المشي على عارضة توازن» — ده عند 5 سنين.",
    "ar": "أي مهارة حركية يُتوقع ظهورها عند 3 سنوات؟"
@@ -337,10 +337,10 @@
    "opts": [
     "5 years",
     "3 years",
-    "4 years",
-    "6 years"
+    "6 years",
+    "4 years"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "عند 4 سنين: يجري على أطراف الصوابع، ينط من أماكن أعلى، يمسك الكرة بذراع ممدودة وباليدين، يقص حول الصورة بمقص، ويستحم بمساعدة.",
    "wrong": "«3 سنين» — في 3 سنين بيسوق تريسيكل ويقلع هدومه، لكن المقص في 4 سنين.",
    "ar": "قص حول صورة بالمقص مهارة يُتوقع ظهورها عند:"
@@ -370,11 +370,11 @@
    "q": "Strong attachment to the parent of the opposite sex is characteristic of:",
    "opts": [
     "The adolescent",
-    "The toddler",
+    "The preschooler",
     "The school-age child",
-    "The preschooler"
+    "The toddler"
    ],
-   "ans": "D",
+   "ans": "B",
    "why": "من التطور الاجتماعي لما قبل المدرسة: التفكير والسلوك مركزي (egocentric) وغير قادر يشوف وجهة نظر الآخرين، وبيرتبط بقوة بالوالد من الجنس الآخر.",
    "wrong": "«الطودلر» — الطودلر بيقلد الوالدين وبيعرف جنسه، لكن الارتباط القوي بالوالد من الجنس الآخر صفة البري سكول.",
    "ar": "الارتباط القوي بالوالد من الجنس الآخر صفة مميزة لـ:"
@@ -387,17 +387,17 @@
    "q": "The school-age period is characterized by:",
    "opts": [
     "Very rapid growth between 6 and 12 years",
-    "Gradual growth between 6 and 12 years",
     "Growth spurt at 8 years",
+    "Gradual growth between 6 and 12 years",
     "Cessation of growth"
    ],
-   "ans": "B",
+   "ans": "C",
    "why": "مرحلة سن المدرسة من 6 لـ 12 سنة، وبتتميز بنمو تدريجي (gradual growth).",
    "wrong": "«نمو سريع جدًا» — النمو التدريجي هو السمة، والنمو السريع بيبقى في الرضاعة والمراهقة.",
    "ar": "تتميز مرحلة سن المدرسة بـ:"
   },
   {
-   "id": "lec2-m25",
+   "id": "lec2-m24",
    "k": "mcq",
    "lec": "lec2",
    "num": 24,
@@ -414,58 +414,58 @@
    "ar": "بين 6 و12 سنة يزيد طول الطفل بمتوسط:"
   },
   {
-   "id": "lec2-m26",
+   "id": "lec2-m25",
    "k": "mcq",
    "lec": "lec2",
    "num": 25,
    "q": "Permanent teeth in the school-age child begin to erupt at:",
    "opts": [
-    "10 years, all at once",
-    "4 years, in reverse order of loss",
     "6 years, usually in the same order the primary teeth were lost",
+    "4 years, in reverse order of loss",
+    "10 years, all at once",
     "12 years, after all primary teeth are lost"
    ],
-   "ans": "C",
+   "ans": "A",
    "why": "الأسنان الدائمة بتبدأ في مرحلة سن المدرسة من سن 6 سنوات، وعادةً بنفس الترتيب اللي بتقع بيه الأسنان اللبنية.",
    "wrong": "«12 سنة بعد وقوع كل اللبنية» — التسنين الدائم بيبدأ من 6 سنين، مش بعد سقوط كل اللبنية.",
    "ar": "تبدأ الأسنان الدائمة عند طفل سن المدرسة في الظهور:"
   },
   {
-   "id": "lec2-m27",
+   "id": "lec2-m26",
    "k": "mcq",
    "lec": "lec2",
    "num": 26,
    "q": "The pulse rate of the school-age child is:",
    "opts": [
-    "90 ± 15 beats/min",
     "110 ± 10 beats/min",
+    "90 ± 15 beats/min",
     "60 to 80 beats/min",
     "140 beats/min"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "نبض سن المدرسة 90 ± 15 (يعني 75–105)، والتنفس 21 ± 3 (18–24)، والضغط 100/60 ± 16/10.",
    "wrong": "«60–80» — ده معدل البالغ/المراهق مش سن المدرسة.",
    "ar": "معدل النبض عند طفل سن المدرسة هو:"
   },
   {
-   "id": "lec2-m28",
+   "id": "lec2-m27",
    "k": "mcq",
    "lec": "lec2",
    "num": 27,
    "q": "By 12 years, the school-age child's emotional development includes:",
    "opts": [
     "Frequent temper tantrums",
-    "Ability to control anger",
     "Complete dependence on parents",
+    "Ability to control anger",
     "No interest in peers"
    ],
-   "ans": "B",
+   "ans": "C",
    "why": "من التطور العاطفي: يخاف من الإصابة والظلام، بيغير من الإخوة (خصوصًا 6–8 سنين)، فضولي، وعنده نوبات غضب قصيرة عند 10 سنين لكن بيقدر يتحكم في غضبه عند 12 سنة.",
    "wrong": "«نوبات غضب متكررة» — دي في سن أصغر؛ عند 12 سنة بيتحكم في غضبه.",
    "ar": "عند 12 سنة، يشمل التطور العاطفي لطفل سن المدرسة:"
   },
   {
-   "id": "lec2-m29",
+   "id": "lec2-m28",
    "k": "mcq",
    "lec": "lec2",
    "num": 28,
@@ -473,16 +473,16 @@
    "opts": [
     "Begins with menarche in girls and ends at 16 in boys",
     "Begins at 13 years and ends at 18 in everyone",
-    "Begins with secondary sex characteristics and ends with completed somatic growth and psychological maturity",
-    "Starts at 10 years and ends when school finishes"
+    "Starts at 10 years and ends when school finishes",
+    "Begins with secondary sex characteristics and ends with completed somatic growth and psychological maturity"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "المراهقة فترة انتقالية من الطفولة للبلوغ، بتبدأ بظهور صفات الجنس الثانوية وتنتهي باكتمال النمو الجسدي والنضج النفسي.",
    "wrong": "«من 13 لـ 18 عند الجميع» — أعمار تقريبية بس مش تعريف؛ التعريف مرتبط بالصفات الثانوية والنضج.",
    "ar": "تُعرَّف المراهقة بأنها فترة انتقالية:"
   },
   {
-   "id": "lec2-m30",
+   "id": "lec2-m29",
    "k": "mcq",
    "lec": "lec2",
    "num": 29,
@@ -499,21 +499,95 @@
    "ar": "أي عبارة صحيحة عن طفرة نمو المراهق؟"
   },
   {
+   "k": "mcq",
+   "q": "Which rule relates the adult height to the child's height at 2 years?",
+   "opts": [
+    "About half the height at 2 years",
+    "About twice the height at 2 years",
+    "Three times the height at 2 years",
+    "The height at 2 years plus 50 cm"
+   ],
+   "ans": "B",
+   "why": "من قواعد النمو: طول الشخص البالغ بيساوي تقريبًا ضعف طوله عند سنتين.",
+   "wrong": "المضاعفة هي القاعدة، وأي حساب تاني بيطلع رقم بعيد عن المتوقع.",
+   "ar": "أي قاعدة تربط طول البالغ بطول الطفل عند سنتين؟",
+   "num": 30,
+   "id": "lec2-m30",
+   "lec": "lec2"
+  },
+  {
+   "k": "mcq",
+   "q": "At what age does growth in height stop in females and in males?",
+   "opts": [
+    "14-15 years in females and 16-17 years in males",
+    "18-20 years in females and 16-17 years in males",
+    "16-17 years in females and 18-20 years in males",
+    "20-22 years in both sexes"
+   ],
+   "ans": "C",
+   "why": "الطول بيتوقف عند البنات 16-17 سنة وعند الأولاد 18-20 سنة، وده متسق مع إن طفرة نمو البنات أبكر.",
+   "wrong": "عكس الأرقام بيوحي إن الأولاد بيقفوا نموهم الأول، والصح إنهم بيكملوا سنتين أكتر.",
+   "ar": "في أي سن يتوقف النمو في الطول عند الإناث وعند الذكور؟",
+   "num": 31,
+   "id": "lec2-m31",
+   "lec": "lec2"
+  },
+  {
+   "k": "mcq",
+   "q": "Which statement about control in the toddler is correct?",
+   "opts": [
+    "Daytime bladder control comes before bowel control",
+    "Bladder control is complete before one year",
+    "Both controls appear together at 18 months",
+    "Bowel control comes before daytime bladder control"
+   ],
+   "ans": "D",
+   "why": "التحكم في الأمعاء بييجي الأول (12-24 شهر)، والتحكم النهاري في المثانة بعده (24-30 شهر).",
+   "wrong": "البدء بالبول قبل البراز بيأخر التدريب، لأن الطفل مش جاهز للتحكم في المثانة لسه.",
+   "ar": "أي عبارة عن التحكم عند الطودلر صحيحة؟",
+   "num": 32,
+   "id": "lec2-m32",
+   "lec": "lec2"
+  },
+  {
+   "k": "mcq",
+   "q": "Which statement about the preschooler's thinking is correct?",
+   "opts": [
+    "The preschooler is still egocentric",
+    "The preschooler can see other people's viewpoints",
+    "Egocentrism disappears at 3 years of age",
+    "The preschooler understands other children's feelings fully"
+   ],
+   "ans": "A",
+   "why": "البري سكول لسه مركزي في تفكيره وسلوكه ومش قادر يشوف وجهة نظر الآخرين، وده اللي بيفسر أنانيته الظاهرة.",
+   "wrong": "توقع إنه شايف وجهة نظر غيره بيخليك تطلب منه حاجة فوق قدرته في السن ده.",
+   "ar": "أي عبارة عن تفكير طفل ما قبل المدرسة صحيحة؟",
+   "num": 33,
+   "id": "lec2-m33",
+   "lec": "lec2"
+  },
+  {
+   "k": "mcq",
+   "q": "Which pulse rate is expected in the adolescent?",
+   "opts": [
+    "90 ± 15 per minute",
+    "60-80 per minute",
+    "100 per minute",
+    "110 per minute"
+   ],
+   "ans": "B",
+   "why": "في المراهقة النبض بيوصل لقيمة البالغ 60-80 في الدقيقة، والتنفس 16-20.",
+   "wrong": "الـ90 والـ100 دول قيم سن المدرسة والطودلر، والقيمة الأقل هي اللي بتدل على المراهقة.",
+   "ar": "أي معدل نبض يُتوقع في المراهق؟",
+   "num": 34,
+   "id": "lec2-m34",
+   "lec": "lec2"
+  },
+  {
    "id": "lec2-tf1",
    "k": "tf",
    "lec": "lec2",
    "num": 1,
-   "q": "Adult height is about twice the child's height at 2 years of age.",
-   "ans": "T",
-   "why": "من قواعد النمو: طول الشخص البالغ بيساوي تقريبًا ضعف طوله عند سنتين.",
-   "wrong": "لو قلت «غلط» يبقى فاتك واحد من أشهر أرقام محاضرة النمو.",
-   "ar": "طول الشخص البالغ يساوي تقريبًا ضعف طول الطفل عند عمر سنتين."
-  },
-  {
-   "id": "lec2-tf2",
-   "k": "tf",
-   "lec": "lec2",
-   "num": 2,
    "q": "The anterior fontanel closes between 12 and 18 months of age.",
    "ans": "T",
    "why": "اليافوخ الأمامي بيتقفل من 12 لـ 18 شهر، وده متسق مع محاضرة النمو.",
@@ -521,21 +595,10 @@
    "ar": "يُغلق اليافوخ الأمامي بين 12 و18 شهرًا من العمر."
   },
   {
-   "id": "lec2-tf3",
+   "id": "lec2-tf2",
    "k": "tf",
    "lec": "lec2",
-   "num": 3,
-   "q": "Bowel control in the toddler usually comes after daytime bladder control.",
-   "ans": "F",
-   "why": "التحكم في الأمعاء بيجي الأول (12–18 أو 24 شهر)، والتحكم النهاري في المثانة بعده (24–30 شهر).",
-   "wrong": "العبارة عكست الترتيب: الأمعاء الأول ثم المثانة نهارًا.",
-   "ar": "عادةً يأتي التحكم في الأمعاء عند الطودلر بعد التحكم النهاري في المثانة."
-  },
-  {
-   "id": "lec2-tf4",
-   "k": "tf",
-   "lec": "lec2",
-   "num": 4,
+   "num": 2,
    "q": "At 24 months the toddler goes up and down stairs alone with two feet on each step.",
    "ans": "T",
    "why": "عند 24 شهر: يطلع وينزل السلم لوحده بقدمين على كل درجة، يمشي بمشية كعب-صوابع، يمسك الكوب بإيد واحدة، ويقلع معظم هدومه.",
@@ -543,10 +606,10 @@
    "ar": "عند 24 شهرًا يصعد وينزل الطودلر السلم بمفرده بقدمين على كل درجة."
   },
   {
-   "id": "lec2-tf5",
+   "id": "lec2-tf3",
    "k": "tf",
    "lec": "lec2",
-   "num": 5,
+   "num": 3,
    "q": "The preschooler's height increases 6.5 to 9 cm per year.",
    "ans": "T",
    "why": "طول ما قبل المدرسة بيزيد 6.5–9 سم في السنة، ووزنه 2–3 كجم في السنة.",
@@ -554,21 +617,10 @@
    "ar": "يزيد طول طفل ما قبل المدرسة من 6.5 إلى 9 سم سنويًا."
   },
   {
-   "id": "lec2-tf6",
+   "id": "lec2-tf4",
    "k": "tf",
    "lec": "lec2",
-   "num": 6,
-   "q": "The preschooler is able to see others' viewpoints and is no longer egocentric.",
-   "ans": "F",
-   "why": "البري سكول لسه مركزي في تفكيره وسلوكه وغير قادر يشوف وجهة نظر الآخرين.",
-   "wrong": "العبارة نسبت له قدرة معرفية مش موجودة في السن ده.",
-   "ar": "يستطيع طفل ما قبل المدرسة رؤية وجهات نظر الآخرين ولم يعد مركزيًا."
-  },
-  {
-   "id": "lec2-tf7",
-   "k": "tf",
-   "lec": "lec2",
-   "num": 7,
+   "num": 4,
    "q": "The school-age child becomes peer oriented and joins formal and informal groups.",
    "ans": "T",
    "why": "من التطور الاجتماعي في سن المدرسة: بيحب يلعب مع أطفال تانيين، بيصر إنه يكون الأول، بيتحول للاتجاه للرفاق (peer oriented)، بيحسّن علاقته بالإخوة، بيحترم الوالدين، وبينضم لمجموعات رسمية وغير رسمية.",
@@ -576,37 +628,15 @@
    "ar": "يتجه طفل سن المدرسة إلى الرفاق وينضم لمجموعات رسمية وغير رسمية."
   },
   {
-   "id": "lec2-tf8",
+   "id": "lec2-tf5",
    "k": "tf",
    "lec": "lec2",
-   "num": 8,
-   "q": "The adolescent's pulse rate reaches the adult value of 60 to 80 beats per minute.",
-   "ans": "T",
-   "why": "في المراهقة النبض بيوصل لقيمة البالغ 60–80، والتنفس 16–20 في الدقيقة.",
-   "wrong": "لو قلت «غلط» يبقى نسيت إن النبض بيقل مع التقدم في العمر لحد قيمة البالغ.",
-   "ar": "يصل معدل نبض المراهق إلى قيمة البالغ 60–80 نبضة في الدقيقة."
-  },
-  {
-   "id": "lec2-tf9",
-   "k": "tf",
-   "lec": "lec2",
-   "num": 9,
+   "num": 5,
    "q": "By the age of 13, the adolescent triples his birth length.",
    "ans": "T",
    "why": "عند 13 سنة المراهق بيبقى طوله 3 أضعاف طوله عند الولادة، والأولاد بيكسبوا 10–30 سم في الطول.",
    "wrong": "لو قلت «غلط» يبقى فاتك رقم التضعيف الثلاثي للطول عند 13 سنة.",
    "ar": "عند عمر 13 سنة يصبح طول المراهق ثلاثة أمثال طوله عند الولادة."
-  },
-  {
-   "id": "lec2-tf10",
-   "k": "tf",
-   "lec": "lec2",
-   "num": 10,
-   "q": "Growth in height ceases at 16 to 17 years in females and 18 to 20 years in males.",
-   "ans": "T",
-   "why": "توقف النمو في الطول عند البنات 16–17 سنة، وعند الأولاد 18–20 سنة، وده متسق مع إن طفرة النمو عند البنات أبكر.",
-   "wrong": "لو قلت «غلط» يبقى عكست بين الجنسين؛ البنات بيتوقفوا أبكر.",
-   "ar": "يتوقف النمو في الطول عند الإناث في 16–17 سنة وعند الذكور في 18–20 سنة."
   },
   {
    "id": "lec2-mat1",
