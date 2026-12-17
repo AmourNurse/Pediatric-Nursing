@@ -12,12 +12,12 @@
    "num": 1,
    "q": "A high-risk neonate is defined as:",
    "opts": [
-    "Any baby born by cesarean section after a prolonged second stage of labor",
     "Any baby exposed to a condition that endangers the survival rate",
+    "Any baby born by cesarean section after a prolonged second stage of labor",
     "Any baby weighing less than 4 kg",
     "Any baby admitted to a nursery"
    ],
-   "ans": "B",
+   "ans": "A",
    "why": "المولود عالي الخطورة هو أي طفل اتعرض لحالة بتعرّض معدل بقائه للخطر (survival rate at danger).",
    "wrong": "«أي طفل اتولد بعملية قيصرية» — القيصرية عامل خطر من عوامل الولادة، لكن التعريف أوسع من كده.",
    "ar": "يُعرَّف المولود عالي الخطورة بأنه:"
@@ -30,11 +30,11 @@
    "q": "Which maternal condition is listed as a cause of high-risk pregnancy?",
    "opts": [
     "Exclusive breastfeeding during the first six months of life",
-    "Maternal age of 25 years",
+    "Toxemias and placental insufficiency",
     "Normal vaginal delivery",
-    "Toxemias and placental insufficiency"
+    "Maternal age of 25 years"
    ],
-   "ans": "D",
+   "ans": "B",
    "why": "من عوامل الحمل عالي الخطورة: التسمم (toxemias)، وقصور المشيمة، ونقص الرعاية قبل الولادة، والظروف الاجتماعية والاقتصادية المنخفضة اللي بتؤدي لعدوى أو سوء تغذية الأم.",
    "wrong": "«عمر الأم 25 سنة» — مش عامل خطر مذكور.",
    "ar": "أي حالة للأم تُذكر كسبب لحمل عالي الخطورة؟"
@@ -46,12 +46,12 @@
    "num": 3,
    "q": "Premature rupture of membranes, obstructed labor and cesarean section are examples of:",
    "opts": [
-    "Complications of labor leading to a high-risk neonate",
-    "Maternal medical illnesses such as diabetes and heart disease",
     "Neonatal factors",
+    "Maternal medical illnesses such as diabetes and heart disease",
+    "Complications of labor leading to a high-risk neonate",
     "Congenital anomalies"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "مضاعفات الولادة زي تمزق الأغشية المبكر (PROM)، والولادة المتعسرة، والقيصرية من عوامل الخطورة على المولود.",
    "wrong": "«أمراض الأم الطبية» — دي السكر وأمراض القلب والكلى، أما PROM والتعسر والقيصرية فمضاعفات ولادة.",
    "ar": "تمزق الأغشية المبكر والولادة المتعسرة والقيصرية أمثلة على:"
@@ -65,10 +65,10 @@
    "opts": [
     "Extremely low birth weight",
     "Low birth weight only",
-    "Very low birth weight",
-    "Normal birth weight"
+    "Normal birth weight",
+    "Very low birth weight"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "التصنيف بالوزن: أقل من 2500 جم = LBW، وأقل من 1500 جم = VLBW، وأقل من 1000 جم = ELBW. فالـ 1200 جم يقع في VLBW.",
    "wrong": "«ELBW» — دي لأقل من 1000 جم، والطفل وزنه 1200.",
    "ar": "مولود وزنه 1200 جرام يُصنَّف على أنه:"
@@ -80,12 +80,12 @@
    "num": 5,
    "q": "An infant born before completion of 37 weeks of gestation, regardless of birth weight, is called:",
    "opts": [
-    "Small for gestational age with a birth weight below the tenth centile",
+    "Preterm (premature) infant",
     "Post-term infant",
     "Full-term infant",
-    "Preterm (premature) infant"
+    "Small for gestational age with a birth weight below the tenth centile"
    ],
-   "ans": "D",
+   "ans": "A",
    "why": "المبتسر (preterm) هو اللي بيتولد قبل اكتمال 37 أسبوع حمل بغض النظر عن وزن الولادة. والمكتمل من 38 لـ 42 أسبوع، وما بعد الميعاد بعد 42 أسبوع.",
    "wrong": "«صغير بالنسبة لعمر الحمل» — ده تصنيف تاني مالوش علاقة بعمر الحمل في المحاضرة.",
    "ar": "الطفل المولود قبل اكتمال 37 أسبوعًا من الحمل، بغض النظر عن وزن الولادة، يُسمى:"
@@ -97,12 +97,12 @@
    "num": 6,
    "q": "Which of the following is one of the common neonatal respiratory disorders?",
    "opts": [
-    "Meconium aspiration syndrome with respiratory distress after birth",
     "Necrotizing enterocolitis",
+    "Meconium aspiration syndrome with respiratory distress after birth",
     "Pyloric stenosis",
     "Kernicterus"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "أشهر اضطرابات التنفس عند المولود: متلازمة الضائقة التنفسية (RDS/HMD)، والتنفس السريع العابر (TTN)، ومتلازمة استنشاق العقي (MAS)، وانقطاع النفس (apnea).",
    "wrong": "«الكرنكتيروس» — ده مضاعفة للصفراء الشديدة مش اضطراب تنفسي.",
    "ar": "أي مما يلي يُعد من أشهر اضطرابات الجهاز التنفسي عند المولود؟"
@@ -132,11 +132,11 @@
    "q": "In grade II respiratory distress of the newborn you expect:",
    "opts": [
     "Central cyanosis with disturbed consciousness and poor perfusion",
-    "Nasal flaring plus intercostal and substernal retractions",
+    "No signs at all",
     "Expiratory grunting alone",
-    "No signs at all"
+    "Nasal flaring plus intercostal and substernal retractions"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "درجات الضائقة: الأولى معدل تنفس >60 مع تفلطح الأنف، والتانية تزيد عليها انسحابات بين الضلوع وتحتها، والتالتة تزيد شخير عند الزفير، والرابعة تزيد زرقة مركزية واضطراب الوعي.",
    "wrong": "«شخير عند الزفير لوحده» — الشخير بيظهر في الدرجة الثالثة، والدرجة التانية انسحابات.",
    "ar": "في الدرجة الثانية من الضائقة التنفسية للمولود تتوقع:"
@@ -166,11 +166,11 @@
    "q": "In the management of RDS, oxygen is preferably given as:",
    "opts": [
     "Room air only",
-    "100% cold oxygen by mask",
     "30 to 40% heated and humidified oxygen by head box",
+    "100% cold oxygen by mask",
     "Oxygen only after surfactant replacement therapy has failed"
    ],
-   "ans": "C",
+   "ans": "B",
    "why": "بيتعطى أكسجين مُدفأ ومرطّب بنسبة 30–40% عن طريق صندوق الرأس (head box)، ومعاه دعم حراري وتغذية وريدية، والعلاج النوعي استبدال السرفكتانت عن طريق الأنبوبة الرغامية.",
    "wrong": "«أكسجين 100% بارد بالماسك» — التركيز والنوع غير مناسبين؛ المطلوب 30–40% مدفأ ومرطب.",
    "ar": "في علاج متلازمة الضائقة التنفسية يُفضَّل إعطاء الأكسجين على هيئة:"
@@ -184,10 +184,10 @@
    "opts": [
     "By intramuscular injection into the thigh after birth",
     "Orally with feeds",
-    "Subcutaneously",
-    "Through an endotracheal tube"
+    "Through an endotracheal tube",
+    "Subcutaneously"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "استبدال السرفكتانت بيتعمل عن طريق الأنبوبة الرغامية (ET tube) مباشرة للممرات الهوائية.",
    "wrong": "«تحت الجلد» — مفيش سرفكتانت بيتعطى تحت الجلد؛ لازم يوصل للممرات الهوائية.",
    "ar": "يُعطى السرفكتانت في متلازمة الضائقة التنفسية:"
@@ -200,11 +200,11 @@
    "q": "Clinical jaundice in the neonate is diagnosed when total serum bilirubin is at least:",
    "opts": [
     "2 mg/dl",
-    "7 mg/dl",
+    "20 mg/dl",
     "12 mg/dl",
-    "20 mg/dl"
+    "7 mg/dl"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "الصفراء الإكلينيكية بتتشخص لما إجمالي البيليروبين في الدم يوصل 7 مجم/دل أو أكتر، وبتظهر كاصفرار للجلد والأغشية المخاطية.",
    "wrong": "«12» — ده حد فرط البيليروبين في المولود المكتمل، لكن تشخيص الاصفرار الإكلينيكي يبدأ من 7.",
    "ar": "تُشخَّص الصفراء الإكلينيكية عند المولود عندما يكون إجمالي البيليروبين في الدم على الأقل:"
@@ -216,12 +216,12 @@
    "num": 13,
    "q": "Hyperbilirubinemia is defined as serum bilirubin of at least 12.9 mg/dl in:",
    "opts": [
-    "All newborns regardless of feeding",
-    "Preterm breast-fed infants",
     "Full-term formula-fed infants",
+    "Preterm breast-fed infants",
+    "All newborns regardless of feeding",
     "Infants older than one month"
    ],
-   "ans": "C",
+   "ans": "A",
    "why": "التعريف: 12.9 مجم/دل أو أكتر في المولود المكتمل اللي بيتغذى باللبن الصناعي، أو 15 مجم/دل أو أكتر في المبتسر اللي بيتغذى بالرضاعة الطبيعية.",
    "wrong": "«المبتسر المرضع طبيعيًا» — حده 15 مجم/دل مش 12.9.",
    "ar": "يُعرَّف فرط البيليروبين بأنه بيليروبين في الدم لا يقل عن 12.9 مجم/دل في:"
@@ -252,10 +252,10 @@
    "opts": [
     "By the end of the second month of life",
     "24 hours",
-    "4 weeks",
-    "6 to 8 days, possibly up to 14 days"
+    "6 to 8 days, possibly up to 14 days",
+    "4 weeks"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "في المكتمل السليم: بتظهر في اليوم 2–3 وبتختفي عادةً في 6–8 أيام، وممكن تفضل لحد 14 يوم، وبحد أقصى للبيليروبين أقل من 12 مجم/دل.",
    "wrong": "«24 ساعة» — الظهور في أول 24 ساعة ده صفراء مرضية مش فسيولوجية.",
    "ar": "الصفراء الفسيولوجية في المولود المكتمل السليم تظهر في اليوم 2–3 وتختفي عادةً في:"
@@ -267,12 +267,12 @@
    "num": 16,
    "q": "Physiological jaundice in a healthy preterm infant reaches a maximum serum bilirubin of less than:",
    "opts": [
-    "15 mg/dl",
+    "20 mg/dl",
     "12 mg/dl",
     "7 mg/dl",
-    "20 mg/dl"
+    "15 mg/dl"
    ],
-   "ans": "A",
+   "ans": "D",
    "why": "في المبتسر السليم: الصفراء بتظهر في اليوم 3–4 وبتختفي في 10–20 يوم، وأقصى مستوى أقل من 15 مجم/دل (أما المكتمل فأقل من 12).",
    "wrong": "«12» — ده حد المولود المكتمل، والمبتسر حده أعلى (15).",
    "ar": "تصل الصفراء الفسيولوجية في المبتسر السليم إلى حد أقصى أقل من:"
@@ -284,12 +284,12 @@
    "num": 17,
    "q": "Which finding suggests pathological rather than physiological jaundice?",
    "opts": [
-    "Jaundice on the third day with a good suck and normal stool color",
     "Jaundice appearing within the first 24 hours of life",
+    "Jaundice on the third day with a good suck and normal stool color",
     "Bilirubin rising less than 5 mg/dl per day",
     "Jaundice that fades by the seventh day"
    ],
-   "ans": "B",
+   "ans": "A",
    "why": "الصفراء المرضية بتظهر في أول 24 ساعة، وبتتجاوز الحدود الطبيعية، والزيادة اليومية فيها أكتر من 5 مجم/دل، وبتعمل كرنكتيروس، ومحتاجة علاج، والطفل بيبان عيان وقليل الرضاعة.",
    "wrong": "«ظهور في اليوم الثالث مع رضاعة جيدة» — ده وصف الصفراء الفسيولوجية.",
    "ar": "أي علامة تشير إلى صفراء مرضية وليست فسيولوجية؟"
@@ -301,12 +301,12 @@
    "num": 18,
    "q": "The daily rise of serum bilirubin in physiological jaundice does not exceed:",
    "opts": [
-    "5 mg/dl",
     "10 mg/dl",
+    "5 mg/dl",
     "15 mg/dl",
     "1 mg/dl"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "في الصفراء الفسيولوجية الزيادة اليومية للبيليروبين ما بتتجاوزش 5 مجم/دل، ولو زادت عن كده تبقى مرضية.",
    "wrong": "«10 مجم/دل» — رقم كبير؛ الحد هو 5 مجم/دل في اليوم.",
    "ar": "الزيادة اليومية للبيليروبين في الصفراء الفسيولوجية لا تتجاوز:"
@@ -320,10 +320,10 @@
    "opts": [
     "Immediate need for exchange transfusion because of the high bilirubin",
     "Severe dehydration with poor feeding",
-    "Appearance within the first 24 hours",
-    "No dehydration and a bilirubin that continues to rise after day 4"
+    "No dehydration and a bilirubin that continues to rise after day 4",
+    "Appearance within the first 24 hours"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "صفراء لبن الأم نادرة، وبتحصل من غير جفاف، والبيليروبين بيفضل يزيد بعد اليوم الرابع (ممكن يوصل 20–30) ويبدأ يقل عند 4 أسابيع، ووقف لبن الأم بيخلي البيليروبين ينزل بسرعة في 48 ساعة وده الاختبار التشخيصي الوحيد المؤكد.",
    "wrong": "«جفاف شديد مع سوء رضاعة» — دي صورة الصفراء المصحوبة بنقص الرضاعة، ولبن الأم بالعكس بيحصل من غير جفاف.",
    "ar": "تتميز الصفراء المرتبطة بلبن الأم بـ:"
@@ -337,10 +337,10 @@
    "opts": [
     "An abdominal ultrasound to exclude biliary atresia in the neonate",
     "A blood culture",
-    "A rapid fall in serum bilirubin within 48 hours of stopping breast milk",
-    "A liver biopsy"
+    "A liver biopsy",
+    "A rapid fall in serum bilirubin within 48 hours of stopping breast milk"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "وقف لبن الأم مؤقتًا بيخلي البيليروبين ينزل بسرعة خلال 48 ساعة، وده حاليًا الاختبار التشخيصي المؤكد الوحيد.",
    "wrong": "«مزرعة دم» — بتستخدم لتشخيص تسمم الدم، مش صفراء لبن الأم.",
    "ar": "الاختبار التشخيصي المؤكد الوحيد لصفراء لبن الأم هو:"
@@ -370,11 +370,11 @@
    "q": "In stage II of kernicterus you expect:",
    "opts": [
     "Long-term deafness only",
-    "Poor Moro reflex, vomiting and lethargy without any spasticity",
+    "Spasticity, seizures and fever with high mortality",
     "Complete disappearance of all signs",
-    "Spasticity, seizures and fever with high mortality"
+    "Poor Moro reflex, vomiting and lethargy without any spasticity"
    ],
-   "ans": "D",
+   "ans": "B",
    "why": "مراحل الكرنكتيروس: الأولى منعكس مورو ضعيف ورفض رضاعة وقيء وبكاء حاد ونقص توتر وخمول، والتانية تشنج وصرع وحرارة ووفيات عالية (80%)، والتالتة بيخف التشنج والأعراض، والرابعة بعد الفترة الوليدية: شلل رباعي تشنجي وصمم وتخلف عقلي.",
    "wrong": "«اختفاء كل العلامات» — ده في المرحلة الثالثة.",
    "ar": "في المرحلة الثانية من الكرنكتيروس تتوقع:"
@@ -387,11 +387,11 @@
    "q": "Phototherapy works by:",
    "opts": [
     "Destroying bilirubin in the skin",
-    "Changing bilirubin into a water-soluble form for easier excretion",
     "Blocking bilirubin production in the liver",
+    "Changing bilirubin into a water-soluble form for easier excretion",
     "Increasing red cell destruction"
    ],
-   "ans": "B",
+   "ans": "C",
    "why": "العلاج الضوئي (أزرق + أبيض بارد) بيغيّر تركيب البيليروبين لصورة قابلة للذوبان في الماء (مقترنة) عشان يسهل طردها.",
    "wrong": "«تكسير البيليروبين في الجلد» — الآلية مش تكسير، هي تحويل لصورة مائية.",
    "ar": "يعمل العلاج الضوئي عن طريق:"
@@ -405,10 +405,10 @@
    "opts": [
     "Once at the start only",
     "Once a week",
-    "Every 4 to 12 hours",
-    "Every 30 minutes"
+    "Every 30 minutes",
+    "Every 4 to 12 hours"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "من رعاية المولود تحت العلاج الضوئي: تغطية العينين والأعضاء التناسلية، التقليب المتكرر، قياس البيليروبين كل 4–12 ساعة، ومراجعة العينين كل شيفت.",
    "wrong": "«مرة في الأسبوع» — متابعة قريبة جدًا مطلوبة لأن البيليروبين بيتغير بسرعة.",
    "ar": "أثناء العلاج الضوئي يجب قياس بيليروبين الدم:"
@@ -420,12 +420,12 @@
    "num": 25,
    "q": "Which nursing measure is correct during phototherapy?",
    "opts": [
-    "Keep the infant still without turning",
+    "Avoid oily lubricants on the exposed skin because they block light penetration",
     "Keep the eyes covered during feeding",
     "Restrict fluids to prevent diarrhea",
-    "Avoid oily lubricants on the exposed skin because they block light penetration"
+    "Keep the infant still without turning"
    ],
-   "ans": "D",
+   "ans": "A",
    "why": "ممنوع استخدام الزيوت أو اللوشن على الجلد المكشوف لأنها بتعمل حاجز يمنع نفاذ الضوء. أما غطاء العين فبيتشال وقت الرضاعة لإتاحة منبهات بصرية وحسية، والتقليب مطلوب، والسوائل بتزيد 20%.",
    "wrong": "«تغطية العين وقت الرضاعة» — العكس: الغطاء بيتشال وقت الرضاعة.",
    "ar": "أي إجراء تمريضي صحيح أثناء العلاج الضوئي؟"
@@ -438,11 +438,11 @@
    "q": "Which is a side effect of phototherapy?",
    "opts": [
     "Constipation",
-    "Bradycardia and hypertension",
     "Watery diarrhea and dehydration",
+    "Bradycardia and hypertension",
     "Weight gain"
    ],
-   "ans": "C",
+   "ans": "B",
    "why": "من الأعراض الجانبية للعلاج الضوئي: فرط الحرارة، والجفاف بسبب زيادة الفقد غير المحسوس، والإسهال المائي، ونقص السكر، وتلف الشبكية، والحمامى، ومتلازمة الطفل البرونزي، واضطراب تفاعل الأم والطفل.",
    "wrong": "«بطء القلب وارتفاع الضغط» — مش من الأعراض الجانبية المذكورة.",
    "ar": "أي مما يلي يُعد من الآثار الجانبية للعلاج الضوئي؟"
@@ -454,12 +454,12 @@
    "num": 27,
    "q": "Which disorder is frequently encountered in infants of diabetic mothers?",
    "opts": [
-    "Macrosomia and hypoglycemia",
-    "Microcephaly and hypercalcemia only",
     "Polycythemia and hypothyroidism",
+    "Microcephaly and hypercalcemia only",
+    "Macrosomia and hypoglycemia",
     "Renal agenesis"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "من الاضطرابات المتكررة في أطفال الأمهات السكريات: كبر الجسم (macrosomia)، ونقص السكر والكالسيوم والماغنسيوم، وعيوب خلقية خصوصًا بالقلب، ومرض الغشاء الهياليني، وفرط بيليروبين غير مقترن، وإصابات الولادة.",
    "wrong": "«صغر الرأس وفرط الكالسيوم فقط» — العكس في الكالسيوم (نقص)، وصغر الرأس مش من القائمة.",
    "ar": "أي اضطراب يتكرر في أطفال الأمهات المصابات بالسكري؟"
@@ -472,11 +472,11 @@
    "q": "A hypoglycemic infant of a diabetic mother should receive:",
    "opts": [
     "10 ml/kg of 50% dextrose as a bolus",
-    "2 to 4 ml/kg of 10% dextrose over 5 minutes, repeated as needed",
+    "Insulin infusion",
     "No treatment if feeding is started",
-    "Insulin infusion"
+    "2 to 4 ml/kg of 10% dextrose over 5 minutes, repeated as needed"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "لو المولود مصاب بنقص سكر: بيتعطى 2–4 مل/كجم من دكستروز 10% خلال 5 دقايق ويتكرر حسب الحاجة، مع تسريب مستمر 8–10 مجم/كجم/دقيقة، وبدء التغذية المعوية بأسرع ما يمكن، وكورتيكوستيرويدات لو النقص مستمر.",
    "wrong": "«50% دكستروز» — تركيز عالي جدًا وممنوع؛ المطلوب 10%.",
    "ar": "الرضيع المصاب بنقص سكر الدم من أم سكرية يجب أن يتلقى:"
@@ -488,12 +488,12 @@
    "num": 29,
    "q": "Neonatal sepsis is defined as a disease of neonates younger than one month who are clinically ill and have:",
    "opts": [
-    "A bilirubin above 12 mg/dl",
-    "A temperature above 39 °C",
     "A positive blood culture",
+    "A temperature above 39 °C",
+    "A bilirubin above 12 mg/dl",
     "A birth weight below 2500 g"
    ],
-   "ans": "C",
+   "ans": "A",
    "why": "تسمم الدم الوليدي: مرض بيصيب المواليد أقل من شهر، بيعانوا إكلينيكيًا وعندهم مزرعة دم إيجابية.",
    "wrong": "«حرارة أعلى من 39» — الحرارة علامة ممكنة، لكن التعريف يعتمد على المزرعة.",
    "ar": "يُعرَّف تسمم الدم الوليدي بأنه مرض يصيب المواليد أقل من شهر ويكونون مرضى إكلينيكيًا ولديهم:"
@@ -505,32 +505,106 @@
    "num": 30,
    "q": "Late-onset neonatal sepsis is:",
    "opts": [
-    "Acquired from the caregiving environment after the first 72 hours",
     "Acquired transplacentally within 24 hours",
+    "Acquired from the caregiving environment after the first 72 hours",
     "Always caused by group B streptococcus",
     "Limited to formula-fed infants"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "العدوى المتأخرة بتحصل بعد أول 72 ساعة من الحياة (أشهر من اليوم الثالث للسابع) ومصدرها بيئة الرعاية (عدوى مكتسبة من المستشفى). أما المبكرة فمن الأم عبر المشيمة أو صاعدة من عنق الرحم.",
    "wrong": "«مكتسبة عبر المشيمة في أول 24 ساعة» — ده وصف العدوى المبكرة.",
    "ar": "تسمم الدم الوليدي المتأخر:"
+  },
+  {
+   "k": "mcq",
+   "q": "Which definition of a full-term infant is correct?",
+   "opts": [
+    "Born after 42 weeks with a weight above 2,500 g",
+    "Born between 37 and 40 weeks, regardless of birth weight",
+    "Born between 38 and 42 weeks, regardless of birth weight",
+    "Any infant whose birth weight is above 2,500 g"
+   ],
+   "ans": "C",
+   "why": "المكتمل هو اللي بيتولد بين 38 و42 أسبوع بغض النظر عن وزنه؛ التعريف بعمر الحمل مش بالوزن.",
+   "wrong": "ربط التعريف بالوزن بيخلي أي طفل وزنه كبير يُحسب مكتمل وهو ممكن يكون مبتسر.",
+   "ar": "أي تعريف للمولود المكتمل صحيح؟",
+   "num": 31,
+   "id": "lec4-m31",
+   "lec": "lec4"
+  },
+  {
+   "k": "mcq",
+   "q": "A newborn has central cyanosis with disturbed consciousness. Which grade of respiratory distress is this?",
+   "opts": [
+    "Grade I with mild distress",
+    "Grade II",
+    "Grade IV",
+    "Grade III"
+   ],
+   "ans": "D",
+   "why": "الزرقة المركزية مع اضطراب الوعي هي أعلى درجات الضائقة التنفسية (grade III)، ومعاها بيلزم تدخل فوري.",
+   "wrong": "اعتبارها درجة أقل بيأخر التدخل، والزرقة المركزية لوحدها من علامات الشدة.",
+   "ar": "مولود لديه زرقة مركزية مع اضطراب في الوعي. أي درجة ضائقة تنفسية هذه؟",
+   "num": 32,
+   "id": "lec4-m32",
+   "lec": "lec4"
+  },
+  {
+   "k": "mcq",
+   "q": "Which statement about physiological jaundice is correct?",
+   "opts": [
+    "It appears on day 3 and clears by day 10",
+    "It always causes kernicterus if left untreated",
+    "It appears within the first 24 hours of life",
+    "It requires exchange transfusion in every case"
+   ],
+   "ans": "A",
+   "why": "الصفراء الفسيولوجية بتظهر في اليوم الثالث وبتختفي بين السابع والعاشر، وخطر الـ kernicterus مرتبط بارتفاع البيليروبين فوق 20، مش بالصفراء الفسيولوجية نفسها.",
+   "wrong": "الظهور في أول 24 ساعة علامة على صفراء مرضية، وربط الفسيولوجية بالـ kernicterus بيقلب التشخيص.",
+   "ar": "أي عبارة عن الصفراء الفسيولوجية صحيحة؟",
+   "num": 33,
+   "id": "lec4-m33",
+   "lec": "lec4"
+  },
+  {
+   "k": "mcq",
+   "q": "What care do infants of diabetic mothers need after birth?",
+   "opts": [
+    "Routine newborn care with no special observation",
+    "Continuous observation and intensive care",
+    "Discharge after six hours if the baby feeds well",
+    "Observation only if the baby becomes symptomatic"
+   ],
+   "ans": "B",
+   "why": "أطفال الأمهات المصابات بالسكري بيتعرضوا لنقص السكر والكالسيوم وصعوبة التنفس، فلازم ملاحظة مستمرة ورعاية مركزة.",
+   "wrong": "الانتظار لحد ظهور الأعراض خطر لأن نقص السكر ممكن يظهر بدون علامات واضحة في البداية.",
+   "ar": "ما الرعاية التي يحتاجها أطفال الأمهات المصابات بالسكري بعد الولادة؟",
+   "num": 34,
+   "id": "lec4-m34",
+   "lec": "lec4"
+  },
+  {
+   "k": "mcq",
+   "q": "In suspected early-onset neonatal sepsis, when should antibiotics be started?",
+   "opts": [
+    "Before taking the blood culture",
+    "After 48 hours of observation",
+    "After the blood culture is taken",
+    "Only after the culture grows an organism"
+   ],
+   "ans": "C",
+   "why": "بنأخد عينة الدم للتحليل الأول وبعدها نبدأ المضاد الحيوي فورًا، عشان ما نلخبطش نتيجة المزرعة وفي نفس الوقت ما نتأخرش في العلاج.",
+   "wrong": "البدء قبل المزرعة بيمنع تشخيص الميكروب، والانتظار لحد ما المزرعة تطلع خطر على حياة المولود.",
+   "ar": "في الاشتباه بتسمم دم المولود المبكر، متى يُبدأ المضاد الحيوي؟",
+   "num": 35,
+   "id": "lec4-m35",
+   "lec": "lec4"
   },
   {
    "id": "lec4-tf1",
    "k": "tf",
    "lec": "lec4",
    "num": 1,
-   "q": "A full-term infant is one born between 38 and 42 weeks of gestation regardless of birth weight.",
-   "ans": "T",
-   "why": "المكتمل من 38 لـ 42 أسبوع بغض النظر عن الوزن، والمبتسر قبل 37 أسبوع، وما بعد الميعاد بعد 42 أسبوع.",
-   "wrong": "لو قلت «غلط» يبقى محتاج تراجع حدود أسابيع الحمل.",
-   "ar": "المولود المكتمل هو من وُلد بين 38 و42 أسبوعًا من الحمل بغض النظر عن وزن الولادة."
-  },
-  {
-   "id": "lec4-tf2",
-   "k": "tf",
-   "lec": "lec4",
-   "num": 2,
    "q": "Transient tachypnea of the newborn and meconium aspiration syndrome are common neonatal respiratory disorders.",
    "ans": "T",
    "why": "من أشهر اضطرابات التنفس عند المولود: RDS/HMD، TTN، MAS، وانقطاع النفس.",
@@ -538,21 +612,10 @@
    "ar": "التنفس السريع العابر للمولود ومتلازمة استنشاق العقي من أشهر اضطرابات التنفس الوليدية."
   },
   {
-   "id": "lec4-tf3",
+   "id": "lec4-tf2",
    "k": "tf",
    "lec": "lec4",
-   "num": 3,
-   "q": "Central cyanosis with disturbed consciousness indicates grade III respiratory distress.",
-   "ans": "F",
-   "why": "الزرقة المركزية مع اضطراب الوعي هي الدرجة الرابعة (advanced distress)، والدرجة الثالثة هي الانسحابات مع شخير الزفير.",
-   "wrong": "العبارة نسبت علامات الدرجة الرابعة للثالثة.",
-   "ar": "الزرقة المركزية مع اضطراب الوعي تشير إلى الدرجة الثالثة من الضائقة التنفسية."
-  },
-  {
-   "id": "lec4-tf4",
-   "k": "tf",
-   "lec": "lec4",
-   "num": 4,
+   "num": 2,
    "q": "Physiological jaundice never appears before the second or third day in a term baby.",
    "ans": "T",
    "why": "الصفراء الفسيولوجية مش بتظهر قبل اليوم التاني أو التالت في المكتمل (وفي المبتسر بعد اليوم التالت أو الرابع)، ولو ظهرت في أول 24 ساعة تبقى مرضية.",
@@ -560,21 +623,10 @@
    "ar": "الصفراء الفسيولوجية لا تظهر قبل اليوم الثاني أو الثالث في المولود المكتمل."
   },
   {
-   "id": "lec4-tf5",
+   "id": "lec4-tf3",
    "k": "tf",
    "lec": "lec4",
-   "num": 5,
-   "q": "Physiological jaundice causes kernicterus if left untreated.",
-   "ans": "F",
-   "why": "الصفراء الفسيولوجية ما بتعملش كرنكتيروس ومش محتاجة علاج؛ الكرنكتيروس بيحصل في الصفراء المرضية غير المقترنة لما تعدي 20 مجم/دل.",
-   "wrong": "العبارة خلطت بين نوعي الصفراء.",
-   "ar": "الصفراء الفسيولوجية تسبب الكرنكتيروس إذا تُركت بدون علاج."
-  },
-  {
-   "id": "lec4-tf6",
-   "k": "tf",
-   "lec": "lec4",
-   "num": 6,
+   "num": 3,
    "q": "During phototherapy the infant must be turned frequently to expose all body surface areas to the light.",
    "ans": "T",
    "why": "التقليب المتكرر ضروري لتعريض كل مساحات الجسم للضوء، مع تغطية العينين والأعضاء التناسلية.",
@@ -582,21 +634,10 @@
    "ar": "أثناء العلاج الضوئي يجب تقليب الرضيع بشكل متكرر لتعريض كل مساحات الجسم للضوء."
   },
   {
-   "id": "lec4-tf7",
+   "id": "lec4-tf4",
    "k": "tf",
    "lec": "lec4",
-   "num": 7,
-   "q": "All infants of diabetic mothers should receive continuous observation and intensive care.",
-   "ans": "T",
-   "why": "كل أطفال الأمهات السكريات محتاجين مراقبة مستمرة ورعاية مركزة مع متابعة مستوى الجلوكوز في الدم.",
-   "wrong": "لو قلت «غلط» يبقى قللت من خطورة الحالة.",
-   "ar": "يجب أن يتلقى جميع أطفال الأمهات المصابات بالسكري مراقبة مستمرة ورعاية مركزة."
-  },
-  {
-   "id": "lec4-tf8",
-   "k": "tf",
-   "lec": "lec4",
-   "num": 8,
+   "num": 4,
    "q": "Hypothermia is more common than hyperthermia in neonatal sepsis.",
    "ans": "T",
    "why": "في تسمم الدم الوليدي انخفاض الحرارة أشيع من ارتفاعها، ومعاه ضيق تنفس وانقطاع نفس وزرقة كأشيع الأعراض.",
@@ -604,21 +645,10 @@
    "ar": "انخفاض الحرارة أشيع من ارتفاعها في تسمم الدم الوليدي."
   },
   {
-   "id": "lec4-tf9",
+   "id": "lec4-tf5",
    "k": "tf",
    "lec": "lec4",
-   "num": 9,
-   "q": "In suspected neonatal sepsis, antibiotics should be started before taking a blood culture.",
-   "ans": "F",
-   "why": "القاعدة إن المزرعة بتتاخد الأول (culture should be obtained first) وبعدها المضادات، عشان ما نلخبطش نتيجة المزرعة.",
-   "wrong": "العبارة عكست الترتيب: المزرعة الأول ثم المضاد الحيوي.",
-   "ar": "في حالة الاشتباه في تسمم الدم الوليدي يجب بدء المضادات الحيوية قبل أخذ مزرعة الدم."
-  },
-  {
-   "id": "lec4-tf10",
-   "k": "tf",
-   "lec": "lec4",
-   "num": 10,
+   "num": 5,
    "q": "The recommended antibiotics for suspected early-onset neonatal sepsis are ampicillin and gentamicin.",
    "ans": "T",
    "why": "المضادات الموصى بها هي الأمبيسيلين والجنتاميسين، وكل الأدوية بتتعطى وريديًا. وفي الحالات المتأخرة المقاومة للبنسلين: فانكومايسين مع جنتاميسين أو سيفالوسبورينات.",
