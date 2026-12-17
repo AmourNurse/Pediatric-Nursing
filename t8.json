@@ -12,12 +12,12 @@
    "num": 1,
    "q": "Anemia is defined as:",
    "opts": [
-    "An increase in the number of white blood cells",
     "A reduction in RBCs and/or hemoglobin for age",
+    "An increase in the number of white blood cells",
     "A decrease in the number of circulating platelets only",
     "An increase in the hemoglobin concentration above normal"
    ],
-   "ans": "B",
+   "ans": "A",
    "why": "الأنيميا هي نقص في عدد كريات الدم الحمراء و/أو تركيز الهيموجلوبين مقارنة بالقيم الطبيعية للعمر.",
    "wrong": "الخيار «نقص الصفائح فقط» — ده نقص صفائح مش أنيميا.",
    "ar": "تُعرَّف الأنيميا بأنها:"
@@ -30,11 +30,11 @@
    "q": "Which is a cause of impaired red cell production?",
    "opts": [
     "Hereditary spherocytosis",
-    "G6PD enzyme deficiency",
+    "Iron deficiency",
     "Sickle cell anemia",
-    "Iron deficiency"
+    "G6PD enzyme deficiency"
    ],
-   "ans": "D",
+   "ans": "B",
    "why": "نقص الإنتاج بيحصل من نقص التغذية (فولات، حديد، ب12)، وفشل نخاع العظم (أشعة، أورام)، وتأثر النخاع بالعدوى أو الأمراض المزمنة. أما G6PD والمنجلية والكروية الوراثية فمن التكسير المتزايد.",
    "wrong": "الخيار «نقص إنزيم G6PD» — ده سبب تحلل الكريات مش نقص إنتاجها.",
    "ar": "أي مما يلي يسبب نقص إنتاج كريات الدم الحمراء؟"
@@ -46,12 +46,12 @@
    "num": 3,
    "q": "G6PD deficiency causes anemia through:",
    "opts": [
-    "Accelerated destruction of red cells",
-    "Impaired iron absorption from the gut",
     "Failure of the bone marrow to produce cells",
+    "Impaired iron absorption from the gut",
+    "Accelerated destruction of red cells",
     "Chronic blood loss from the bowel"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "أنيميا التكسير المتزايد (hemolytic) بتحصل من عيوب الغشاء (الكروية الوراثية)، أو عيب إنزيمي زي نقص G6PD، أو عيب في الهيموجلوبين زي المنجلية والثلاسيميا.",
    "wrong": "الخيار «فشل النخاع في الإنتاج» — ده مسار مختلف تمامًا.",
    "ar": "نقص إنزيم G6PD يسبب الأنيميا عن طريق:"
@@ -65,10 +65,10 @@
    "opts": [
     "Petechial rash",
     "Jaundice of the sclera",
-    "Waxy pallor",
-    "Clubbing of the fingers"
+    "Clubbing of the fingers",
+    "Waxy pallor"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "أهم مظهر إكلينيكي لأنيميا نقص الحديد هو الشحوب الشمعي (waxy pallor).",
    "wrong": "الخيار «اصفرار الصلبة» — ده في التحلل الدموي مش نقص الحديد.",
    "ar": "أهم مظهر إكلينيكي في أنيميا نقص الحديد هو:"
@@ -80,12 +80,12 @@
    "num": 5,
    "q": "When hemoglobin falls below 5 to 6 g/dl in iron deficiency anemia, the child becomes:",
    "opts": [
-    "Hypertensive with bounding pulses",
+    "Irritable and anorexic",
     "Euphoric with a ravenous appetite",
     "Free of any symptoms at all",
-    "Irritable and anorexic"
+    "Hypertensive with bounding pulses"
    ],
-   "ans": "D",
+   "ans": "A",
    "why": "لما الهيموجلوبين ينزل تحت 5–6 جم/دل، الطفل بيبقى سريع الانفعال وفاقد الشهية وممكن يصاب بالإمساك، مع اتساع القلب وتسرع النبض واحتمال تضخم الطحال.",
    "wrong": "الخيار «بدون أي أعراض» — المستوى ده بيصاحبه أعراض واضحة.",
    "ar": "عندما ينخفض الهيموجلوبين تحت 5–6 جم/دل في أنيميا نقص الحديد يصبح الطفل:"
@@ -97,12 +97,12 @@
    "num": 6,
    "q": "Cardiac findings in severe iron deficiency anemia include:",
    "opts": [
-    "Cardiac dilatation and tachycardia",
     "Bradycardia with hypertension",
+    "Cardiac dilatation and tachycardia",
     "Pericardial friction rub",
     "Fixed splitting of the second sound"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "بيحصل اتساع في القلب وتسرع في النبض، وممكن يحدث هبوط قلبي، والطحال ممكن يتضخم، والنمو الحركي والعقلي بيتأثر (قصر مدة الانتباه ومستوى التعلم والانتباه).",
    "wrong": "الخيار «بطء القلب مع ارتفاع الضغط» — العكس؛ الأنيميا بتعمل تسرع نبض.",
    "ar": "تشمل علامات القلب في أنيميا نقص الحديد الشديدة:"
@@ -132,11 +132,11 @@
    "q": "Blood transfusion in iron deficiency anemia is indicated when hemoglobin is below:",
    "opts": [
     "10 g/dl",
-    "4 g/dl",
+    "12 g/dl",
     "8 g/dl",
-    "12 g/dl"
+    "4 g/dl"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "العلاج: مكملات حديد بالفم، ونقل دم لو الهيموجلوبين أقل من 4 جم/دل، وعلاج السبب (تصحيح الغذاء وعلاج الأنكلستوما).",
    "wrong": "الخيار «10 جم/دل» — رقم عالي جدًا لنقل الدم في نقص الحديد.",
    "ar": "يُستطب نقل الدم في أنيميا نقص الحديد عندما يكون الهيموجلوبين أقل من:"
@@ -166,11 +166,11 @@
    "q": "Adequate doses of oral iron turn the stool:",
    "opts": [
     "Clay colored",
-    "Bright red as in lower gut bleeding",
     "Greenish black",
+    "Bright red as in lower gut bleeding",
     "Pale yellow"
    ],
-   "ans": "C",
+   "ans": "B",
    "why": "من الأمور اللي لازم تتقال للوالدين إن الجرعة الكافية من الحديد بالفم بتخلي البراز أخضر مائل للأسود، وده مش نزيف.",
    "wrong": "الخيار «أحمر فاتح» — الأحمر معناه دم، والحديد بيعمل لون أسود مخضر.",
    "ar": "الجرعة الكافية من الحديد بالفم تجعل لون البراز:"
@@ -184,10 +184,10 @@
    "opts": [
     "Giving it with a multivitamin syrup",
     "Giving it with a spoon and letting the child swish it",
-    "Applying it directly to the gums",
-    "Through a straw or a dropper"
+    "Through a straw or a dropper",
+    "Applying it directly to the gums"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "مستحضرات الحديد السائلة ممكن تصبغ الأسنان مؤقتًا، فبتتعطى بأنبوبة أو سرنجة/قطارة في اتجاه مؤخرة الفم، وتنظيف الأسنان بعد الدواء بيقلل التصبغ.",
    "wrong": "الخيار «ملعقة والطفل يحرك المحلول في فمه» — ده بيزود التصبغ.",
    "ar": "لمنع تصبغ الأسنان من الحديد السائل ينصح التمريض:"
@@ -200,11 +200,11 @@
    "q": "Intramuscular iron should be given:",
    "opts": [
     "Superficially into the deltoid",
-    "Deep in a large muscle",
+    "Into the same site repeatedly",
     "With massage of the site afterwards",
-    "Into the same site repeatedly"
+    "Deep in a large muscle"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "الحديد بالحقن العضلي بيتحقن عميقًا في كتلة عضلية كبيرة بطريقة Z-track، وممنوع تدليك مكان الحقن لتقليل التصبغ والتهيج.",
    "wrong": "الخيار «مع تدليك المكان بعد الحقن» — التدليك ممنوع تمامًا.",
    "ar": "يُعطى الحديد العضلي:"
@@ -216,12 +216,12 @@
    "num": 13,
    "q": "Leukemia is best defined as:",
    "opts": [
-    "A deficiency of clotting factors",
-    "A benign increase in mature lymphocytes",
     "Malignant white cell proliferation",
+    "A benign increase in mature lymphocytes",
+    "A deficiency of clotting factors",
     "An autoimmune destruction of red cells"
    ],
-   "ans": "C",
+   "ans": "A",
    "why": "اللوكيميا مجموعة من الأمراض الخبيثة لنخاع العظم والدم، بتتميز بتكاثر كريات بيضاء غير ناضجة في الأنسجة المكونة للدم، وبتعوق إنتاج الكريات الحمراء والبيضاء والصفائح.",
    "wrong": "الخيار «نقص عوامل التجلط» — ده اضطراب نزفي مش لوكيميا.",
    "ar": "تُعرَّف اللوكيميا بأنها:"
@@ -252,10 +252,10 @@
    "opts": [
     "Regular childhood vaccination",
     "Exclusive breastfeeding in infancy",
-    "Full-term normal delivery",
-    "Ionizing radiation and benzene"
+    "Ionizing radiation and benzene",
+    "Full-term normal delivery"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "الأسباب غير معروفة بدقة لكن عوامل متعددة: الأشعة المؤينة، والتعرض الكيميائي (معادن ثقيلة وبنزين)، والأدوية (عوامل ألكلة مع أو بدون أشعة)، وشذوذ الكروموسومات (داون)، والاستعداد الوراثي (الأشقاء والتوائم).",
    "wrong": "الخيار «الرضاعة الطبيعية الحصرية» — مش عامل خطر للوكيميا.",
    "ar": "أي عامل يُعتقد أنه يزيد خطر اللوكيميا في الطفولة؟"
@@ -267,12 +267,12 @@
    "num": 16,
    "q": "Acute leukemia accounts for what percentage of leukemia cases?",
    "opts": [
-    "97%",
+    "70%",
     "3%",
     "50%",
-    "70%"
+    "97%"
    ],
-   "ans": "A",
+   "ans": "D",
    "why": "بالتصنيف حسب البداية: اللوكيميا الحادة (خلايا غير ناضجة) 97%، والمزمنة (خلايا ناضجة) 3%. وبالتصنيف حسب سلالة الخلية الجذعية: لمفاوية أو نقوية.",
    "wrong": "الخيار «3%» — دي نسبة اللوكيميا المزمنة.",
    "ar": "تمثل اللوكيميا الحادة ما نسبته من حالات اللوكيميا:"
@@ -284,12 +284,12 @@
    "num": 17,
    "q": "Acute lymphoid leukemia accounts for what fraction of all childhood leukemia?",
    "opts": [
-    "One fourth of all childhood leukemia",
     "Three fourths",
+    "One fourth of all childhood leukemia",
     "One half",
     "One tenth"
    ],
-   "ans": "B",
+   "ans": "A",
    "why": "اللوكيميا اللمفاوية الحادة بتحصل في 3–4 حالات لكل 100 ألف طفل تحت 15 سنة (ذروة 3–5 سنين)، وتمثل ربع أورام الطفولة كلها وثلاثة أرباع أنواع اللوكيميا.",
    "wrong": "الخيار «الربع» — الربع هو نسبة اللوكيميا من أورام الطفولة مش من أنواع اللوكيميا.",
    "ar": "تمثل اللوكيميا اللمفاوية الحادة ما نسبته من أنواع اللوكيميا كلها:"
@@ -301,12 +301,12 @@
    "num": 18,
    "q": "The onset of acute leukemia is usually:",
    "opts": [
-    "Abrupt, within a few weeks",
     "Gradual over two years",
+    "Abrupt, within a few weeks",
     "Silent until adulthood",
     "Sudden with a seizure only"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "بداية اللوكيميا الحادة مفاجئة وبتظهر خلال أسابيع قليلة، مع توعك وفقد شهية وتعرق ليلي.",
    "wrong": "الخيار «تدريجية على سنتين» — البداية الحادة سريعة.",
    "ar": "بداية اللوكيميا الحادة عادةً:"
@@ -320,10 +320,10 @@
    "opts": [
     "25% of children",
     "10% of children",
-    "100% of children",
-    "60% of children"
+    "60% of children",
+    "100% of children"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "من مظاهر تعطل النخاع: نقص كريات حمراء → أنيميا في 60% (شحوب وتسرع نبض وتعب وضيق نفس)، وتضخم طحال 63%، وتضخم كبد 60%، وتضخم عقد لمفاوية 70%.",
    "wrong": "الخيار «100%» — النسبة المذكورة 60%.",
    "ar": "توجد الأنيميا عند تشخيص اللوكيميا الحادة في حوالي:"
@@ -337,10 +337,10 @@
    "opts": [
     "40% of children",
     "20% of children",
-    "70% of children",
-    "95% of children"
+    "95% of children",
+    "70% of children"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "تضخم العقد اللمفاوية (الإبط والعنق والمنصف) في 70%، وتضخم الطحال 63%، والكبد 60%.",
    "wrong": "الخيار «40%» — النسبة الصحيحة 70%.",
    "ar": "يوجد تضخم العقد اللمفاوية في اللوكيميا الحادة في حوالي:"
@@ -370,11 +370,11 @@
    "q": "Manifestations of increased intracranial pressure in leukemia include:",
    "opts": [
     "Splenomegaly and hepatomegaly",
-    "Petechiae and nose bleeds",
+    "Headache and papilledema",
     "Jaundice and dark urine",
-    "Headache and papilledema"
+    "Petechiae and nose bleeds"
    ],
-   "ans": "D",
+   "ans": "B",
    "why": "من مظاهر زيادة الضغط داخل الجمجمة: صداع وقيء ووذمة حليمة العصب البصري وتصلب الرقبة وتهيج، وممكن تشنجات، وأعراض تهيج سحائي.",
    "wrong": "الخيار «نمشات ورعاف» — دي من نقص الصفائح.",
    "ar": "تشمل مظاهر زيادة الضغط داخل الجمجمة في اللوكيميا:"
@@ -387,11 +387,11 @@
    "q": "Which test is part of the investigations in leukemia?",
    "opts": [
     "Skin biopsy of the lesion",
-    "Bone marrow aspiration",
     "Electroencephalogram",
+    "Bone marrow aspiration",
     "Tuberculin test"
    ],
-   "ans": "B",
+   "ans": "C",
    "why": "الفحوصات: صورة دم كاملة، وبزل نخاع العظم، وسائل النخاع الشوكي، وحمض اليوريك، ووظائف الكبد، وأشعة الصدر، وأي فحوصات حسب الأعضاء المصابة.",
    "wrong": "الخيار «خزعة جلدية» — مش من فحوصات اللوكيميا.",
    "ar": "أي فحص يُعد من فحوصات اللوكيميا؟"
@@ -405,10 +405,10 @@
    "opts": [
     "Chronic leukemia only",
     "Every newly diagnosed child",
-    "Early relapse",
-    "Children under one year only"
+    "Children under one year only",
+    "Early relapse"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "العلاج بيتضمن الرعاية الداعمة والعلاج النوعي، ونقل نخاع العظم في الانتكاس المبكر.",
    "wrong": "الخيار «كل طفل جديد» — مش لكل الحالات.",
    "ar": "يُستخدم نقل نخاع العظم في اللوكيميا في:"
@@ -420,12 +420,12 @@
    "num": 25,
    "q": "Which vaccine should never be given to a child with leukemia?",
    "opts": [
-    "Hepatitis B vaccine",
+    "Live vaccines such as BCG and oral polio",
     "Inactivated influenza vaccine given yearly",
     "Tetanus toxoid",
-    "Live vaccines such as BCG and oral polio"
+    "Hepatitis B vaccine"
    ],
-   "ans": "D",
+   "ans": "A",
    "why": "ممنوع تمامًا إعطاء اللقاحات الحية الموهنة (BCG، شلل الأطفال الفموي، الحصبة، النكاف) للطفل المصاب باللوكيميا.",
    "wrong": "الخيار «لقاح الأنفلونزا الميت» — اللقاحات الميتة مسموحة حسب التعليمات.",
    "ar": "أي لقاح لا يجب إعطاؤه إطلاقًا لطفل مصاب باللوكيميا؟"
@@ -438,11 +438,11 @@
    "q": "The average duration of chemotherapy in leukemia is:",
    "opts": [
     "10 years",
-    "2 to 3 months of induction only",
     "2 to 2.5 years",
+    "2 to 3 months of induction only",
     "Six weeks"
    ],
-   "ans": "C",
+   "ans": "B",
    "why": "العلاج النوعي كيماوي مع أو بدون أشعة، ومتوسط المدة من 2 لـ 2.5 سنة.",
    "wrong": "الخيار «2–3 شهور» — مدة قصيرة جدًا عن المعتاد.",
    "ar": "متوسط مدة العلاج الكيماوي في اللوكيميا هو:"
@@ -454,12 +454,12 @@
    "num": 27,
    "q": "Control of bleeding in leukemia is achieved by:",
    "opts": [
-    "Fresh blood and platelets",
-    "Aspirin and anticoagulants",
     "Vitamin K only",
+    "Aspirin and anticoagulants",
+    "Fresh blood and platelets",
     "Applying ice to the whole body"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "السيطرة على النزف بتكون بنقل دم طازج وصفائح، مع تدابير موضعية لإيقاف النزف، وتقييد الأنشطة اللي ممكن تسبب إصابة.",
    "wrong": "الخيار «الأسبرين ومضادات التجلط» — ممنوع تمامًا لأنه بيزيد النزف.",
    "ar": "تتم السيطرة على النزف في اللوكيميا عن طريق:"
@@ -472,11 +472,11 @@
    "q": "Oral hygiene during chemotherapy is provided:",
    "opts": [
     "Only once every morning",
-    "Four hours after the drug",
+    "Immediately before each meal only",
     "With a soft sponge toothbrush",
-    "Immediately before each meal only"
+    "Four hours after the drug"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "العناية بالفم بتتعمل بعد الدواء بأربع ساعات وبعد الوجبات بمحلول ملح عادي أو بيكربونات صوديوم، مع فحص الفم يوميًا للتقرحات، وتجنب مقياس الحرارة الفموي، وتجنب فرشاة الإسفنج الناعمة أو القطن أو الشاش على الصباع.",
    "wrong": "الخيار «بفرشاة إسفنجية ناعمة» — ممنوع لأنها بتجرح اللثة.",
    "ar": "تُقدَّم العناية بالفم أثناء العلاج الكيماوي:"
@@ -488,12 +488,12 @@
    "num": 29,
    "q": "Which measure is correct for a child with oral ulcers during chemotherapy?",
    "opts": [
-    "Using a gauze-wrapped finger for cleaning",
-    "Giving hot soup and citrus juice",
     "Applying a local anesthetic before meals",
+    "Giving hot soup and citrus juice",
+    "Using a gauze-wrapped finger for cleaning",
     "Taking the temperature rectally"
    ],
-   "ans": "C",
+   "ans": "A",
    "why": "بيتعمل تخدير موضعي للتقرحات قبل الوجبات، وتشجيع السوائل بأنبوبة لتجاوز المناطق المؤلمة، وتجنب العصائر اللي فيها فيتامين سي والطعام الساخن أو البارد جدًا، ونظام بارد رطب طري، وتجنب مقياس الحرارة الشرجي واللبوس.",
    "wrong": "الخيار «شوربة ساخنة وعصير ليمون» — الساخن والحمضي بيزودوا الألم.",
    "ar": "أي إجراء صحيح لطفل عنده تقرحات فموية أثناء العلاج الكيماوي؟"
@@ -505,32 +505,106 @@
    "num": 30,
    "q": "The nurse should tell the family that hair regrowth after chemotherapy begins in:",
    "opts": [
-    "3 to 6 months",
     "2 weeks",
+    "3 to 6 months",
     "2 years",
     "It never regrows"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "بيتوضح للأسرة إن الشعر بيبدأ ينمو تاني في 3–6 شهور وممكن يختلف قليلًا في الملمس أو اللون، وإن تغيرات الوش مؤقتة، مع العناية بفروة الرأس وتغطية الرأس في الشمس والبرد والرياح.",
    "wrong": "الخيار «لا ينمو مرة أخرى» — معلومة خاطئة وبتزيد قلق الأسرة.",
    "ar": "يجب أن يخبر التمريض الأسرة أن الشعر يبدأ في النمو مرة أخرى بعد العلاج الكيماوي في:"
+  },
+  {
+   "k": "mcq",
+   "q": "Which effect does iron deficiency anemia have on the child?",
+   "opts": [
+    "It speeds up motor development",
+    "It has no effect on growth or development",
+    "It may slow growth and motor development",
+    "It affects only the colour of the skin"
+   ],
+   "ans": "C",
+   "why": "أنيميا نقص الحديد بتأثر على النمو والتطور الحركي والانتباه، مش مجرد شحوب في الجلد.",
+   "wrong": "الاكتفاء بعلاج الشحوب من غير متابعة النمو بيخلي تأثير الأنيميا على التطور مستمر.",
+   "ar": "ما تأثير أنيميا نقص الحديد على الطفل؟",
+   "num": 31,
+   "id": "lec8-m31",
+   "lec": "lec8"
+  },
+  {
+   "k": "mcq",
+   "q": "What is correct care after an intramuscular iron injection?",
+   "opts": [
+    "Give the injection in the deltoid only",
+    "Massage the site for five minutes",
+    "Apply heat to the site",
+    "Do not massage the site"
+   ],
+   "ans": "D",
+   "why": "الحقن العضلي للحديد بيتحط عميق في عضلة كبيرة، وممنوع تدليك المكان لأنه بيزود التصبغ والألم.",
+   "wrong": "التدليك أو الكمادات الحرارية بتزود التهيج والتصبغ الموضعي.",
+   "ar": "ما الرعاية الصحيحة بعد حقن الحديد العضلي؟",
+   "num": 32,
+   "id": "lec8-m32",
+   "lec": "lec8"
+  },
+  {
+   "k": "mcq",
+   "q": "Which condition increases the risk of childhood leukemia?",
+   "opts": [
+    "Down syndrome",
+    "Iron deficiency anemia",
+    "G6PD deficiency",
+    "Thalassemia trait"
+   ],
+   "ans": "A",
+   "why": "الأطفال المصابون بمتلازمة داون أكتر عرضة لابيضاض الدم، وده من عوامل الخطر المذكورة.",
+   "wrong": "أنيميا نقص الحديد ونقص G6PD بيعملوا أنيميا، لكن مش من عوامل خطر اللوكيميا.",
+   "ar": "أي حالة تزيد خطر ابيضاض الدم في الطفولة؟",
+   "num": 33,
+   "id": "lec8-m33",
+   "lec": "lec8"
+  },
+  {
+   "k": "mcq",
+   "q": "CNS manifestations of leukemia are:",
+   "opts": [
+    "Rare at relapse and common at diagnosis",
+    "Common at relapse, less at diagnosis",
+    "Absent at every stage",
+    "The first sign in every child"
+   ],
+   "ans": "B",
+   "why": "أعراض الجهاز العصبي المركزي شائعة في الانتكاس وأقل عند التشخيص، وده اللي بيخلي المتابعة المستمرة مهمة.",
+   "wrong": "عكس الترتيب بيخليك تطمن في وقت الانتكاس، وهو أخطر وقت.",
+   "ar": "أعراض الجهاز العصبي المركزي في ابيضاض الدم تكون:",
+   "num": 34,
+   "id": "lec8-m34",
+   "lec": "lec8"
+  },
+  {
+   "k": "mcq",
+   "q": "Which analgesic should be avoided in a child with leukemia?",
+   "opts": [
+    "Ibuprofen in low dose",
+    "Paracetamol",
+    "Aspirin",
+    "Local cold application"
+   ],
+   "ans": "C",
+   "why": "الأسبرين ممنوع للأطفال بشكل عام، وفي اللوكيميا بيفضل تجنبه بسبب خطر النزيف ومتلازمة راي.",
+   "wrong": "الباراسيتامول هو المسكن الآمن المفضل في الحالة دي.",
+   "ar": "أي مسكن يجب تجنبه لطفل مصاب بابيضاض الدم؟",
+   "num": 35,
+   "id": "lec8-m35",
+   "lec": "lec8"
   },
   {
    "id": "lec8-tf1",
    "k": "tf",
    "lec": "lec8",
    "num": 1,
-   "q": "Iron deficiency anemia may slow growth and motor development.",
-   "ans": "T",
-   "why": "من مظاهر نقص الحديد: تباطؤ النمو والتطور الحركي، واحتمال هبوط القلب، وتأثر الوظائف الذهنية والعصبية زي قصر مدة الانتباه ومستوى التعلم والانتباه.",
-   "wrong": "لو قلت «غلط» يبقى فاتك أثر الأنيميا على النمو والتطور.",
-   "ar": "قد تؤدي أنيميا نقص الحديد إلى تباطؤ النمو والتطور الحركي."
-  },
-  {
-   "id": "lec8-tf2",
-   "k": "tf",
-   "lec": "lec8",
-   "num": 2,
    "q": "Acidic fruit juice taken with oral iron aids absorption.",
    "ans": "T",
    "why": "العصائر والفواكه الحمضية مع الحديد بتساعد على الامتصاص، والحديد بيتعطى على 3 جرعات بين الوجبات.",
@@ -538,21 +612,10 @@
    "ar": "تساعد عصائر الفواكه الحامضية التي تُؤخذ مع الحديد الفموي على امتصاصه."
   },
   {
-   "id": "lec8-tf3",
+   "id": "lec8-tf2",
    "k": "tf",
    "lec": "lec8",
-   "num": 3,
-   "q": "The injection site of intramuscular iron should be massaged after injection.",
-   "ans": "F",
-   "why": "ممنوع تدليك مكان الحقن بعد حقن الحديد العضلي لتقليل التصبغ والتهيج، والحقن بيكون عميق في عضلة كبيرة بطريقة Z-track.",
-   "wrong": "العبارة نصت على التدليك، والصح تجنبه.",
-   "ar": "يجب تدليك مكان الحقن بعد إعطاء الحديد العضلي."
-  },
-  {
-   "id": "lec8-tf4",
-   "k": "tf",
-   "lec": "lec8",
-   "num": 4,
+   "num": 2,
    "q": "Black tarry stool is an important point in the nursing history of a child with anemia.",
    "ans": "T",
    "why": "من نقاط التاريخ: عادات التغذية وخصوصًا الحديد، وتاريخ عدوى مزمنة أو متكررة، وعادات التبرز ووجود دم صريح أو براز أسود قطراني، والتاريخ العائلي لأمراض وراثية زي المنجلية والثلاسيميا.",
@@ -560,32 +623,10 @@
    "ar": "البراز الأسود القطراني نقطة مهمة في التاريخ التمريضي لطفل مصاب بالأنيميا."
   },
   {
-   "id": "lec8-tf5",
+   "id": "lec8-tf3",
    "k": "tf",
    "lec": "lec8",
-   "num": 5,
-   "q": "Down syndrome increases the risk of childhood leukemia.",
-   "ans": "T",
-   "why": "من العوامل المسببة: شذوذ الكروموسومات زي متلازمة داون اللي بترفع الخطر، والاستعداد الوراثي في الأشقاء والتوائم.",
-   "wrong": "لو قلت «غلط» يبقى فاتك ارتباط داون بارتفاع الخطر.",
-   "ar": "تزيد متلازمة داون من خطر الإصابة باللوكيميا في الطفولة."
-  },
-  {
-   "id": "lec8-tf6",
-   "k": "tf",
-   "lec": "lec8",
-   "num": 6,
-   "q": "CNS manifestations of leukemia are common at diagnosis and rare at relapse.",
-   "ans": "F",
-   "why": "العكس: مظاهر الجهاز العصبي المركزي نادرة عند التشخيص وأكثر عند الانتكاس.",
-   "wrong": "العبارة عكست التوقيت الصحيح.",
-   "ar": "مظاهر الجهاز العصبي المركزي في اللوكيميا شائعة عند التشخيص ونادرة عند الانتكاس."
-  },
-  {
-   "id": "lec8-tf7",
-   "k": "tf",
-   "lec": "lec8",
-   "num": 7,
+   "num": 3,
    "q": "Hospitalization of the leukemic child should be minimized.",
    "ans": "T",
    "why": "من الرعاية الداعمة: تقليل الحجز لأقل حد، ونظافة وتغذية جيدة، وتحديد علامات العدوى مبكرًا وإعطاء مضادات حيوية مناسبة.",
@@ -593,21 +634,10 @@
    "ar": "يجب تقليل مدة حجز الطفل المصاب باللوكيميا إلى أقل حد ممكن."
   },
   {
-   "id": "lec8-tf8",
+   "id": "lec8-tf4",
    "k": "tf",
    "lec": "lec8",
-   "num": 8,
-   "q": "Aspirin is the analgesic of choice for a child with leukemia.",
-   "ans": "F",
-   "why": "ممنوع الأسبرين أو أي من مركباته لأنه بيزيد خطر النزف؛ بيتعطى مسكن حسب الأمر.",
-   "wrong": "العبارة اختارت دواءً ممنوعًا في اللوكيميا.",
-   "ar": "الأسبرين هو المسكن المفضل لطفل مصاب باللوكيميا."
-  },
-  {
-   "id": "lec8-tf9",
-   "k": "tf",
-   "lec": "lec8",
-   "num": 9,
+   "num": 4,
    "q": "Rectal temperature and suppositories should be avoided in the child with leukemia.",
    "ans": "T",
    "why": "بيتجنب قياس الحرارة الشرجي واللبوس لمنع النزف والإصابة في منطقة مهددة مع نقص الصفائح، مع متابعة حركة الأمعاء واستخدام ملينات البراز للإمساك.",
@@ -615,10 +645,10 @@
    "ar": "يجب تجنب قياس الحرارة الشرجي واللبوس في طفل مصاب باللوكيميا."
   },
   {
-   "id": "lec8-tf10",
+   "id": "lec8-tf5",
    "k": "tf",
    "lec": "lec8",
-   "num": 10,
+   "num": 5,
    "q": "The child receiving chemotherapy should be placed in a separate room and visitors with signs of infection should be prevented.",
    "ans": "T",
    "why": "من الرعاية التمريضية: غرفة منفصلة، ومنع الزوار اللي عندهم علامات عدوى، وغسل الأيدي والتقنية المعقمة، وتقييم مواقع العدوى، وإعطاء المضادات حسب الأمر.",
