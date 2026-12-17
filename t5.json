@@ -12,12 +12,12 @@
    "num": 1,
    "q": "Diarrhea is defined as:",
    "opts": [
-    "Any passage of stools more than twice in one day, whatever the consistency",
     "An increase in the fluidity, volume and number of stools relative to the usual habits of the child",
+    "Any passage of stools more than twice in one day, whatever the consistency",
     "The passage of formed stools several times a day with normal color",
     "A single loose stool that lasts less than one day and then settles by itself without any change in feeding"
    ],
-   "ans": "B",
+   "ans": "A",
    "why": "الكتاب بيعرّف الإسهال بأنه زيادة في سيولة وحجم وعدد البراز مقارنة بالعادة المعتادة للطفل، وأهم صفة فيه هي القوام (consistency) مش العدد؛ فمرور براز متماسك كتير مش إسهال.",
    "wrong": "الخيار «أي مرور للبراز أكتر من مرتين في اليوم مهما كان القوام» — العدد لوحده مش المعيار، والكتاب بيقول صريح إن القوام أهم من العدد.",
    "ar": "يُعرَّف الإسهال بأنه:"
@@ -30,11 +30,11 @@
    "q": "Which feature of the stool is most important in defining diarrhea?",
    "opts": [
     "The time of day it is passed",
-    "The number of stools per day",
+    "Its consistency",
     "The color of the stool",
-    "Its consistency"
+    "The number of stools per day"
    ],
-   "ans": "D",
+   "ans": "B",
    "why": "الكتاب بيؤكد إن القوام (consistency) هو أهم صفة، مش عدد مرات التبرز؛ عشان كده مرور براز متماسك متكرر لا يعتبر إسهال.",
    "wrong": "الخيار «عدد مرات التبرز في اليوم» — ده اللي بيغلط فيه الناس؛ العدد لوحده مش المعيار.",
    "ar": "أي صفة في البراز هي الأهم في تعريف الإسهال؟"
@@ -46,12 +46,12 @@
    "num": 3,
    "q": "Which of the following is a serious consequence of diarrheal disorders in infancy?",
    "opts": [
-    "Acute dehydration and malnutrition",
-    "Isolated constipation",
     "Transient lactose tolerance",
+    "Isolated constipation",
+    "Acute dehydration and malnutrition",
     "Permanent deafness caused by repeated middle ear infection during infancy"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "من خطورة الإسهال في الرضاعة: الجفاف الحاد نتيجة قلة المدخول و/أو الفقد الزائد للسوائل، وسوء التغذية لأن الأمهات ممكن ما يغذّوش الطفل أثناء أو بعد النوبة.",
    "wrong": "الخيار «الإمساك المعزول» — ده عكس الإسهال تمامًا، ومش من المضاعفات المذكورة.",
    "ar": "أي مما يلي يُعد من مضاعفات اضطرابات الإسهال الخطيرة في الرضاعة؟"
@@ -65,10 +65,10 @@
    "opts": [
     "3 and 6 years of age, when the child starts school and mixes with other children",
     "Birth and 3 months of age",
-    "6 months and 2 years of age",
-    "6 and 12 years of age"
+    "6 and 12 years of age",
+    "6 months and 2 years of age"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "أعلى معدل للإسهال بين 6 شهور وسنتين، وبيرجع ده لثلاث أسباب: نقص الأجسام المضادة من الأم، والتعرض لمسببات المرض عن طريق طعام الفطام الملوث، ومتعة التقاط الأشياء الملوثة وحطها في الفم أثناء الزحف.",
    "wrong": "الخيار «من الولادة لـ 3 شهور» — ذروة الإسهال المعدي المعتاد من 6 شهور لسنتين.",
    "ar": "ذروة حدوث الإسهال تكون بين:"
@@ -80,12 +80,12 @@
    "num": 5,
    "q": "Why does the incidence of diarrhea rise when the infant starts crawling?",
    "opts": [
-    "Because his body temperature is unstable and he loses heat quickly while moving on the floor",
+    "Because he picks up contaminated objects and puts them in his mouth",
     "Because his intake of breast milk increases suddenly",
     "Because his kidney function is still immature",
-    "Because he picks up contaminated objects and puts them in his mouth"
+    "Because his body temperature is unstable and he loses heat quickly while moving on the floor"
    ],
-   "ans": "D",
+   "ans": "A",
    "why": "من أسباب الذروة: متعة التقاط الأشياء الملوثة وحطها في الفم أثناء الزحف، ومعاها نقص الأجسام المضادة من الأم والتعرض للممرضات عن طريق طعام الفطام الملوث.",
    "wrong": "الخيار «نقص الأجسام المضادة» — ده سبب من الأسباب بس مش متعلق بالزحف؛ سؤال الزحف إجابته الالتقاط والتلوث.",
    "ar": "لماذا يزداد حدوث الإسهال عند بدء الرضيع في الزحف؟"
@@ -97,12 +97,12 @@
    "num": 6,
    "q": "Rotavirus accounts for what percentage of infectious diarrhea cases?",
    "opts": [
-    "15 to 25%",
     "5 to 15% of cases in the first year of life",
+    "15 to 25%",
     "10 to 20%",
     "30 to 40%"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "الفيروسات وخصوصًا الروتا فيروس مسؤولة عن 15–25% من الحالات، أما البكتيريا: الإيكولاي 10–20% والشيجيلا 5–15%.",
    "wrong": "الخيار «10–20%» — دي نسبة الإيكولاي (بكتيريا) مش الروتا.",
    "ar": "ما نسبة حالات الإسهال المعدي التي يسببها الروتا فيروس؟"
@@ -132,11 +132,11 @@
    "q": "Diarrhea may accompany other infections such as:",
    "opts": [
     "Iron deficiency anemia",
-    "Pneumonia, otitis media and measles",
+    "Cleft lip only, which interferes with feeding and causes weight loss",
     "Congenital hip dislocation",
-    "Cleft lip only, which interferes with feeding and causes weight loss"
+    "Pneumonia, otitis media and measles"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "الإسهال ممكن يصاحب عدوى تانية زي الالتهاب الرئوي والتهاب الأذن الوسطى، وكمان الأمراض المعدية زي الحصبة، وده بيرجع لعدوى معوية مصاحبة.",
    "wrong": "الخيار «أنيميا نقص الحديد» — مش عدوى ومش من الأسباب المذكورة للإسهال.",
    "ar": "قد يصاحب الإسهال عدوى أخرى مثل:"
@@ -166,11 +166,11 @@
    "q": "Malabsorption as a cause of diarrhea occurs in:",
    "opts": [
     "Overfeeding with formula",
-    "Measles and mumps, which are viral infections with a skin rash",
     "Cystic fibrosis and celiac disease",
+    "Measles and mumps, which are viral infections with a skin rash",
     "Antibiotic therapy"
    ],
-   "ans": "C",
+   "ans": "B",
    "why": "من أسباب الإسهال: سوء الامتصاص (malabsorption) زي التليف الكيسي (cystic fibrosis) ومرض السيلياك.",
    "wrong": "الخيار «العلاج بالمضادات الحيوية» — ده من الأسباب المتفرقة (miscellaneous) مش من سوء الامتصاص.",
    "ar": "يحدث سوء الامتصاص كسبب للإسهال في:"
@@ -184,10 +184,10 @@
    "opts": [
     "Excessive sweating during sleep",
     "Excess sodium intake with feeds",
-    "Increased urine output only, especially during the night and early morning",
-    "Loss of water and electrolytes in liquid stools and vomit"
+    "Loss of water and electrolytes in liquid stools and vomit",
+    "Increased urine output only, especially during the night and early morning"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "الجفاف من نتائج الإسهال المائي، وسببه فقد الماء والإلكتروليتات في البراز السائل والقيء، والحرارة بتزيده سوءًا بفقد ماء إضافي.",
    "wrong": "الخيار «زيادة إخراج البول بس» — البول مش المصدر الأساسي؛ الفقد في البراز السائل والقيء هو الأساس.",
    "ar": "ينتج الجفاف في الإسهال عن:"
@@ -200,11 +200,11 @@
    "q": "Untreated dehydration may lead to:",
    "opts": [
     "Polycythemia and hypertension",
-    "Hypovolemia, cardiovascular collapse and death",
+    "Chronic constipation with hard stools and abdominal pain for several weeks",
     "Hypercalcemia and renal stones",
-    "Chronic constipation with hard stools and abdominal pain for several weeks"
+    "Hypovolemia, cardiovascular collapse and death"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "الجفاف لو ما اتعالجش بسرعة ممكن يؤدي لنقص حجم الدم (hypovolemia) وانهيار القلب والأوعية والوفاة.",
    "wrong": "الخيار «ارتفاع الضغط وكثرة الحمر» — مش من المضاعفات المذكورة؛ المسار هو نقص حجم الدم ثم انهيار دوري.",
    "ar": "قد يؤدي الجفاف غير المعالج إلى:"
@@ -216,12 +216,12 @@
    "num": 13,
    "q": "Nursing assessment of the child with diarrhea includes:",
    "opts": [
-    "Only a stool culture result sent to the laboratory and reported after three days",
-    "Only the number of stools passed today",
     "History, weight and temperature, and the degree of dehydration",
+    "Only the number of stools passed today",
+    "Only a stool culture result sent to the laboratory and reported after three days",
     "Only the mother's report of appetite"
    ],
-   "ans": "C",
+   "ans": "A",
    "why": "تقييم التمريض بيتضمن أخذ التاريخ، وقياس الوزن والحرارة، وتقييم درجة الجفاف.",
    "wrong": "الخيار «عدد مرات التبرز النهارده بس» — ده جزء صغير جدًا من التاريخ، والتقييم أوسع بكتير.",
    "ar": "يشمل تقييم التمريض للطفل المصاب بالإسهال:"
@@ -252,10 +252,10 @@
    "opts": [
     "Appetite, sleep, crying and activity during the last twenty-four hours at home",
     "Temperature, pulse, respiration and blood pressure",
-    "Weight, height, head and chest circumference",
-    "General condition, eyes, thirst and skin pinch"
+    "General condition, eyes, thirst and skin pinch",
+    "Weight, height, head and chest circumference"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "تقييم درجة الجفاف بيعتمد على أربع علامات: الحالة العامة، والعينين، والعطش، واختبار ثنية الجلد.",
    "wrong": "الخيار «الحرارة والنبض والتنفس والضغط» — دي علامات حيوية، وفيها علامات مساعدة للجفاف بس مش الأربعة الأساسية.",
    "ar": "العلامات الأربع الأهم لتقييم درجة الجفاف هي:"
@@ -267,12 +267,12 @@
    "num": 16,
    "q": "In severe dehydration, the child's general condition is:",
    "opts": [
-    "Lethargic, floppy or unconscious",
+    "Sleeping normally and playful",
     "Well and alert, playing normally and drinking without any difficulty",
     "Restless and irritable",
-    "Sleeping normally and playful"
+    "Lethargic, floppy or unconscious"
    ],
-   "ans": "A",
+   "ans": "D",
    "why": "الحالة العامة: طبيعي = صاحي ومنتبه، متوسط = قلق وسريع الانفعال، شديد = خامل ورخو أو فاقد الوعي.",
    "wrong": "الخيار «قلق وسريع الانفعال» — دي علامة الجفاف المتوسط، مش الشديد.",
    "ar": "في الجفاف الشديد تكون الحالة العامة للطفل:"
@@ -284,12 +284,12 @@
    "num": 17,
    "q": "The eyes in moderate dehydration are described as:",
    "opts": [
-    "Normal",
     "Sunken",
+    "Normal",
     "Very sunken and dry",
     "Swollen and puffy"
    ],
-   "ans": "B",
+   "ans": "A",
    "why": "العينين: طبيعية = عادية، متوسط = غايرة (sunken)، شديد = غايرة جدًا وجافة.",
    "wrong": "الخيار «غايرة جدًا وجافة» — دي صورة الجفاف الشديد مش المتوسط.",
    "ar": "توصف العينان في الجفاف المتوسط بأنهما:"
@@ -301,12 +301,12 @@
    "num": 18,
    "q": "A skin pinch that goes back very slowly (more than 2 seconds) indicates:",
    "opts": [
-    "Severe dehydration",
     "No dehydration at all, so the child can be managed at home",
+    "Severe dehydration",
     "Mild dehydration only",
     "Normal skin elasticity"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "اختبار ثنية الجلد: يرجع بسرعة = طبيعي، يرجع ببطء = متوسط، يرجع ببطء شديد (أكتر من ثانيتين) = جفاف شديد.",
    "wrong": "الخيار «جفاف بسيط» — البطء الشديد علامة شديدة مش بسيطة.",
    "ar": "ثنية الجلد التي ترجع ببطء شديد (أكثر من ثانيتين) تدل على:"
@@ -320,10 +320,10 @@
    "opts": [
     "Overhydration from giving too much oral rehydration solution",
     "No dehydration",
-    "Mild dehydration",
-    "Severe dehydration"
+    "Severe dehydration",
+    "Mild dehydration"
    ],
-   "ans": "D",
+   "ans": "C",
    "why": "العطش: يشرب عادي = طبيعي، عطشان ويشرب بنهم = متوسط، يشرب بصعوبة أو مش قادر يشرب = شديد.",
    "wrong": "الخيار «جفاف بسيط» — عدم القدرة على الشرب من علامات الشدة.",
    "ar": "الطفل الذي يشرب بصعوبة أو غير قادر على الشرب، مع علامات أخرى، يُصنَّف على أنه:"
@@ -337,10 +337,10 @@
    "opts": [
     "More than 10% of body weight",
     "Less than 5% of body weight",
-    "5 to 10% of body weight",
-    "More than 20% of body weight"
+    "More than 20% of body weight",
+    "5 to 10% of body weight"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "الجدول: مفيش علامات = فقد أقل من 5% (بسيط)، علامتين أو أكتر = متوسط بفقد 5–10%، وعلامتين أو أكتر بشدة = شديد بفقد أكتر من 10%.",
    "wrong": "الخيار «أكتر من 10%» — ده الجفاف الشديد.",
    "ar": "وفقًا لجدول التقييم، يقابل الجفاف المتوسط فقد سوائل بمقدار:"
@@ -370,11 +370,11 @@
    "q": "In severe dehydration the extremities are:",
    "opts": [
     "Cold only in the fingers of one hand",
-    "Warm and dry with a pink nail bed",
+    "Cool and moist with a possibly cyanosed nail bed",
     "Hot and flushed with clubbing of the fingers and a bounding pulse",
-    "Cool and moist with a possibly cyanosed nail bed"
+    "Warm and dry with a pink nail bed"
    ],
-   "ans": "D",
+   "ans": "B",
    "why": "في الجفاف الشديد الجلد بيبقى بارد ورطب، وممكن يظهر ازرقاق في سرير الظفر، وده من علامات سوء التروية.",
    "wrong": "الخيار «دافئ وجاف وسرير الظفر وردي» — ده وصف طبيعي، عكس الشديد.",
    "ar": "في الجفاف الشديد تكون الأطراف:"
@@ -387,11 +387,11 @@
    "q": "Why is weighing essential in the assessment of dehydration?",
    "opts": [
     "It replaces the need to assess skin turgor",
-    "It helps estimate the amount of fluid needed for initial rehydration",
     "It measures the sodium level in the blood",
+    "It helps estimate the amount of fluid needed for initial rehydration",
     "It decides the type of antibiotic needed and the duration of treatment"
    ],
-   "ans": "B",
+   "ans": "C",
    "why": "الوزن ضروري لأنه بيساعد في تقدير كمية السوائل المطلوبة للتروية الأولية؛ والطفل بيتوزن لأقرب 50–100 جم في بداية التقييم، وبنهاية التروية المفروض يكون زاد وزنه.",
    "wrong": "الخيار «بيغني عن تقييم ثنية الجلد» — الوزن إضافة للتقييم مش بديل عنه.",
    "ar": "لماذا يُعد الوزن ضروريًا في تقييم الجفاف؟"
@@ -405,10 +405,10 @@
    "opts": [
     "Milk, water and vitamins",
     "Water and sugar only, without any electrolytes or minerals added",
-    "Water, glucose and electrolytes",
-    "Saline and antibiotics"
+    "Saline and antibiotics",
+    "Water, glucose and electrolytes"
    ],
-   "ans": "C",
+   "ans": "D",
    "why": "محلول معالجة الجفاف مزيج من الماء والجلوكوز والإلكتروليتات، وبيستخدم لتصحيح أو منع الجفاف، والجلوكوز بيتضاف بنسبة 2% لتشجيع امتصاص الصوديوم.",
    "wrong": "الخيار «ماء وسكر بس» — ناقص الإلكتروليتات، وهي أساس التعويض.",
    "ar": "يحتوي محلول معالجة الجفاف الفموي على:"
@@ -420,12 +420,12 @@
    "num": 25,
    "q": "Increasing the glucose concentration in ORS above the recommended 2% may cause:",
    "opts": [
-    "Renal failure with a rising blood urea and creatinine level",
+    "Osmotic diarrhea",
     "Immediate shock",
     "Hypernatremic seizures",
-    "Osmotic diarrhea"
+    "Renal failure with a rising blood urea and creatinine level"
    ],
-   "ans": "D",
+   "ans": "A",
    "why": "زيادة تركيز الجلوكوز بنسبة 2% بترفع أسمولالية المحلول وممكن تعمل إسهال أسمولي، عشان كده النسبة محسوبة.",
    "wrong": "الخيار «صدمة فورية» — مش نتيجة زيادة السكر في المحلول؛ الأثر المباشر إسهال أسمولي.",
    "ar": "زيادة تركيز الجلوكوز في محلول معالجة الجفاف عن 2% قد تسبب:"
@@ -438,11 +438,11 @@
    "q": "ORS is given by nasogastric tube when:",
    "opts": [
     "The child refuses to eat solid food but is drinking fluids well and has no vomiting",
-    "The child is in shock with severe dehydration",
     "The child is unable to drink but not in shock, or has severe repeated vomiting",
+    "The child is in shock with severe dehydration",
     "The child has a high fever above 39 °C"
    ],
-   "ans": "C",
+   "ans": "B",
    "why": "الأنبوبة الأنفية المعدية بتستخدم لما الطفل مش قادر يشرب لكن مش في صدمة، أو عنده قيء شديد متكرر، أو الجفاف مش بيتحسن بالمحلول البطيء بالكوب والملعقة.",
    "wrong": "الخيار «الطفل في صدمة مع جفاف شديد» — الصدمة والجفاف الشديد دواعٍ للتروية الوريدية مش الأنبوبة.",
    "ar": "يُعطى محلول معالجة الجفاف عن طريق الأنبوبة الأنفية المعدية عندما:"
@@ -454,12 +454,12 @@
    "num": 27,
    "q": "Intravenous rehydration is indicated in:",
    "opts": [
-    "Severe dehydration or failure of oral rehydration",
-    "Mild dehydration with good drinking",
     "Every child with diarrhea and vomiting",
+    "Mild dehydration with good drinking",
+    "Severe dehydration or failure of oral rehydration",
     "Diarrhea with a normal skin pinch and eyes that are not sunken at all"
    ],
-   "ans": "A",
+   "ans": "C",
    "why": "التروية الوريدية بتتعمل في الجفاف الشديد، أو فشل التروية الفموية بسبب الإجهاد الشديد أو الغيبوبة أو القيء غير القابل للتحكم أو عدم تحسن العلامات.",
    "wrong": "الخيار «كل طفل عنده إسهال وقيء» — ده مبالغة؛ الأساس هو المحلول الفموي، والوريد للحالات الشديدة أو الفاشلة.",
    "ar": "تُستطب التروية الوريدية في:"
@@ -472,11 +472,11 @@
    "q": "A mother should be taught to give ORS:",
    "opts": [
     "A full cup every hour while the child lies flat",
-    "One teaspoonful every 1 to 2 minutes with the child semi-sitting",
+    "One teaspoonful every 30 minutes regardless of intake",
     "Only when the child asks for water and refuses to take it from the spoon",
-    "One teaspoonful every 30 minutes regardless of intake"
+    "One teaspoonful every 1 to 2 minutes with the child semi-sitting"
    ],
-   "ans": "B",
+   "ans": "D",
    "why": "تعليم الأم: ملعقة صغيرة كل 1–2 دقيقة والطفل في وضع نصف الجلوس، وتدّي المحلول بقدر ما يريد، ولو حصل قيء تنتظر 10 دقايق وتكمل أبطأ (ملعقة كل 2–3 دقايق).",
    "wrong": "الخيار «كوب كامل كل ساعة والطفل مستلقي» — الوضع والمعدل غلط، والاستلقاء خطر مع القيء.",
    "ar": "يجب تعليم الأم إعطاء محلول معالجة الجفاف:"
@@ -488,12 +488,12 @@
    "num": 29,
    "q": "Puffy eyes appearing during ORS therapy indicate:",
    "opts": [
-    "The start of a measles infection, which is often accompanied by diarrhea and fever",
-    "Severe dehydration needing more ORS",
     "Overhydration, so ORS is stopped and breastfeeding and plain water are given",
+    "Severe dehydration needing more ORS",
+    "The start of a measles infection, which is often accompanied by diarrhea and fever",
     "A normal finding that needs no action"
    ],
-   "ans": "C",
+   "ans": "A",
    "why": "انتفاخ العينين علامة فرط التروية؛ بيتوقف المحلول ويتعطى رضاعة طبيعية وماء عادي، ولما يختفي الانتفاخ يبقى الطفل مكتمل التروية ونكمل بخطة أ.",
    "wrong": "الخيار «جفاف شديد محتاج محلول أكتر» — العكس تمامًا؛ الانتفاخ يعني زيادة سوائل.",
    "ar": "انتفاخ العينين أثناء إعطاء المحلول الفموي يدل على:"
@@ -505,32 +505,106 @@
    "num": 30,
    "q": "After the diarrhea stops, feeding should include:",
    "opts": [
-    "One extra meal per day for two weeks, longer if the child is malnourished",
     "Withholding food for one week to rest the gut",
+    "One extra meal per day for two weeks, longer if the child is malnourished",
     "Only clear fluids for five days until the stools become completely formed",
     "Half the usual food intake for a month"
    ],
-   "ans": "A",
+   "ans": "B",
    "why": "بعد توقف الإسهال: وجبة إضافية كل يوم لمدة أسبوعين في الطفل الطبيعي، وفترة أطول في المصاب بسوء التغذية. وأثناء الإسهال: نأكل الطفل بقدر ما يريد كل 3–4 ساعات، وجبات صغيرة متكررة أفضل.",
    "wrong": "الخيار «منع الأكل أسبوع لراحة الأمعاء» — ده سبب سوء التغذية، والكتاب بيوصي بالتغذية المستمرة.",
    "ar": "بعد توقف الإسهال يجب أن تشمل التغذية:"
+  },
+  {
+   "k": "mcq",
+   "q": "Which finding is required before the stools are called diarrhea?",
+   "opts": [
+    "A greenish colour of the stool",
+    "Passage of formed stools more than twice a day",
+    "Liquid consistency versus the usual stool",
+    "Presence of undigested food in the stool"
+   ],
+   "ans": "C",
+   "why": "الإسهال زيادة في السيولة والحجم والعدد بالنسبة لعادة الطفل، وأهم معيار هو القوام السائل.",
+   "wrong": "العدد أو اللون لوحدهم مش معيار، لأن الطفل ممكن يتبرز مرتين طبيعي أو يبقى لون البراز متغير بالأكل.",
+   "ar": "أي علامة يجب وجودها قبل تسمية البراز إسهالًا؟",
+   "num": 31,
+   "id": "lec5-m31",
+   "lec": "lec5"
+  },
+  {
+   "k": "mcq",
+   "q": "A child with diarrhea shows two of the four dehydration signs. How is the dehydration classified?",
+   "opts": [
+    "No dehydration present",
+    "Mild dehydration",
+    "Severe dehydration",
+    "Moderate dehydration"
+   ],
+   "ans": "D",
+   "why": "علامتين أو أكثر من العلامات الأربعة (الحالة العامة، العينان، العطش، اختبار الجلد) معناها جفاف متوسط؛ والشديد بيزيد عليه خمول وشرب ضعيف.",
+   "wrong": "تصنيفها خفيف بيقلل كمية السوائل المطلوبة، والجفاف المتوسط محتاج معالجة فموية منظمة.",
+   "ar": "طفل مصاب بإسهال تظهر عليه علامتان من علامات الجفاف الأربعة. كيف يُصنَّف؟",
+   "num": 32,
+   "id": "lec5-m32",
+   "lec": "lec5"
+  },
+  {
+   "k": "mcq",
+   "q": "What water is used to dissolve the oral rehydration mixture?",
+   "opts": [
+    "Tap water",
+    "Boiled water only",
+    "Mineral water only",
+    "Milk"
+   ],
+   "ans": "A",
+   "why": "محلول الجفاف بيتحل في ماء الصنبور (tap water) حسب التعليمات، والمهم الالتزام بالمقادير وعدم زيادة السكر.",
+   "wrong": "الالتزام بالماء المغلي أو المعدني مش شرط، وأهم حاجة المقادير الصحيحة وعدم استخدام اللبن.",
+   "ar": "أي ماء يُستخدم لإذابة محلول معالجة الجفاف؟",
+   "num": 33,
+   "id": "lec5-m33",
+   "lec": "lec5"
+  },
+  {
+   "k": "mcq",
+   "q": "The child vomits while receiving oral rehydration solution. What should the mother do?",
+   "opts": [
+    "Stop ORS completely and give only water",
+    "Continue small amounts; never stop it",
+    "Double the next amount to make up for the loss",
+    "Switch to intravenous fluids at home"
+   ],
+   "ans": "B",
+   "why": "القيء مش سبب لإيقاف المحلول؛ بنكمل بكميات صغيرة متكررة وببطء، والإيقاف هو أشهر سبب لفشل المعالجة الفموية.",
+   "wrong": "الإيقاف بيوصل الطفل للجفاف الشديد، ومضاعفة الكمية مرة واحدة بترجع بالقيء.",
+   "ar": "تقيأ الطفل أثناء إعطاء محلول معالجة الجفاف. ماذا تفعل الأم؟",
+   "num": 34,
+   "id": "lec5-m34",
+   "lec": "lec5"
+  },
+  {
+   "k": "mcq",
+   "q": "How should food be offered to a child during diarrhea?",
+   "opts": [
+    "Half the usual amount for one week",
+    "Only clear fluids until the diarrhea stops",
+    "As much as he wants, every 3-4 hours",
+    "Milk is stopped completely for five days"
+   ],
+   "ans": "C",
+   "why": "الطفل بياكل اللي عايزه كل 3-4 ساعات أثناء الإسهال، وبعد ما يوقف بنزود وجبة يوميًا لمدة أسبوعين.",
+   "wrong": "الاقتصار على السوائل أو منع اللبن بيزود سوء التغذية وبيطوّل فترة النقاهة.",
+   "ar": "كيف يُقدَّم الطعام للطفل أثناء الإسهال؟",
+   "num": 35,
+   "id": "lec5-m35",
+   "lec": "lec5"
   },
   {
    "id": "lec5-tf1",
    "k": "tf",
    "lec": "lec5",
    "num": 1,
-   "q": "Frequent passage of formed stools can be considered diarrhea.",
-   "ans": "F",
-   "why": "الكتاب بيقول صريح إن مرور براز متماسك متكرر لا يُعتبر إسهال، لأن القوام هو المعيار الأهم مش العدد.",
-   "wrong": "العبارة تجاهلت القوام واعتمدت على العدد لوحده.",
-   "ar": "يمكن اعتبار مرور البراز المتماسك بشكل متكرر إسهالًا."
-  },
-  {
-   "id": "lec5-tf2",
-   "k": "tf",
-   "lec": "lec5",
-   "num": 2,
    "q": "Fever can worsen dehydration because it causes additional water loss.",
    "ans": "T",
    "why": "الجفاف سببه فقد الماء والإلكتروليتات في البراز السائل والقيء، والحرارة بتزيده سوءًا لأنها بتزود فقد الماء.",
@@ -538,10 +612,10 @@
    "ar": "الحمى قد تزيد الجفاف سوءًا لأنها تسبب فقدًا إضافيًا للماء."
   },
   {
-   "id": "lec5-tf3",
+   "id": "lec5-tf2",
    "k": "tf",
    "lec": "lec5",
-   "num": 3,
+   "num": 2,
    "q": "Antibiotic therapy is listed among the miscellaneous causes of diarrhea.",
    "ans": "T",
    "why": "من الأسباب المتفرقة (miscellaneous) للمضادات الحيوية، ومن الأسباب التانية سوء الامتصاص والعدوى المصاحبة.",
@@ -549,10 +623,10 @@
    "ar": "يُذكر العلاج بالمضادات الحيوية ضمن الأسباب المتفرقة للإسهال."
   },
   {
-   "id": "lec5-tf4",
+   "id": "lec5-tf3",
    "k": "tf",
    "lec": "lec5",
-   "num": 4,
+   "num": 3,
    "q": "Malnutrition is one of the dietary causes of diarrhea.",
    "ans": "T",
    "why": "من الأسباب الغذائية: مشاكل اللبن الصناعي، ومشاكل طعام الفطام، وسوء التغذية (malnutrition).",
@@ -560,21 +634,10 @@
    "ar": "سوء التغذية أحد الأسباب الغذائية للإسهال."
   },
   {
-   "id": "lec5-tf5",
+   "id": "lec5-tf4",
    "k": "tf",
    "lec": "lec5",
-   "num": 5,
-   "q": "A child with two or more of the four dehydration signs has moderate dehydration.",
-   "ans": "T",
-   "why": "في الجدول: مفيش علامات = مفيش جفاف، ووجود علامتين أو أكتر = جفاف متوسط، ووجود علامتين أو أكتر بشدة = جفاف شديد.",
-   "wrong": "لو قلت «غلط» يبقى فاتك إن العلامتين أو أكتر هي حد الجفاف المتوسط.",
-   "ar": "الطفل الذي لديه علامتان أو أكثر من علامات الجفاف الأربع يعاني جفافًا متوسطًا."
-  },
-  {
-   "id": "lec5-tf6",
-   "k": "tf",
-   "lec": "lec5",
-   "num": 6,
+   "num": 4,
    "q": "Tears are present in mild dehydration and absent in severe dehydration.",
    "ans": "T",
    "why": "من العلامات المساعدة: الدموع موجودة في الجفاف البسيط وغايبة في الشديد، واليافوخ ممكن يكون غاير أو غاير جدًا، والأغشية المخاطية جافة أو شديدة الجفاف.",
@@ -582,43 +645,10 @@
    "ar": "تكون الدموع موجودة في الجفاف البسيط وغائبة في الجفاف الشديد."
   },
   {
-   "id": "lec5-tf7",
+   "id": "lec5-tf5",
    "k": "tf",
    "lec": "lec5",
-   "num": 7,
-   "q": "Tap water is used to dissolve the oral rehydration mixture.",
-   "ans": "T",
-   "why": "المحلول بيتحل في ماء الحنفية، وبيتعطى بالكوب والملعقة، وممكن بالأنبوبة الأنفية المعدية في حالات محددة.",
-   "wrong": "لو قلت «غلط» يبقى محتاج تراجع طريقة تحضير المحلول.",
-   "ar": "يُستخدم ماء الحنفية لإذابة مخلوط محلول معالجة الجفاف."
-  },
-  {
-   "id": "lec5-tf8",
-   "k": "tf",
-   "lec": "lec5",
-   "num": 8,
-   "q": "If the child vomits during ORS, the mother should stop ORS completely.",
-   "ans": "F",
-   "why": "لو حصل قيء: تنتظر 10 دقايق وبعدها تكمل المحلول لكن أبطأ (ملعقة كل 2–3 دقايق)، مش توقفه خالص.",
-   "wrong": "العبارة بتحول التوقف المؤقت لوقف كامل، وده يسبب جفاف.",
-   "ar": "إذا قاء الطفل أثناء إعطاء المحلول الفموي يجب على الأم إيقاف المحلول تمامًا."
-  },
-  {
-   "id": "lec5-tf9",
-   "k": "tf",
-   "lec": "lec5",
-   "num": 9,
-   "q": "During diarrhea the child should be given as much food as he wants, offered every 3 to 4 hours.",
-   "ans": "T",
-   "why": "أثناء الإسهال: أكل بقدر ما يريد، ووجبات كل 3–4 ساعات، وصغيرة متكررة أفضل من كبيرة متباعدة، مع تشجيع الطفل فاقد الشهية بلطف.",
-   "wrong": "لو قلت «غلط» يبقى منعت الأكل، وده بيسبب سوء التغذية.",
-   "ar": "أثناء الإسهال يجب إعطاء الطفل من الطعام قدر ما يريد، مع عرضه كل 3–4 ساعات."
-  },
-  {
-   "id": "lec5-tf10",
-   "k": "tf",
-   "lec": "lec5",
-   "num": 10,
+   "num": 5,
    "q": "Towards the end of rehydration the child should have gained weight.",
    "ans": "T",
    "why": "الوزن بيتقاس لأقرب 50–100 جم في بداية التقييم، وبنهاية التروية المفروض يكون الطفل زاد وزنه، وده مؤشر نجاح التروية.",
