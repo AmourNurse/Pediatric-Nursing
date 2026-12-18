@@ -98,7 +98,7 @@
    "q": "Which of the following is one of the common neonatal respiratory disorders?",
    "opts": [
     "Necrotizing enterocolitis",
-    "Meconium aspiration syndrome with respiratory distress after birth",
+    "Meconium aspiration",
     "Pyloric stenosis",
     "Kernicterus"
    ],
@@ -338,7 +338,7 @@
     "An abdominal ultrasound to exclude biliary atresia in the neonate",
     "A blood culture",
     "A liver biopsy",
-    "A rapid fall in serum bilirubin within 48 hours of stopping breast milk"
+    "A rapid fall in bilirubin after stopping breast milk"
    ],
    "ans": "D",
    "why": "وقف لبن الأم مؤقتًا بيخلي البيليروبين ينزل بسرعة خلال 48 ساعة، وده حاليًا الاختبار التشخيصي المؤكد الوحيد.",
@@ -388,7 +388,7 @@
    "opts": [
     "Destroying bilirubin in the skin",
     "Blocking bilirubin production in the liver",
-    "Changing bilirubin into a water-soluble form for easier excretion",
+    "Bilirubin becomes water-soluble",
     "Increasing red cell destruction"
    ],
    "ans": "C",
@@ -420,7 +420,7 @@
    "num": 25,
    "q": "Which nursing measure is correct during phototherapy?",
    "opts": [
-    "Avoid oily lubricants on the exposed skin because they block light penetration",
+    "No oily lubricants on the skin",
     "Keep the eyes covered during feeding",
     "Restrict fluids to prevent diarrhea",
     "Keep the infant still without turning"
@@ -438,7 +438,7 @@
    "q": "Which is a side effect of phototherapy?",
    "opts": [
     "Constipation",
-    "Watery diarrhea and dehydration",
+    "Watery diarrhea",
     "Bradycardia and hypertension",
     "Weight gain"
    ],
@@ -474,7 +474,7 @@
     "10 ml/kg of 50% dextrose as a bolus",
     "Insulin infusion",
     "No treatment if feeding is started",
-    "2 to 4 ml/kg of 10% dextrose over 5 minutes, repeated as needed"
+    "2-4 ml/kg of 10% dextrose slowly"
    ],
    "ans": "D",
    "why": "لو المولود مصاب بنقص سكر: بيتعطى 2–4 مل/كجم من دكستروز 10% خلال 5 دقايق ويتكرر حسب الحاجة، مع تسريب مستمر 8–10 مجم/كجم/دقيقة، وبدء التغذية المعوية بأسرع ما يمكن، وكورتيكوستيرويدات لو النقص مستمر.",
@@ -506,7 +506,7 @@
    "q": "Late-onset neonatal sepsis is:",
    "opts": [
     "Acquired transplacentally within 24 hours",
-    "Acquired from the caregiving environment after the first 72 hours",
+    "From the care environment after 72 hours",
     "Always caused by group B streptococcus",
     "Limited to formula-fed infants"
    ],
