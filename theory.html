@@ -82,6 +82,14 @@ table.match td,table.match th{border:1px solid var(--line);padding:8px;vertical-
 table.match th{background:var(--chip);font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
 select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:14px}
 .essay-en{background:var(--chip);border-inline-start:3px solid var(--brand);border-radius:10px;padding:11px 13px;font-size:15px;margin:10px 0}
+.pts{margin:10px 0 0;padding-inline-start:22px}
+.pts li{margin-bottom:9px}
+.pt{display:block;font-size:14.5px;line-height:1.5}
+.pta{display:block;color:var(--muted);font-size:14px;line-height:1.6;margin-top:2px}
+.trick{margin-top:12px;background:var(--ok-bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.6}
+.trick b{color:var(--brand)}
+.mot{margin:14px auto 0;max-width:520px;text-align:center;font-size:14.5px;line-height:1.7;color:var(--ink);background:var(--ok-bg);border:1px solid var(--line);border-radius:12px;padding:11px 13px}
+.lec.mock{border-color:var(--brand);border-style:dashed}
 .res{text-align:center;padding:26px 16px}
 .res .big{font-size:46px;font-weight:800;color:var(--brand);line-height:1}
 .res .lbl{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.08em}
@@ -158,6 +166,7 @@ select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);bac
       <div class="lbl">Score</div>
       <div class="big" id="scoreBig">0%</div>
       <div id="scoreSub" class="meta" style="color:var(--muted);margin-top:6px"></div>
+      <p class="mot hidden" id="mockMot">كل غلطة هنا بتوفر عليك غلطة في الامتحان — راجعها وارجع تاني.<br><span style="color:var(--muted)">Every mistake here saves you one in the real exam.</span></p>
       <div class="row" style="justify-content:center">
         <button class="btn" id="btnAgain">Try again</button>
         <button class="btn ghost" id="btnHome">Home</button>
@@ -205,7 +214,8 @@ const TOC = [
  {id:'lec8', no:'8', en:'Blood disorders', ar:'أمراض الدم', page:'62-70'},
  {id:'lec9', no:'9', en:'Cardiovascular disorders', ar:'اضطرابات القلب والأوعية', page:'71-82'},
  {id:'lec10', no:'10', en:'Nervous system disorders', ar:'اضطرابات الجهاز العصبي', page:'83-86, 88, 91-92'},
- {id:'final', no:'11', en:'Final exam — all ten lectures', ar:'امتحان الفاينال — العشر محاضرات', page:'3-97', file:'final.json', final:true}
+ {id:'final', no:'11', en:'Final exam — all ten lectures', ar:'امتحان الفاينال — العشر محاضرات', page:'3-97', file:'final.json', final:true},
+ {id:'mock', no:'12', en:'Mock exam — 42 MCQ + 4 essays', ar:'امتحان تجريبي — ٤٢ اختياري + ٤ مقالي', page:'3-97', file:'mock.json', mock:true}
 ];
 const DATA = {lectures: [], items: []};
 
@@ -260,7 +270,7 @@ function wrongIds(lec){
   const w = wrongAll();
   const keys = lec==='all' ? Object.keys(w).reduce((a,k)=>a.concat(Object.keys(w[k]||{})),[]) : Object.keys(w[lec]||{});
   const set = new Set(keys);
-  return DATA.items.filter(i=>set.has(i.id) && i.k!=='essay' && (lec==='all'? i.lec!=='final' : i.lec===lec)).map(i=>i.id);
+  return DATA.items.filter(i=>set.has(i.id) && i.k!=='essay' && (lec==='all'? (i.lec!=='final'&&i.lec!=='mock') : i.lec===lec)).map(i=>i.id);
 }
 function wrongCount(lec){ return wrongIds(lec).length; }
 function origNo(it){ return (BY[it.lec]||[]).findIndex(x=>x.id===it.id)+1; }
@@ -289,7 +299,7 @@ function pageLabel(p){
 function renderHome(){
   const list = el('lecList'); list.innerHTML='';
   TOC.forEach(t=>{
-    if(t.final) return;
+    if(t.final||t.mock) return;
     const l = LEC[t.id];
     const wrap=document.createElement('div'); wrap.className='lecwrap';
     const b=document.createElement('button'); b.className='lec'; b.dataset.lec=t.id;
@@ -319,7 +329,7 @@ function renderHome(){
   const all=document.createElement('button'); all.className='lec'; all.dataset.lec='all';
   const bpa = bestOf('all');
   all.innerHTML = `<span class="no">Σ</span><span class="t"><b>All lectures</b><small>every theory lecture that is ready, in book order</small></span>`+
-    (bpa?`<span class="best" dir="rtl">أفضل ${bpa}%</span>`:'')+`<span class="c">${DATA.items.filter(i=>i.lec!=='final').length}</span>`;
+    (bpa?`<span class="best" dir="rtl">أفضل ${bpa}%</span>`:'')+`<span class="c">${DATA.items.filter(i=>i.lec!=='final'&&i.lec!=='mock').length}</span>`;
   all.onclick = ()=> openLecture(activeMode, 'all');
   list.appendChild(all);
   const finToc = TOC.find(t=>t.final);
@@ -343,7 +353,28 @@ function renderHome(){
     }
     list.appendChild(fw);
   }
-  const fc=el('footCount'); if(fc) fc.textContent=DATA.items.filter(i=>i.lec!=='final').length;
+  const mkToc = TOC.find(t=>t.mock);
+  const mk = mkToc && LEC['mock'];
+  if(mkToc && mk && mk.count){
+    const mw=document.createElement('div'); mw.className='lecwrap';
+    const mb=document.createElement('button'); mb.className='lec mock'; mb.dataset.lec='mock';
+    const mbp = bestOf('mock');
+    mb.innerHTML = `<span class="no">M</span><span class="t"><b>${mkToc.en}</b><small dir="rtl">${mkToc.ar}</small></span>`+
+      `<span class="pg">42 + 4 · 18 marks</span>`+
+      (mbp?`<span class="best" dir="rtl">أفضل ${mbp}%</span>`:'')+`<span class="c">${mk.count}</span>`;
+    mb.onclick = ()=> openLecture(activeMode, 'mock');
+    mw.appendChild(mb);
+    const mwc = wrongCount('mock');
+    if(mwc){
+      const rb=document.createElement('button'); rb.className='lecRetry'; rb.dataset.retry='mock';
+      rb.title='حل الأسئلة اللي غلطت فيها في الامتحان التجريبي';
+      rb.innerHTML = `<span class="n">${mwc}</span><span dir="rtl">غلط</span>`;
+      rb.onclick = ()=>{ start('retry', 'mock'); };
+      mw.appendChild(rb);
+    }
+    list.appendChild(mw);
+  }
+  const fc=el('footCount'); if(fc) fc.textContent=DATA.items.filter(i=>i.lec!=='final'&&i.lec!=='mock').length;
 }
 let activeMode='study';
 document.querySelectorAll('.mode').forEach(b=>{
@@ -351,18 +382,18 @@ document.querySelectorAll('.mode').forEach(b=>{
 });
 
 function queueFor(mode, lec){
-  let items = lec==='all' ? DATA.items.filter(i=>i.lec!=='final') : (BY[lec]||[]).slice();
+  let items = lec==='all' ? DATA.items.filter(i=>i.lec!=='final'&&i.lec!=='mock') : (BY[lec]||[]).slice();
   if(mode==='review') items = DATA.items.filter(i=>i.flag||i.gap);
   if(mode==='retry'){ const ids=wrongIds(lec); items = ids.map(id=>DATA.items.find(i=>i.id===id)).filter(Boolean); }
   if(mode==='ordering') items = items.filter(i=>i.k==='ord');
-  if(mode!=='exam' && mode!=='review') items = items.filter(i=>i.k!=='essay' || mode==='reveal');
+  if(mode!=='exam' && mode!=='review' && lec!=='mock') items = items.filter(i=>i.k!=='essay' || mode==='reveal');
   return items;
 }
 
 function start(mode, lec){
   const q = queueFor(mode, lec);
   if(!q.length){ toast(mode==='retry' ? 'مفيش أسئلة غلطت فيها هنا — كل حاجة صح' : 'Nothing in this lecture for that mode'); return; }
-  const mins = lec==='final' ? 120 : (S.examMinutes||30);
+  const mins = (lec==='final'||lec==='mock') ? 120 : (S.examMinutes||30);
   S = {screen:'quiz', mode, lec, queue:q.map(i=>i.id), idx:0, picks:{}, perm:{}, reveal:(mode==='reveal'), startedAt:Date.now(), endsAt:(mode==='exam'? Date.now()+ mins*60000 : 0), done:false, mins};
   show('quiz');
   el('timer').classList.toggle('hidden', mode!=='exam');
@@ -424,7 +455,7 @@ function renderQ(){
   const shownNo = S.mode==='retry' ? origNo(it) : S.idx+1;
   head.innerHTML = `<span class="n">${shownNo}</span><span class="chip">${KINDNAME[it.k]}</span>`+
     (S.mode==='retry'?`<span class="chip" dir="rtl" style="color:var(--warn)">إعادة الغلط</span>`:'')+
-    (lec.page?`<span class="chip">${pageLabel(lec.page)}</span>`:'')+
+    ((it.pg && (S.picks[it.id]||it.k==='essay'))?`<span class="chip">p. ${it.pg}</span>`:(lec.page?`<span class="chip">${pageLabel(lec.page)}</span>`:''))+
     (it.flag?`<span class="flag" dir="rtl">راجعها</span>`:'')+
     (it.gap?`<span class="flag" dir="rtl">ناقص في الورق</span>`:'');
   const card = document.createElement('div'); card.className='card';
@@ -574,8 +605,19 @@ function renderEssay(card, it){
   const open = live() && (S.picks[it.id]==='open' || S.reveal);
   const box=document.createElement('div');
   if(open){
-    box.innerHTML = `<div class="essay-en"><b>Model answer</b><br>${esc(it.en)}</div>`+
-      `<div class="beats"><div class="beat"><b>المعنى بالعربي:</b> ${esc(it.ans)}</div></div>`;
+    if(it.points && it.points.length){
+      const head=document.createElement('div'); head.className='essay-en'; head.innerHTML='<b>Model answer</b>';
+      box.appendChild(head);
+      const ol=document.createElement('ol'); ol.className='pts';
+      it.points.forEach(p=>{ const li=document.createElement('li');
+        li.innerHTML=`<span class="pt">${esc(p[0])}</span><span class="pta" dir="rtl">${esc(p[1])}</span>`;
+        ol.appendChild(li); });
+      box.appendChild(ol);
+      if(it.trick){ const t=document.createElement('div'); t.className='trick'; t.innerHTML=`<b>حيلة الحفظ:</b> ${esc(it.trick)}`; box.appendChild(t); }
+    } else {
+      box.innerHTML = `<div class="essay-en"><b>Model answer</b><br>${esc(it.en)}</div>`+
+        `<div class="beats"><div class="beat"><b>المعنى بالعربي:</b> ${esc(it.ans)}</div></div>`;
+    }
   } else {
     const b=document.createElement('button'); b.className='btn ghost'; b.textContent='Show the model answer';
     b.onclick=()=>{ S.picks[it.id]='open'; renderQ(); save(); };
@@ -587,18 +629,21 @@ function renderEssay(card, it){
 function finish(){
   clearInterval(timerH);
   S.done=true;
-  const total=S.queue.length;
+  const all=S.queue.map(id=>DATA.items.find(i=>i.id===id)).filter(Boolean);
+  const essayN=all.filter(i=>i.k==='essay').length;
+  const graded=all.filter(i=>i.k!=='essay');
+  const total=graded.length||all.length;
   let correct=0;
-  S.queue.forEach(id=>{
-    const it=DATA.items.find(i=>i.id===id); const p=S.picks[id];
+  graded.forEach(it=>{
+    const p=S.picks[it.id];
     if(it.k==='mcq'||it.k==='tf'){ if(p===it.ans) correct++; }
     else if(it.k==='ord'){ if(Array.isArray(p)&&p.join(',')===it.ans.map(n=>n-1).join(',')) correct++; }
     else if(it.k==='mat'){ if(p&&Object.keys(p).length===it.colA.length&&it.ans.every((a,i)=>p[i]===a)) correct++; }
-    else correct++; // essay is self-assessed
   });
   const pct = Math.round(correct/total*100);
   el('scoreBig').textContent = pct+'%';
-  el('scoreSub').textContent = `${correct} of ${total} correct · ${S.mode} mode`;
+  el('scoreSub').textContent = `${correct} of ${total} correct · ${S.mode} mode`+(essayN?` · ${essayN} essays self-marked`:'');
+  const mot=el('mockMot'); if(mot) mot.classList.toggle('hidden', S.lec!=='mock');
   const wl=el('wrongList'); wl.innerHTML='';
   S.queue.forEach(id=>{
     const it=DATA.items.find(i=>i.id===id); const p=S.picks[id];
@@ -608,7 +653,7 @@ function finish(){
     else if(it.k==='mat'){ bad = !(p&&it.ans.every((a,i)=>p[i]===a)); you=p?Object.values(p).join(''):'—'; }
     if(bad){
       const d=document.createElement('div'); d.className='wrongitem';
-      d.innerHTML = `<div style="color:var(--muted);font-size:12px">${LEC[it.lec].en} · ${KINDNAME[it.k]}</div>`+
+      d.innerHTML = `<div style="color:var(--muted);font-size:12px">${LEC[it.lec].en} · ${KINDNAME[it.k]}${it.pg?' · p. '+it.pg:''}</div>`+
         `<div style="margin:4px 0">${esc(it.q)}</div>`+
         `<div><b>Answer:</b> ${esc(it.k==='ord'?it.ans.join(' ← '):(it.k==='mat'?it.ans.join(' · '):(it.k==='mcq'?dispLetter(it,it.ans):(it.ans==='T'?'True':it.ans==='F'?'False':it.ans))))} · <span style="color:var(--muted)">you: ${esc(you)}</span></div>`;
       wl.appendChild(d);
