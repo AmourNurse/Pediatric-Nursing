@@ -223,6 +223,7 @@ let LEC = {}, BY = {};
 function buildIndex(){ LEC = {}; BY = {}; DATA.lectures.forEach(l => LEC[l.id] = l); DATA.items.forEach(i => (BY[i.lec] = BY[i.lec] || []).push(i)); }
 const KINDNAME = {mcq:'Multiple choice', tf:'True / false', ord:'Ordering', mat:'Matching', essay:'Essay'};
 const LS = 'amour.theory.v1';
+const DATA_V = '20261218c';
 
 let S = {screen:'home', mode:null, lec:null, queue:[], idx:0, picks:{}, reveal:false, startedAt:0, endsAt:0, done:false};
 let settings = {theme:'light', sound:true};
@@ -722,7 +723,7 @@ load(); applyTheme(); setSoundIcon(); buildIndex(); renderHome();
 async function boot(){
   const res = await Promise.all(TOC.map(async t=>{
     try{
-      const r = await fetch(t.file || (t.id.replace('lec','t')+'.json'), {cache:'no-store'});
+      const r = await fetch((t.file || (t.id.replace('lec','t')+'.json'))+'?v='+DATA_V, {cache:'no-store'});
       if(!r.ok) return null;
       const d = await r.json();
       const items = (d.items||[]).map(i=>Object.assign({}, i, {lec:t.id}));
