@@ -12,7 +12,7 @@
    "num": 1,
    "q": "Growth during the toddler stage is best described as:",
    "opts": [
-    "Slowing considerably compared with infancy",
+    "Slower than infancy",
     "Faster than during infancy",
     "Equal to the growth rate at school age",
     "Absent until the second year"
@@ -30,7 +30,7 @@
    "q": "The average weight gain of a toddler per year is:",
    "opts": [
     "5 to 6 kg",
-    "1.8 to 2.7 kg",
+    "1.8-2.7 kg",
     "0.5 to 1 kg",
     "3 to 4 kg"
    ],
@@ -116,7 +116,7 @@
    "opts": [
     "4 years of age",
     "6 months of age",
-    "1 to 2 years of age",
+    "1 to 2 years",
     "At birth"
    ],
    "ans": "C",
@@ -216,7 +216,7 @@
    "num": 13,
    "q": "Separation anxiety in the toddler is best described as:",
    "opts": [
-    "A new emotional finding while fear of strangers decreases",
+    "New, as stranger fear fades",
     "A sign of autistic spectrum disorder",
     "A sign of insecure attachment only",
     "A regression to newborn behavior"
@@ -352,7 +352,7 @@
    "num": 21,
    "q": "Fear of the dark in the preschooler is:",
    "opts": [
-    "A normal emotional finding of this stage",
+    "A normal finding of this stage",
     "A sign of visual problems",
     "A sign of abuse",
     "A sign of delayed cognitive development"
@@ -420,7 +420,7 @@
    "num": 25,
    "q": "Permanent teeth in the school-age child begin to erupt at:",
    "opts": [
-    "6 years, usually in the same order the primary teeth were lost",
+    "6 years, in the order teeth were lost",
     "4 years, in reverse order of loss",
     "10 years, all at once",
     "12 years, after all primary teeth are lost"
@@ -474,7 +474,7 @@
     "Begins with menarche in girls and ends at 16 in boys",
     "Begins at 13 years and ends at 18 in everyone",
     "Starts at 10 years and ends when school finishes",
-    "Begins with secondary sex characteristics and ends with completed somatic growth and psychological maturity"
+    "From secondary sex signs to full maturity"
    ],
    "ans": "D",
    "why": "المراهقة فترة انتقالية من الطفولة للبلوغ، بتبدأ بظهور صفات الجنس الثانوية وتنتهي باكتمال النمو الجسدي والنضج النفسي.",
@@ -488,7 +488,7 @@
    "num": 29,
    "q": "Which statement about the adolescent growth spurt is correct?",
    "opts": [
-    "It begins earlier in girls (10-14 years) than in boys (12-16 years)",
+    "Earlier in girls than in boys",
     "It begins earlier in boys than in girls",
     "It occurs at the same age in both sexes",
     "It occurs after growth in height stops"
