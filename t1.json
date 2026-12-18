@@ -12,7 +12,7 @@
    "num": 1,
    "q": "Which statement best defines growth?",
    "opts": [
-    "An increase in the physical size of the whole body or any of its parts",
+    "An increase in the physical size of the body",
     "A progressive increase in skill and capacity of function",
     "A qualitative change in the child's functioning",
     "A change in body proportions without a change in size"
@@ -30,7 +30,7 @@
    "q": "Development is defined as:",
    "opts": [
     "An increase in kilograms and centimetres",
-    "A progressive increase in skill and capacity of function",
+    "A progressive gain in skill and function",
     "An increase in the number of body cells",
     "A temporary change in vital signs"
    ],
@@ -216,7 +216,7 @@
    "num": 13,
    "q": "Random body movements preceding specific purposeful actions illustrates:",
    "opts": [
-    "General to specific direction",
+    "General to specific",
     "Proximodistal direction",
     "Cephalocaudal direction",
     "Individual variation"
@@ -234,7 +234,7 @@
    "q": "According to the principle of variable rate, growth is:",
    "opts": [
     "Equally fast in all stages of childhood",
-    "Fast in early childhood, slower in middle childhood, then fast again in adolescence",
+    "Fast in early childhood, then in adolescence",
     "Slow in early childhood and fastest at school age",
     "Fast only during the prenatal period"
    ],
@@ -252,7 +252,7 @@
    "opts": [
     "The season of birth",
     "The child's blood group",
-    "Exposure to radiation during pregnancy and German measles infection",
+    "German measles infection in pregnancy",
     "The order of the child among siblings only"
    ],
    "ans": "C",
@@ -270,7 +270,7 @@
     "2 to 2.5 kg",
     "1.500 to 2.500 kg",
     "4 to 5 kg",
-    "2.700 to 4 kg"
+    "2.7 to 4 kg"
    ],
    "ans": "D",
    "why": "معظم المواليد وزنهم من 2.7 لـ 4 كجم عند الولادة.",
@@ -338,7 +338,7 @@
     "Diamond shaped, between the two frontal and two parietal bones",
     "Rectangular, between the two parietal bones only",
     "Circular, at the junction of the frontal bones",
-    "Triangular shaped, between the occipital and two parietal bones"
+    "Triangular, between the occipital and parietal bones"
    ],
    "ans": "D",
    "why": "اليافوخ الخلفي مثلثي الشكل وموجود بين العظم القذالي والعظمتين الجداريتين، وبيتقفل بنهاية الشهر الأول.",
@@ -352,7 +352,7 @@
    "num": 21,
    "q": "Chest circumference of the newborn at birth is:",
    "opts": [
-    "30.5 to 33 cm",
+    "30.5-33 cm",
     "33 to 35 cm",
     "36 to 38 cm",
     "27 to 29 cm"
@@ -488,7 +488,7 @@
    "num": 29,
    "q": "Which statement about the infant's vital signs is correct?",
    "opts": [
-    "Pulse 110 to 150 beats/minute and respiration 35 ± 10 cycles/minute",
+    "Pulse 110 to 150, respiration 35 ± 10",
     "Pulse 60 to 90 beats/minute and respiration 20 cycles/minute",
     "Pulse 120 to 150 beats/minute and temperature 39 °C",
     "Blood pressure 120/80 mmHg is normal in infancy"
