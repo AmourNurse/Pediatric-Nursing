@@ -1,0 +1,929 @@
+{
+ "id": "mock",
+ "no": "12",
+ "en": "Mock exam - the real final shape",
+ "ar": "امتحان تجريبي — شكل الفاينال",
+ "page": "3-97",
+ "items": [
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 1,
+   "id": "mock-m1",
+   "q": "A mother brings her 4-month-old for a check-up. His birth weight was 3.1 kg and today he weighs 6.3 kg. What should the nurse tell her?",
+   "opts": [
+    "Expected; weight doubles by 4 to 5 months",
+    "This is early; the weight should double by 8 months",
+    "This is excessive; start weaning foods today",
+    "This is low; he needs iron supplements"
+   ],
+   "ans": "A",
+   "why": "الطفل بيضاعف وزنه عند 4 لـ 5 شهور، وبيتضاعف تلات مرات عند 10 لـ 12 شهر. 6.3 كجم لطفل عنده 4 شهور يعني الوزن اتضاعف في الوقت الصح.",
+   "wrong": "الوزن مش بيتأخر لـ 8 شهور، والفطام بيبدأ بعد 6 شهور مش في الشهر الرابع.",
+   "ar": "أم أحضرت طفلها في الشهر الرابع للمتابعة، وزن الولادة 3.1 كجم واليوم 6.3 كجم. ماذا تقول لها الممرضة؟",
+   "pg": "6"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 2,
+   "id": "mock-m2",
+   "q": "An infant controls his head first, then sits, then stands and walks. Which principle of growth does this sequence show?",
+   "opts": [
+    "Proximodistal direction",
+    "Cephalocaudal direction",
+    "General to specific direction",
+    "Variable rate of growth"
+   ],
+   "ans": "B",
+   "why": "الاتجاه الرأسي-الذنبي معناه إن التحكم بيبدأ من الرأس وينزل للجذع والأطراف، عشان كده الطفل بيمسك راسه قبل ما يقعد ويمشي.",
+   "wrong": "الـ proximodistal معناه من المركز للأطراف (الجذع قبل اليد)، والـ general to specific معناه الحركات العامة قبل المهارة الدقيقة.",
+   "ar": "رضيع يتحكم في رأسه أولًا، ثم يجلس، ثم يقف ويمشي. أي مبدأ من مبادئ النمو يوضح هذا التسلسل؟",
+   "pg": "3"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 3,
+   "id": "mock-m3",
+   "q": "On the first day of life a newborn's head circumference is 34 cm and his chest 31 cm. How should the nurse interpret this?",
+   "opts": [
+    "Abnormal; both should measure about 33 cm",
+    "Abnormal; the chest should exceed the head at birth",
+    "Normal; the head is about 2 cm larger at birth",
+    "Normal; the head stays larger than the chest for life"
+   ],
+   "ans": "C",
+   "why": "عند الولادة محيط الرأس 33-35 سم ومحيط الصدر 30.5-33 سم، يعني الرأس أكبر بحوالي 2 سم، وبعدين الصدر بيكبر وبيتساوى مع الرأس في حدود سنة.",
+   "wrong": "الصدر مش أكبر من الرأس عند الولادة، والرأس مش بيفضل أكبر طول العمر؛ الاتنين بيتساووا بعد سنة.",
+   "ar": "في اليوم الأول من العمر محيط رأس المولود 34 سم ومحيط صدره 31 سم. كيف تفسر الممرضة ذلك؟",
+   "pg": "5"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 4,
+   "id": "mock-m4",
+   "q": "A mother of a 4-month-old says he is drooling, chewing his fist and refusing feeds, and asks whether he is teething. What is the best response?",
+   "opts": [
+    "Give him a bottle at night to settle him",
+    "Teeth should already be visible by 4 months",
+    "Teething causes diarrhea and fever, so he needs a check-up",
+    "Primary teeth begin at 5 to 6 months, so these signs fit"
+   ],
+   "ans": "D",
+   "why": "ظهور الأسنان اللبنية بيبدأ عند 5-6 شهور، والريالة والعض على الإيد من العلامات الطبيعية. التسنين مش سبب للإسهال ولا الحرارة.",
+   "wrong": "الإسهال والحرارة مش من التسنين، والرضاعة الليلية بالبزازة بتعمل تسوس.",
+   "ar": "أم لطفل عمره 4 شهور تقول إنه بيريّل ويعض على يده ويرفض الرضاعة وتسأل هل هذا تسنين. ما أفضل رد؟",
+   "pg": "7"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 5,
+   "id": "mock-m5",
+   "q": "A mother wants to start toilet training her 15-month-old. What should the nurse advise?",
+   "opts": [
+    "Wait; control comes at 24 to 30 months",
+    "Start now; bladder control is expected by 15 months",
+    "Start with bladder control before bowel control",
+    "Night control is achieved before daytime control"
+   ],
+   "ans": "A",
+   "why": "التحكم في الأمعاء بيسبق التحكم في المثانة، والتحكم النهاري للبول غالبًا بين 24 و30 شهر، والتحكم الليلي بييجي بعد كده.",
+   "wrong": "التحكم في المثانة مش قبل الأمعاء، والتحكم الليلي مش قبل النهاري.",
+   "ar": "أم تريد بدء تدريب طفلها (15 شهرًا) على الحمام. بماذا تنصحها الممرضة؟",
+   "pg": "11"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 6,
+   "id": "mock-m6",
+   "q": "A 2-year-old throws himself on the floor screaming when his mother refuses a sweet. What is the best interpretation?",
+   "opts": [
+    "A sign of a serious emotional problem",
+    "Normal expression of anger",
+    "A sign of delayed language development",
+    "A behaviour that needs punishment"
+   ],
+   "ans": "B",
+   "why": "نوبات الغضب في الطودلر طريقة طبيعية يعبّر بيها عن الغضب، لأن الكلام لسه مش كفاية عنده، وبتقل لما يتعلم يعبّر بالكلام.",
+   "wrong": "دي مش علامة على مشكلة نفسية ولا تأخر كلام، والعقاب بيزودها مش بيقللها.",
+   "ar": "طفل عمره سنتان يرمي نفسه على الأرض ويصرخ لأن أمه رفضت إعطاءه حلوى. ما التفسير الأنسب؟",
+   "pg": "11"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 7,
+   "id": "mock-m7",
+   "q": "A 4-year-old refuses to sleep alone, says he is afraid of the dark, and clings to his father while pushing his mother away. How should the nurse describe this?",
+   "opts": [
+    "Evidence of separation anxiety disorder",
+    "A sign of parental neglect",
+    "Normal for the preschool stage",
+    "A delay in social development"
+   ],
+   "ans": "C",
+   "why": "الخوف من الظلمة والتمسك بالأب أو الأم من الجنس الآخر من العلامات الانفعالية الطبيعية في مرحلة ما قبل المدرسة.",
+   "wrong": "ده مش إهمال ولا اضطراب انفصال؛ اضطراب الانفصال بيظهر في سن أصغر وبعلامات أشد زي رفض المدرسة.",
+   "ar": "طفل 4 سنوات يرفض النوم وحده ويقول إنه يخاف الظلام، ويتشبث بأبيه ويرفض أمه. كيف تصف الممرضة ذلك؟",
+   "pg": "13"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 8,
+   "id": "mock-m8",
+   "q": "A mother of a 13-year-old boy says he has not started his growth spurt although his 11-year-old sister has. What is the best explanation?",
+   "opts": [
+    "Normal; boys spurt at 17 years",
+    "Abnormal; boys spurt before girls",
+    "Abnormal; growth has stopped in boys at 13",
+    "Normal; boys spurt later than girls"
+   ],
+   "ans": "D",
+   "why": "قفزة النمو عند البنات بتبدأ 10-14 سنة وعند الأولاد 12-16 سنة، فالتأخر النسبي عند الولد 13 سنة طبيعي.",
+   "wrong": "قفزة النمو عند الأولاد مش بعد 17 سنة، والنمو مش بيقف عند 13 سنة.",
+   "ar": "أم لولد عمره 13 سنة تقول إنه لم يبدأ قفزة النمو بينما أخته ذات الـ 11 سنة بدأت. ما التفسير الأنسب؟",
+   "pg": "15"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 9,
+   "id": "mock-m9",
+   "q": "One minute after birth a newborn has a heart rate of 130, a strong cry, a pink body with blue hands and feet, active movement, and coughs when suctioned. What is his Apgar score?",
+   "opts": [
+    "9",
+    "8",
+    "7",
+    "10"
+   ],
+   "ans": "A",
+   "why": "النبض 130 = 2، الصريخ القوي والتنفس = 2، اللون وردي بأطراف زرقاء = 1، الحركة النشطة = 2، رد الفعل للشفط = 2. المجموع 9.",
+   "wrong": "لو حسبنا اللون 2 يبقى 10، وده غلط لأن زرقة الأطراف بتاخد درجة واحدة بس.",
+   "ar": "بعد دقيقة من الولادة: نبض 130، صريخ قوي، جسم وردي وأطراف زرقاء، حركة نشطة، وكحة عند الشفط. ما درجة أبجار؟",
+   "pg": "17"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 10,
+   "id": "mock-m10",
+   "q": "A newborn has a soft scalp swelling that crosses the suture lines and pits on pressure, and it appeared immediately after birth. What is this?",
+   "opts": [
+    "Cephalohematoma",
+    "Caput succedaneum",
+    "Subgaleal hemorrhage",
+    "Mongolian spot"
+   ],
+   "ans": "B",
+   "why": "الكابوت سوكيدانيوم ارتشاح مصلي فوق السمحاق بحدود غير واضحة وبيعدي خطوط الدروز، وبيظهر من أول يوم وبيختفي بسرعة.",
+   "wrong": "السيفالوهيماتوما محدودة بخطوط الدروز وبتكبر في اليوم التاني أو التالت، والمنغوليان سبوت بقعة زرقاء في أسفل الظهر.",
+   "ar": "مولود عنده تورم لين في فروة الرأس يتعدى خطوط الدروز ويحدث انطباع بالضغط، ظهر فور الولادة. ما هذا؟",
+   "pg": "20"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 11,
+   "id": "mock-m11",
+   "q": "The nurse examines a newborn's umbilical cord and counts two arteries and one vein. What does this mean?",
+   "opts": [
+    "Suggests renal agenesis",
+    "Suggests a chromosomal anomaly",
+    "Normal finding",
+    "Needs immediate clamping"
+   ],
+   "ans": "C",
+   "why": "الحبل السري الطبيعي فيه شريانين ووريد واحد. لو لقيت شريان واحد بس ده اللي بيحتاج فحص للكلى والقلب.",
+   "wrong": "شريان واحد هو اللي بيرتبط بعيوب الكلى، لكن شريانين ووريد هو الطبيعي.",
+   "ar": "الممرضة تفحص الحبل السري لمولود فتجد شريانين ووريدًا واحدًا. ماذا يعني ذلك؟",
+   "pg": "22"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 12,
+   "id": "mock-m12",
+   "q": "A newborn passes a greenish-black sticky stool on the first day. The mother is worried. What is the nurse's response?",
+   "opts": [
+    "It is a sign of infection",
+    "It means he is bleeding in the gut",
+    "It means he is not feeding enough",
+    "Meconium; normal in the first days"
+   ],
+   "ans": "D",
+   "why": "العقي هو أول براز، لونه أخضر غامق ولزج، وبيطلع في أول 3-4 أيام لحد ما يتحول للبراز الانتقالي ثم براز الرضاعة.",
+   "wrong": "اللون الغامق مش دم ولا علامة عدوى؛ الدم بيبقى أحمر أو أسود لامع مع علامات تانية.",
+   "ar": "مولود يخرج برازًا أخضر غامقًا لزجًا في أول يوم، والأم قلقة. ما رد الممرضة؟",
+   "pg": "22"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 13,
+   "id": "mock-m13",
+   "q": "A preterm infant with respiratory distress syndrome needs oxygen. How should it be given?",
+   "opts": [
+    "Heated, humidified oxygen by head box",
+    "100% oxygen by face mask continuously",
+    "Nasal cannula at 6 litres a minute",
+    "Bag and mask ventilation every hour"
+   ],
+   "ans": "A",
+   "why": "في RDS الأكسجين بيتدي 30-40% مدفأ ومرطب عن طريق هيد بوكس، لأن التركيزات العالية بتضر رئة المبتسر.",
+   "wrong": "الأكسجين 100% مش مطلوب هنا وبيسبب تسمم أكسجين واعتلال شبكية، والباج والمسك بيتحفظ للحالات اللي بتوقف تنفس.",
+   "ar": "طفل مبتسر مصاب بمتلازمة الضائقة التنفسية يحتاج أكسجين. كيف يُعطى؟",
+   "pg": "26"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 14,
+   "id": "mock-m14",
+   "q": "A newborn with jaundice is under phototherapy. Which nursing action is correct?",
+   "opts": [
+    "Apply baby oil after each feed",
+    "Avoid oily lubricants on the exposed skin",
+    "Keep the eyes uncovered to prevent infection",
+    "Stop the light during feeding only"
+   ],
+   "ans": "B",
+   "why": "الزيوت واللوشن بتمنع نفاذ الضوء للجلد فبتقلل فاعلية الفوتوثيرابي، والطفل بيتقلب كل شوية والعينين بتتغطى.",
+   "wrong": "العينين لازم تتغطى أثناء الفوتوثيرابي، والنور مبيتوقفش وقت الرضاعة إلا لو فيه سياسة تانية في المكان.",
+   "ar": "مولود مصاب بالصفراء تحت العلاج بالضوء. أي إجراء تمريضي صحيح؟",
+   "pg": "28"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 15,
+   "id": "mock-m15",
+   "q": "A newborn's unconjugated bilirubin is rising. Above which level is there a real risk of kernicterus?",
+   "opts": [
+    "12.9 mg/dl",
+    "10 mg/dl",
+    "20 mg/dl",
+    "15 mg/dl"
+   ],
+   "ans": "C",
+   "why": "خطر الكيرنيكتيروس بيبدأ لما البيليروبين غير المقترن يعدي 20 مجم/دل، وده اللي بيترسب في العقد القاعدية ويسبب تلف دماغي.",
+   "wrong": "12.9 هو حد الهايبربيليروبينيميا عند الطفل التام، و15 هو الحد في المبتسر، ومش دول حدود الكيرنيكتيروس.",
+   "ar": "بيليروبين مولود غير مقترن في ارتفاع. فوق أي مستوى يصبح خطر الكيرنيكتيروس حقيقيًا؟",
+   "pg": "27"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 16,
+   "id": "mock-m16",
+   "q": "A 10-day-old newborn at home develops fever, poor feeding and lethargy. Which type of sepsis is this?",
+   "opts": [
+    "Not sepsis; fever is unusual at this age",
+    "Early-onset, acquired during delivery",
+    "Congenital, acquired in utero",
+    "Late-onset, from the care environment"
+   ],
+   "ans": "D",
+   "why": "السينس المتأخر بيظهر بعد أول 72 ساعة ومصدره البيئة والرعاية، أما المبكر فبيظهر في أول 72 ساعة ومصدره الولادة.",
+   "wrong": "السينس المبكر مرتبط بالولادة والعدوى داخل الرحم، والفترة دي بتخلي المتأخر هو الاحتمال الأشهر.",
+   "ar": "مولود عمره 10 أيام في المنزل ظهرت عليه حرارة ورفض رضاعة وخمول. أي نوع من تسمم الدم هذا؟",
+   "pg": "30"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 17,
+   "id": "mock-m17",
+   "q": "A child with diarrhea is lethargic, his eyes are sunken, he drinks poorly and his skin pinch returns very slowly. How is his dehydration classified?",
+   "opts": [
+    "Severe dehydration",
+    "Moderate dehydration",
+    "Mild dehydration",
+    "No dehydration"
+   ],
+   "ans": "A",
+   "why": "علامتين أو أكتر من الأربعة (الحالة العامة، العينين، العطش، الجلد) في خانة الشديدة = جفاف شديد، وده محتاج سوائل وريدية فورًا.",
+   "wrong": "الجفاف المتوسط علاماته أخف، لكن الطفل هنا خامل وبيشرب بصعوبة وجلده راجع ببطء شديد.",
+   "ar": "طفل مصاب بإسهال، خامل، عيناه غائرتان، يشرب بصعوبة، والجلد يرجع ببطء شديد. كيف يصنف الجفاف؟",
+   "pg": "34"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 18,
+   "id": "mock-m18",
+   "q": "While a mother gives oral rehydration solution, the child's eyelids become puffy. What should the nurse advise?",
+   "opts": [
+    "Increase the ORS to catch up",
+    "Stop ORS and give plain water",
+    "Add extra sugar to the solution",
+    "Stop all fluids for 6 hours"
+   ],
+   "ans": "B",
+   "why": "انتفاخ الجفون معناه زيادة سوائل، فبنوقف الـ ORS وندي رضاعة طبيعية ومياه عادية لحد ما يتحسن.",
+   "wrong": "زيادة المحلول أو السكر بتزود الإسهال الأسموزي، ومنع كل السوائل خطر لأنه بيعمّق الجفاف.",
+   "ar": "أثناء إعطاء محلول معالجة الجفاف أصبح جفنا الطفل منتفخين. بماذا تنصح الممرضة؟",
+   "pg": "35"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 19,
+   "id": "mock-m19",
+   "q": "A child's diarrhea has stopped and he is feeding again. What should the nurse teach the mother about food?",
+   "opts": [
+    "Only liquids for the next week",
+    "Half the usual amount for ten days",
+    "One extra meal a day for two weeks",
+    "Stop milk for one month"
+   ],
+   "ans": "C",
+   "why": "بعد وقف الإسهال الطفل محتاج وجبة زيادة كل يوم لمدة أسبوعين، وأكتر لو فيه سوء تغذية، عشان يعوّض اللي خسره.",
+   "wrong": "تقليل الأكل أو منع اللبن بيطوّل سوء التغذية؛ الرضاعة الطبيعية بتكمل عادي.",
+   "ar": "توقف إسهال طفل وبدأ يأكل. ماذا تعلّم الممرضة الأم عن التغذية؟",
+   "pg": "37"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 20,
+   "id": "mock-m20",
+   "q": "Why is acute otitis media more common in infants than in older children?",
+   "opts": [
+    "Their immune system is fully mature",
+    "Their tonsils are larger and block drainage",
+    "Their nasal passages are narrower",
+    "A short, wide, straight eustachian tube"
+   ],
+   "ans": "D",
+   "why": "قناة استاكيوس عند الرضيع قصيرة وواسعة ومستقيمة، فالميكروبات بتطلع بسهولة من البلعوم للأذن الوسطى.",
+   "wrong": "اللوز الكبيرة بتعمل مشاكل تنفسية مش انسداد قناة استاكيوس، والمناعة عند الرضيع أقل مش أنضج.",
+   "ar": "لماذا يكثر التهاب الأذن الوسطى الحاد عند الرضع أكثر من الأطفال الأكبر؟",
+   "pg": "45"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 21,
+   "id": "mock-m21",
+   "q": "A child with acute otitis media cries with ear pain. Which nursing measure relieves the pain during the attack?",
+   "opts": [
+    "A hot water bag over the ear",
+    "Cold compresses over the ear",
+    "Ear drops with antibiotics",
+    "Packing the ear with cotton"
+   ],
+   "ans": "A",
+   "why": "قربة الماء الدافئ على الأذن والطفل نايم على الناحية المصابة بتقلل الألم وقت النوبة، مع المسكنات والبنسلين أو الأموكسيسيلين.",
+   "wrong": "الكمادات الباردة مش بتريح في التهاب الأذن الوسطى، وقطرات الأذن مش العلاج الأساسي هنا.",
+   "ar": "طفل مصاب بالتهاب أذن وسطى حاد يبكي من ألم الأذن. أي إجراء تمريضي يخفف الألم أثناء النوبة؟",
+   "pg": "47"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 22,
+   "id": "mock-m22",
+   "q": "A 4-month-old with acute bronchiolitis has a respiratory rate of 70, shallow breathing and subcostal retractions. What nursing care is most appropriate?",
+   "opts": [
+    "Feed him by nipple every two hours",
+    "Oxygen tent with high humidity",
+    "Give sedatives to reduce distress",
+    "Keep him flat in a cot and suction hourly"
+   ],
+   "ans": "B",
+   "why": "في الالتهاب الشعيبي الحاد الطفل محتاج أكسجين برطوبة عالية في خيمة أكسجين، وتغذية بأنبوبة لو التنفس سريع، وتجنب المهدئات.",
+   "wrong": "الرضاعة بالبزازة متعبة وممكن تعمل شرقة، والمهدئات بتقلل التنفس وبتضر في الضائقة التنفسية.",
+   "ar": "طفل 4 شهور مصاب بالتهاب شعبي حاد: معدل التنفس 70، تنفس سطحي، وسحب تحت الضلوع. ما الرعاية التمريضية الأنسب؟",
+   "pg": "49"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 23,
+   "id": "mock-m23",
+   "q": "A school-age child has a dry hacking cough that is worse at night, after an upper respiratory infection. What does this suggest?",
+   "opts": [
+    "Acute bronchiolitis",
+    "Lobar pneumonia",
+    "Bronchitis",
+    "Otitis media"
+   ],
+   "ans": "C",
+   "why": "التهاب الشعيبات كحته جافة نابحة وبتزيد بالليل، وبيبدأ بعد عدوى تنفسية علوية.",
+   "wrong": "الالتهاب الرئوي بيعمل كحة منتجة وحرارة عالية وعلامات في الصدر، والالتهاب الشعيبي الحاد في الرضع.",
+   "ar": "طفل في سن المدرسة عنده كحة جافة نابحة تزيد ليلًا بعد عدوى تنفسية علوية. إلى أي شيء يشير ذلك؟",
+   "pg": "48"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 24,
+   "id": "mock-m24",
+   "q": "A 7-year-old has had four attacks of tonsillitis each year for two years. What is the appropriate management?",
+   "opts": [
+    "Remove the tonsils immediately at this age",
+    "Continue medical treatment only",
+    "Give long-term steroids",
+    "Consider tonsillectomy"
+   ],
+   "ans": "D",
+   "why": "الاستئصال بيتفكر فيه لو الطفل عنده حوالي 4 نوبات سنويًا لمدة سنتين، ومش قبل 12 سنة إلا لضرورة.",
+   "wrong": "الستيرويدات مش علاج التهاب اللوزتين، والاستئصال مش فوري في السن ده إلا لو في مضاعفات.",
+   "ar": "طفل 7 سنوات عنده أربع نوبات التهاب لوزتين سنويًا لمدة سنتين. ما التدبير المناسب؟",
+   "pg": "44"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 25,
+   "id": "mock-m25",
+   "q": "A child with lobar pneumonia is restless and keeps turning to lie on his right side. What should the nurse do?",
+   "opts": [
+    "Allow him to lie on the affected side",
+    "Keep him flat on his back at all times",
+    "Force him to lie on the left side",
+    "Raise the foot of the bed"
+   ],
+   "ans": "A",
+   "why": "الطفل بيتحمل الناحية المصابة عشان يقلل حركة الناحية السليمة ويسهل التهوية، فبنسمح بوضع الراحة اللي يريحه.",
+   "wrong": "إجبار الطفل على وضع معين بيزود الانزعاج، والوضع نصف الجالس أفضل للتنفس من تمديد الجسم.",
+   "ar": "طفل مصاب بالتهاب رئوي فصي غير مستقر ويستمر في الالتفاف لينام على جانبه الأيمن. ماذا تفعل الممرضة؟",
+   "pg": "51"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 26,
+   "id": "mock-m26",
+   "q": "Two weeks after a sore throat, a 7-year-old develops puffy eyelids and dark, cola-coloured urine. What is the most likely diagnosis?",
+   "opts": [
+    "Nephrotic syndrome",
+    "Acute glomerulonephritis",
+    "Urinary tract infection",
+    "Acute renal failure from dehydration"
+   ],
+   "ans": "B",
+   "why": "بعد التهاب حلق بالمكور السبتي بحوالي 1-2 أسبوع بيظهر التهاب الكبيبات: وذمة حول العين وبول بلون الشاي أو الكولا وارتفاع ضغط.",
+   "wrong": "النفروز بيبدأ بوذمة عامة وبروتين كتير في البول، والالتهاب البولي بيعمل حرقان وتكرار تبول مش بول داكن.",
+   "ar": "بعد أسبوعين من التهاب الحلق، طفل 7 سنوات ظهر عنده انتفاخ الجفون وبول داكن بلون الكولا. ما التشخيص الأشبه؟",
+   "pg": "54"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 27,
+   "id": "mock-m27",
+   "q": "How long should a child with acute glomerulonephritis stay on bed rest?",
+   "opts": [
+    "Until the edema disappears completely",
+    "For exactly two weeks from admission",
+    "Until urine is free of blood cells",
+    "Until blood pressure is normal"
+   ],
+   "ans": "C",
+   "why": "الراحة التامة في الطور الحاد لحد ما البول يبقى خالي من كرات الدم، لأن المجهود بيزود ترشيح البروتين والدم.",
+   "wrong": "اختفاء الوذمة أو ضبط الضغط مش معناه إن الكلى ارتاحت؛ المعيار هو خلو البول من الدم.",
+   "ar": "إلى متى تبقى الطفلة المصابة بالتهاب كبيبات الكلى الحاد في راحة تامة؟",
+   "pg": "56"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 28,
+   "id": "mock-m28",
+   "q": "A child with nephrotic syndrome passes 600 ml of urine in 24 hours. How much fluid should he be allowed?",
+   "opts": [
+    "2000 ml",
+    "600 ml",
+    "1400 ml",
+    "1000 ml"
+   ],
+   "ans": "D",
+   "why": "السوائل المسموحة = بول 24 ساعة + 400 مل، يعني 600 + 400 = 1000 مل في اليوم.",
+   "wrong": "600 مل لوحده مش كفاية، و1400 أو 2000 زيادة عن المسموح وبتزود الوذمة وحمل القلب.",
+   "ar": "طفل مصاب بمتلازمة النفروز يخرج 600 مل بول في 24 ساعة. كم كمية السوائل المسموحة؟",
+   "pg": "59"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 29,
+   "id": "mock-m29",
+   "q": "Which skin care measure is correct for a child with nephrotic syndrome and marked edema?",
+   "opts": [
+    "Never use adhesive tape on the skin",
+    "Apply tape firmly to secure dressings",
+    "Bathe with hot water twice daily",
+    "Massage the edematous legs"
+   ],
+   "ans": "A",
+   "why": "الجلد المتورم هش وسهل التسلخ، فممنوع اللاصق والضغط عليه، وبنحافظ على الجلد ناشف ونظيف.",
+   "wrong": "اللاصق بيعمل تسلخ في الجلد المتورم، والمياه الساخنة والتدليك بيزودوا احتباس السوائل وتلف الجلد.",
+   "ar": "أي إجراء للعناية بالجلد صحيح لطفل مصاب بمتلازمة النفروز مع وذمة واضحة؟",
+   "pg": "59"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 30,
+   "id": "mock-m30",
+   "q": "A mother is taught to give oral iron to her 2-year-old. Which instruction is correct?",
+   "opts": [
+    "Give it with milk at bedtime",
+    "Between meals, through a straw",
+    "Give it once a day with tea",
+    "Stop it when the stool turns dark"
+   ],
+   "ans": "B",
+   "why": "الحديد بيتاخد على 3 جرعات بين الوجبات، وعصير فواكه حامضي بيزود الامتصاص، والشاليموه بيحمي الأسنان من التصبغ.",
+   "wrong": "اللبن والشاي بيمنعوا امتصاص الحديد، وتغير لون البراز للأخضر الغامق طبيعي ومش سبب للوقف.",
+   "ar": "تُعلَّم الأم إعطاء الحديد الفموي لطفلها (سنتان). أي تعليم صحيح؟",
+   "pg": "64"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 31,
+   "id": "mock-m31",
+   "q": "A child with iron deficiency anemia has a hemoglobin of 3.5 g/dl and is breathless at rest. What is indicated?",
+   "opts": [
+    "Intramuscular iron",
+    "Oral iron only",
+    "Blood transfusion",
+    "Observation at home"
+   ],
+   "ans": "C",
+   "why": "نقل الدم بيتعمل لما الهيموجلوبين أقل من 4 جم/دل أو لو الطفل بيعاني من ضيق نفس شديد.",
+   "wrong": "الحديد الفموي أو العضلي بياخد أسابيع، وده مش وقته مع هيموجلوبين 3.5 وضيق نفس.",
+   "ar": "طفل مصاب بأنيميا نقص الحديد هيموجلوبينه 3.5 جم/دل ويعاني ضيق نفس وقت الراحة. ما المطلوب؟",
+   "pg": "63"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 32,
+   "id": "mock-m32",
+   "q": "A child on chemotherapy has painful mouth ulcers and refuses to eat. Which measure helps most before meals?",
+   "opts": [
+    "Withholding food until the ulcers heal",
+    "A firm toothbrush after each meal",
+    "Hot saline rinses before meals",
+    "Local anesthetic before meals"
+   ],
+   "ans": "D",
+   "why": "الفم بيتقرح من الكيمو، فبنستخدم مخدر موضعي قبل الأكل، وننظف الفم بمحلول ملح أو بيكربونات بعد 4 ساعات من الجرعة.",
+   "wrong": "الفرشاة الخشنة والغرغرة الساخنة بيزودوا النزيف والألم، ومنع الأكل بيزود سوء التغذية.",
+   "ar": "طفل يتلقى علاجًا كيميائيًا يعاني تقرحات مؤلمة في الفم ويرفض الأكل. أي إجراء يساعد أكثر قبل الوجبات؟",
+   "pg": "69"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 33,
+   "id": "mock-m33",
+   "q": "Which nursing measure is correct for a child with leukemia during chemotherapy?",
+   "opts": [
+    "No rectal temperature",
+    "Give live vaccines to boost immunity",
+    "Use aspirin for fever",
+    "Allow visitors with colds if masked"
+   ],
+   "ans": "A",
+   "why": "ممنوع قياس الحرارة أو التحاميل الشرجية عشان خطر النزيف والعدوى مع نقص الصفائح، وممنوع التطعيمات الحية والأسبرين.",
+   "wrong": "التطعيمات الحية خطر في نقص المناعة، والأسبرين مرتبط بالنزيف ومتلازمة راي.",
+   "ar": "أي إجراء تمريضي صحيح لطفل مصاب باللوكيميا أثناء العلاج الكيميائي؟",
+   "pg": "69"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 34,
+   "id": "mock-m34",
+   "q": "A toddler with tetralogy of Fallot becomes cyanotic and squats during play. Why does squatting help?",
+   "opts": [
+    "It increases the pulmonary blood flow directly",
+    "It raises systemic resistance",
+    "It slows the heart rate",
+    "It reduces oxygen demand of muscles"
+   ],
+   "ans": "B",
+   "why": "القرفصاء بترفع المقاومة الطرفية فتقلل الاتجاه من اليمين للشمال وتحسّن تدفق الدم للرئة، فبتقل الزرقة.",
+   "wrong": "القرفصاء مش بتزود تدفق الرئة مباشرة ولا بتقلل احتياج العضلات؛ التأثير عن طريق المقاومة الطرفية.",
+   "ar": "طفل عمره سنتان مصاب برباعية فالو يزرقّ ويقرفص أثناء اللعب. لماذا تفيد القرفصاء؟",
+   "pg": "75"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 35,
+   "id": "mock-m35",
+   "q": "The mother of an infant on digoxin reports a pulse of 88 beats per minute before the dose. What should the nurse tell her?",
+   "opts": [
+    "Give half the dose",
+    "Give the full dose as prescribed",
+    "Hold the dose; call the doctor",
+    "Give it with milk"
+   ],
+   "ans": "C",
+   "why": "الديجوكسين بيتوقف لو النبض أقل من 90-100 في الرضع أو أقل من 70 في الأطفال الأكبر، لأن ده بداية تسمم.",
+   "wrong": "إعطاء الجرعة كاملة مع نبض 88 خطر، ونص جرعة مش مبدأ في الديجوكسين؛ الجرعة يا كاملة يا بتتوقف.",
+   "ar": "أم لطفل رضيع على الديجوكسين تقيس نبضًا 88 قبل الجرعة. بماذا تنصحها الممرضة؟",
+   "pg": "77"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 36,
+   "id": "mock-m36",
+   "q": "The mother remembers 6 hours late that she missed the digoxin dose. What should she do?",
+   "opts": [
+    "Give it and stop tomorrow's dose",
+    "Give the missed dose now",
+    "Give two doses together",
+    "Skip it; give the next on time"
+   ],
+   "ans": "D",
+   "why": "لو فاتت الجرعة أكتر من 4 ساعات بنسيبها وندي الجرعة الجديدة في ميعادها، عشان مايحصلش تراكم وتسمم.",
+   "wrong": "تعويض الجرعة أو دمج جرعتين بيسبب تسمم ديجوكسين، وتغيير جرعة بكرة من غير الطبيب خطر.",
+   "ar": "الأم تتذكر بعد 6 ساعات أنها نسيت جرعة الديجوكسين. ماذا تفعل؟",
+   "pg": "77"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 37,
+   "id": "mock-m37",
+   "q": "A newborn has weak femoral pulses and a blood pressure higher in the arms than in the legs. Which defect fits?",
+   "opts": [
+    "Coarctation of the aorta",
+    "Ventricular septal defect",
+    "Tetralogy of Fallot",
+    "Patent ductus arteriosus"
+   ],
+   "ans": "A",
+   "why": "تضيق الأورطي بيقلل النبض الفخذي ويرفع الضغط في الإيدين، وده اللي بيميزه عن باقي العيوب.",
+   "wrong": "VSD بيعمل لغط واتجاه شمال-يمين، ورباعية فالو زرقة، وPDA نبض واسع؛ مفيش فرق ضغط بين الإيد والرجل.",
+   "ar": "مولود نبضه الفخذي ضعيف وضغط ذراعيه أعلى من رجليه. أي عيب خلقي يناسب ذلك؟",
+   "pg": "74"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 38,
+   "id": "mock-m38",
+   "q": "A child has recovered from acute rheumatic fever. What is needed to prevent recurrence?",
+   "opts": [
+    "Daily oral penicillin for life",
+    "Monthly benzathine penicillin",
+    "A single dose of penicillin",
+    "Yearly influenza vaccine alone"
+   ],
+   "ans": "B",
+   "why": "الوقاية من تكرار الحمى الروماتيزمية بتتم بحقنة بنزاثين بنسلين عضل كل شهر، لأن كل نوبة بتزود تلف الصمام.",
+   "wrong": "جرعة واحدة مش كفاية، والتطعيم ضد الإنفلونزا لوحده مش بيحمي من تكرار الحمى الروماتيزمية.",
+   "ar": "شُفي طفل من الحمى الروماتيزمية الحادة. ما المطلوب لمنع التكرار؟",
+   "pg": "81"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 39,
+   "id": "mock-m39",
+   "q": "A newborn with Down syndrome is examined. What is the expected finding about congenital heart disease?",
+   "opts": [
+    "All have tetralogy of Fallot",
+    "Heart defects are rare in Down syndrome",
+    "About 50% have a heart defect",
+    "Defects appear only after one year"
+   ],
+   "ans": "C",
+   "why": "حوالي 50% من أطفال داون عندهم عيب قلبي خلقي، وأشهرهم VSD، فكل طفل داون لازم إيكو.",
+   "wrong": "العيوب مش نادرة ولا كلها رباعية فالو، وبتتكتشف في أول أيام مش بعد سنة.",
+   "ar": "مولود مصاب بمتلازمة داون يُفحص. ما المتوقع بخصوص عيوب القلب الخلقية؟",
+   "pg": "72"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 40,
+   "id": "mock-m40",
+   "q": "A 6-year-old with hydrocephalus complains of a severe bifrontal headache and vomits in the morning. What does this suggest?",
+   "opts": [
+    "Dehydration",
+    "A shunt infection only",
+    "A normal postoperative finding",
+    "Raised intracranial pressure"
+   ],
+   "ans": "D",
+   "why": "الصداع الشديد الجبهي والترجيع الصباحي من علامات ارتفاع الضغط داخل الجمجمة في الطفل الأكبر، ولازم إبلاغ الطبيب فورًا.",
+   "wrong": "عدوى الشنت بتحتاج حرارة واحمرار على مسار الشنت، والصداع والترجيع مش علامة طبيعية.",
+   "ar": "طفل 6 سنوات مصاب بالاستسقاء الدماغي يشكو صداعًا جبهيًا شديدًا ويترجّع صباحًا. إلى أي شيء يشير ذلك؟",
+   "pg": "86"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 41,
+   "id": "mock-m41",
+   "q": "A nurse is changing the position of an infant with hydrocephalus and a large head. What is the correct action?",
+   "opts": [
+    "Support the head while turning the body",
+    "Lift him by the shoulders and let the head hang",
+    "Turn the head first, then the body",
+    "Keep the head lower than the body"
+   ],
+   "ans": "A",
+   "why": "الرأس الكبير تقيل، فلازم نسنّده ونحركه مع الجسم كوحدة واحدة عشان الرقبة ما تتلوىش ولا تحصل إصابة.",
+   "wrong": "رفع الطفل من كتفه وسيب الراس معلق خطر على فقرات الرقبة، وخفض الرأس بيزود الضغط داخل الجمجمة.",
+   "ar": "الممرضة تغيّر وضع رضيع مصاب بالاستسقاء الدماغي ورأسه كبير. ما التصرف الصحيح؟",
+   "pg": "88"
+  },
+  {
+   "k": "mcq",
+   "lec": "mock",
+   "num": 42,
+   "id": "mock-m42",
+   "q": "A child in the ward begins a generalized seizure. What must the nurse be sure of?",
+   "opts": [
+    "That his limbs are held firmly",
+    "Nothing is placed in his mouth",
+    "That he is given water to drink",
+    "That a tongue blade is inserted"
+   ],
+   "ans": "B",
+   "why": "أثناء التشنج ممنوع نحط أي حاجة في الفم ولا نكبح الأطراف؛ بنأمن المكان ونلفه على جنبه بعد ما يخلص ونراقب اللون والنبض.",
+   "wrong": "التونج بليد بيسبب كسر الأسنان وإصابة الفم، وكبح الأطراف بيعمل كسور.",
+   "ar": "طفل في القسم يبدأ تشنجًا معممًا. ما الذي يجب أن تتأكد منه الممرضة؟",
+   "pg": "91"
+  },
+  {
+   "k": "essay",
+   "lec": "mock",
+   "num": 1,
+   "id": "mock-e1",
+   "q": "Mention the manifestations of hydrocephalus in early infancy.",
+   "ar": "اذكر مظاهر الاستسقاء الدماغي في الطفولة المبكرة.",
+   "points": [
+    [
+     "Tense, bulging fontanels.",
+     "اليافوخ مشدود وبارز."
+    ],
+    [
+     "Widely separated sutures.",
+     "الدروز متباعدة وواسعة."
+    ],
+    [
+     "Enlarged head diameter.",
+     "قطر الرأس أكبر من الطبيعي."
+    ],
+    [
+     "Shiny scalp with prominent scalp veins.",
+     "فروة الرأس لامعة والأوردة باينة."
+    ],
+    [
+     "Sunset eyes, with the sclera visible above the iris.",
+     "عين الغروب: بياض العين بيبان فوق القزحية."
+    ],
+    [
+     "Irritability or lethargy with a decreased level of consciousness.",
+     "عصبية أو خمول مع نقص في درجة الوعي."
+    ],
+    [
+     "Vomiting is common.",
+     "الترجيع شائع."
+    ]
+   ],
+   "trick": "علامات الرضيع كلها في راسه: يافوخ مشدود، دروز مفتوحة، راس بتكبر، شعر لامع وعروق باينة، عين غروب، ومزاج متعصب أو خمول مع ترجيع.",
+   "pg": "85"
+  },
+  {
+   "k": "essay",
+   "lec": "mock",
+   "num": 2,
+   "id": "mock-e2",
+   "q": "Enumerate the signs of increased intracranial pressure.",
+   "ar": "اذكر علامات ارتفاع الضغط داخل الجمجمة.",
+   "points": [
+    [
+     "Bulging of the anterior fontanel.",
+     "بروز اليافوخ الأمامي."
+    ],
+    [
+     "Headache, severe and bifrontal in the older child.",
+     "صداع شديد في الجبهة عند الطفل الأكبر."
+    ],
+    [
+     "Projectile vomiting.",
+     "ترجيع نافوري."
+    ],
+    [
+     "Papilledema and blurring of vision.",
+     "وذمة حليمة العصب البصري وغباش في الرؤية."
+    ],
+    [
+     "A decreased pulse rate with a raised blood pressure.",
+     "نقص في معدل النبض مع ارتفاع ضغط الدم."
+    ],
+    [
+     "Irritability and restlessness, with personality changes.",
+     "عصبية وعدم راحة مع تغيرات في الشخصية."
+    ]
+   ],
+   "trick": "الضغط العالي = راس بتكبر من جوه + ترجيع بيطير + عين مش شايفة كويس + نبض بيقل وضغط بيطلع + طفل مضايق ومتغير.",
+   "pg": "86"
+  },
+  {
+   "k": "essay",
+   "lec": "mock",
+   "num": 3,
+   "id": "mock-e3",
+   "q": "Describe the general nursing care for a child with hydrocephalus.",
+   "ar": "اشرح الرعاية التمريضية العامة لطفل مصاب بالاستسقاء الدماغي.",
+   "points": [
+    [
+     "Support the child and the parents during hospitalization.",
+     "دعم الطفل والأهل أثناء الإقامة في المستشفى."
+    ],
+    [
+     "Observe, record and report the symptoms of increased intracranial pressure.",
+     "مراقبة وتسجيل وإبلاغ علامات ارتفاع الضغط داخل الجمجمة."
+    ],
+    [
+     "Measure the head circumference daily, above the eyebrows and around the occiput.",
+     "قياس محيط الرأس يوميًا فوق الحواجب وحول مؤخرة الرأس."
+    ],
+    [
+     "Provide good skin care, change the position frequently, and place sheepskin under an enlarged head.",
+     "عناية جيدة بالجلد وتغيير الوضع كثيرًا ووضع جلد طبيعي تحت الرأس الكبير."
+    ],
+    [
+     "Support the head carefully and move the head and body together.",
+     "تسند الرأس بحرص وتحريكه مع الجسم كوحدة واحدة."
+    ],
+    [
+     "Maintain adequate nutrition with small frequent feeds and burping.",
+     "تغذية كافية بوجبات صغيرة متكررة مع التجشؤ."
+    ],
+    [
+     "Keep noise and bright light to a minimum, and place the infant on the right side with the head slightly raised after feeding.",
+     "تقليل الضوضاء والضوء القوي، ووضع الرضيع على الجانب الأيمن ورأسه مرفوع قليلًا بعد الرضاعة."
+    ],
+    [
+     "Prepare the child and the parents for diagnostic procedures and surgery.",
+     "تهيئة الطفل والأهل للفحوص والجراحة."
+    ]
+   ],
+   "trick": "خطة الرعاية بالترتيب: طمّن، راقب الضغط، قيس المحيط كل يوم، جلد وتقليب، سنّد الراس، أكل قليل ومتكرر، هدوء وإضاءة خفيفة، جهّز للجراحة.",
+   "pg": "88"
+  },
+  {
+   "k": "essay",
+   "lec": "mock",
+   "num": 4,
+   "id": "mock-e4",
+   "q": "Explain the nursing care for a child with seizure disorder.",
+   "ar": "اشرح الرعاية التمريضية لطفل مصاب باضطراب التشنج.",
+   "points": [
+    [
+     "Maintain airway patency: be sure that nothing is placed in the child's mouth during a seizure.",
+     "الحفاظ على سالكية مجرى الهواء: التأكد من عدم وضع أي شيء في فم الطفل أثناء التشنج."
+    ],
+    [
+     "Monitor oxygenation: the colour should be pink with a normal or slightly raised heart rate, and keep suction and emergency oxygen ready.",
+     "مراقبة الأكسجة: اللون وردي والنبض طبيعي أو أعلى قليلًا، مع تجهيز الشفط والأكسجين."
+    ],
+    [
+     "Ensure safety: ease the child to the floor, place a blanket under him and remain with him.",
+     "تأمين السلامة: إنزال الطفل على الأرض ووضع بطانية تحته والبقاء معه."
+    ],
+    [
+     "Loosen restrictive clothing, pad the crib and side rails, keep the side rails raised and remove hazards.",
+     "فك الملابس الضيقة وتغطية السرير والحواجز ورفعها وإبعاد الأشياء الخطرة."
+    ],
+    [
+     "Avoid situations that precipitate a seizure, such as flashing lights, emotional stress and loud noise.",
+     "تجنب المواقف المثيرة للتشنج مثل الأضواء الوامضة والانفعال الشديد والصوت العالي."
+    ],
+    [
+     "Give intravenous drugs for acute control very slowly to avoid respiratory or circulatory collapse.",
+     "إعطاء الأدوية الوريدية للسيطرة الحادة ببطء شديد لتجنب الهبوط التنفسي أو الدوري."
+    ],
+    [
+     "Educate the child and parents about each drug, its purpose and its schedule.",
+     "تعليم الطفل والأهل كل دواء والغرض منه ومواعيده."
+    ],
+    [
+     "Provide emotional support and reassure the child and family that regular medication controls the seizures.",
+     "تقديم الدعم النفسي وطمأنة الطفل والأسرة أن الدواء المنتظم يضبط التشنجات."
+    ]
+   ],
+   "trick": "الأربع محاور: هوا (مفيش حاجة في الفم + شفط وأكسجين)، أمان (لفه على الأرض وبعّد الحواف)، بعّد المحفزات، ودوا ببطء مع تعليم ودعم.",
+   "pg": "91"
+  }
+ ]
+}
