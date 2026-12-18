@@ -98,7 +98,7 @@
    "q": "Which finding describes the normal posture of the newborn?",
    "opts": [
     "Complete extension of all limbs with the arms held away from the trunk",
-    "Marked flexion of the head and extremities toward the chest and abdomen",
+    "Marked flexion of the head and extremities toward the chest",
     "Asymmetrical posture with one arm extended",
     "Flaccid posture with no resistance"
    ],
@@ -148,8 +148,8 @@
    "num": 9,
    "q": "Lanugo hair is:",
    "opts": [
-    "A permanent hair that remains through childhood and adult life without disappearing",
-    "A permanent hair that remains through childhood",
+    "Fine downy hair over the body",
+    "A permanent hair that remains for life",
     "A sign of postmaturity",
     "Found only on the palms and soles"
    ],
@@ -166,7 +166,7 @@
    "q": "Mongolian spots in the newborn:",
    "opts": [
     "Are caused by birth trauma",
-    "Are bluish marks on the lower back and buttocks that disappear during preschool years",
+    "Bluish marks on the lower back that fade by preschool",
     "Are bruises that require investigation",
     "Persist unchanged throughout adult life and require cosmetic treatment"
    ],
@@ -216,7 +216,7 @@
    "num": 13,
    "q": "Milia in the newborn are caused by:",
    "opts": [
-    "Accumulation of secretions from sweat and sebaceous glands that have not drained normally",
+    "Secretions of sweat and sebaceous glands that did not drain",
     "Rupture of blood vessels under the scalp during a prolonged or difficult delivery",
     "Maternal hormone withdrawal",
     "Exposure to cold stress"
