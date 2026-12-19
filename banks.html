@@ -147,7 +147,7 @@ select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);bac
     <button class="iconbtn" id="btnTheme" title="Dark mode" aria-pressed="false"><//button>
   </header>
   <p dir="rtl" style="text-align:center;color:#1f4d3d;font-size:15px;margin:4px 0 8px;font-family:'Noto Naskh Arabic',system-ui,sans-serif">صلّوا على النبي ﷺ</p>
-  <p class="sub">Pediatric Nursing · <span dir="rtl">بنك مستر تميم ٤٠٠ سؤال + بنك الدكتوره ٦٤ سؤال — كل محاضرة لوحدها، وفي الآخر امتحان شامل مخلوط</span></p>
+  <p class="sub">Pediatric Nursing · <span dir="rtl">بنك الدكتورة أمل ٦٤ سؤال على محاضراتها الخمس، وبنك مستر تميم على محاضرات الدكتورة شيرهان — كل بنك على محاضرات صاحبه، وفي الآخر امتحان شامل مخلوط</span></p>
   <p style="font-weight:700;color:#1f4d3d;font-size:15px;margin:-2px 0 12px">Amour Banks · Pediatric Nursing</p>
 
   <section id="screen-home">
@@ -159,7 +159,7 @@ select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);bac
       <button class="mode" data-mode="reveal"><b>Reveal</b><small>The answer and the explanation are shown from the start.</small></button>
       <button class="mode" data-mode="review"><b>Review flagged</b><small>Only the questions marked «راجعها» or «ناقص في الورق».</small></button>
     </div>
-    <h2>Pick a lecture</h2>
+    <h2>Pick a bank</h2>
     <div id="lecList"></div>
     <p class="footnote">Theory lectures in the book's table of contents order. Every question is built on the doctor's own lecture, with the correct answer, «ليه دي صح» and «أهم خيار غلط» in Egyptian Arabic, and the Arabic translation of the question on the «ع» button.</p>
   </section>
@@ -242,7 +242,7 @@ const CORE = l => l!=='final' && l!=='mock' && l!=='dr';
 function buildIndex(){ LEC = {}; BY = {}; DATA.lectures.forEach(l => LEC[l.id] = l); DATA.items.forEach(i => (BY[i.lec] = BY[i.lec] || []).push(i)); }
 const KINDNAME = {mcq:'Multiple choice', tf:'True / false', ord:'Ordering', mat:'Matching', essay:'Essay'};
 const LS = 'amour.banks.v1';
-const DATA_V = '20261220i';
+const DATA_V = '20261220j';
 
 let S = {screen:'home', mode:null, lec:null, queue:[], idx:0, picks:{}, reveal:false, startedAt:0, endsAt:0, done:false};
 let settings = {theme:'light', sound:true};
