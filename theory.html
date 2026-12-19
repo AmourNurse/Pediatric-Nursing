@@ -123,7 +123,8 @@ select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);bac
 .duacard{position:relative;margin:14px auto 0;max-width:620px;padding:16px 16px 14px;border:1px solid var(--line);border-radius:16px;background:var(--card);text-align:center;box-shadow:var(--shadow)}
 .duacard .dua{position:relative;direction:rtl;font-family:"Noto Naskh Arabic","Traditional Arabic","Segoe UI Arabic",Georgia,serif;font-size:19px;line-height:2.15;font-weight:600;color:var(--brand);padding:0 4px}
 .duacard.top{margin:0 0 10px;padding:9px 11px;border-radius:13px;box-shadow:none}
-.duacard.top .dua{font-size:14.5px;line-height:1.85;font-weight:600;color:var(--brand)}
+.duacard.home{margin:2px 0 14px;padding:11px 13px}
+.duacard.home .dua{font-size:16px;line-height:1.95;font-weight:600;color:var(--brand)}
 .lec.final{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand) inset}
 .lec.locked{opacity:.5;cursor:default;box-shadow:none}
 .lec.locked:hover{border-color:var(--line)}
@@ -142,6 +143,7 @@ select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);bac
   <p style="font-weight:700;color:#1f4d3d;font-size:15px;margin:-2px 0 12px">Amour Theory Pediatric</p>
 
   <section id="screen-home">
+    <div class="duacard home" id="homeDua" dir="rtl"><div class="dua">اللهم إني توكلت عليك، وفوضت أمري إليك، لا ملجأ ولا منجى منك إلا إليك، اللهم افتح عليّ فتوح العارفين، وعلّمني ما ينفعني، وانفعني بما علمتني، وذكّرني ما نسيت، ويسّر لي الإجابة، وارزقني التوفيق والسداد.</div></div>
     <h2>Choose a mode</h2>
     <div class="grid">
       <button class="mode" data-mode="study"><b>Study</b><small>Answer, then see the reason straight away. Arabic translation on tap.</small></button>
@@ -162,7 +164,6 @@ select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);bac
       <span class="timer hidden" id="timer">30:00</span>
       <button class="iconbtn" id="btnAr" aria-pressed="false" title="Arabic translation">ع</button>
     </div>
-    <div class="duacard top" id="startDua" dir="rtl"><div class="dua">اللهم إني توكلت عليك، وفوضت أمري إليك، لا ملجأ ولا منجى منك إلا إليك، اللهم افتح عليّ فتوح العارفين، وعلّمني ما ينفعني، وانفعني بما علمتني، وذكّرني ما نسيت، ويسّر لي الإجابة، وارزقني التوفيق والسداد.</div></div>
     <div id="qHost"></div>
   </section>
 
@@ -454,7 +455,6 @@ function cur(){ return DATA.items.find(i=>i.id===S.queue[S.idx]); }
 
 function renderQ(){
   const it = cur(); if(!it){ finish(); return; }
-  const sd=el('startDua'); if(sd) sd.classList.toggle('hidden', S.idx!==0);
   const host = el('qHost'); host.innerHTML='';
   const lec = LEC[it.lec];
   el('qMeta').innerHTML = (S.mode==='retry'? '<span dir="rtl">إعادة</span> · ' : '') + `<span dir="ltr">${S.idx+1} / ${S.queue.length}</span> · ${lec.en}`;
