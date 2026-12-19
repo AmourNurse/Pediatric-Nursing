@@ -1,0 +1,1161 @@
+{
+ "id": "dr",
+ "no": "13",
+ "en": "Doctor's bank — 64 MCQs",
+ "ar": "بنك الدكتوره — ٦٤ سؤال",
+ "page": "3-77",
+ "items": [
+  {
+   "id": "dr-m1",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 1,
+   "q": "Growth results mainly from",
+   "opts": [
+    "Observation and imitation",
+    "Cell division and protein synthesis",
+    "Emotional stimulation",
+    "Social interaction"
+   ],
+   "ans": "B",
+   "ar": "ينتج النمو أساسًا عن:",
+   "why": "الكتاب: النمو بيحصل نتيجة انقسام الخلايا وتصنيع البروتين (cell division and synthesis of proteins)، وده اللي بيخلّيه تغيُّر كمّي في حجم الجسم.",
+   "wrong": "«الملاحظة والتقليد» و«التفاعل الاجتماعي» — دول عمليات تعلُّم وسلوك، مش آلية نمو جسماني.",
+   "pg": "3"
+  },
+  {
+   "id": "dr-m2",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 2,
+   "q": "Growth produces a ------- change in the child's body.",
+   "opts": [
+    "Qualitative",
+    "Behavioral",
+    "Quantitative",
+    "Social"
+   ],
+   "ans": "C",
+   "ar": "يُحدث النمو تغيُّرًا ------- في جسم الطفل.",
+   "why": "النمو كمّي (quantitative): زيادة في الحجم والوزن والطول، وبيتقاس بالكيلوجرام والسنتيمتر واللتر.",
+   "wrong": "«Qualitative» — دي صفة التطور مش النمو؛ التطور نوعي والنمو كمّي.",
+   "pg": "3"
+  },
+  {
+   "id": "dr-m3",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 3,
+   "q": "Development produces a ------- change in the child's functioning.",
+   "opts": [
+    "Qualitative",
+    "Quantitative",
+    "Physical",
+    "Numerical"
+   ],
+   "ans": "A",
+   "ar": "يُحدث التطور تغيُّرًا ------- في وظائف الطفل.",
+   "why": "التطور نوعي (qualitative): زيادة تدريجية في المهارة والقدرة على أداء الوظيفة، وبيتقاس بالملاحظة المنظمة مش بأجهزة قياس دقيقة.",
+   "wrong": "«Quantitative» و«Physical» — دول بتوع النمو؛ التطور مش بيتقاس بالكيلو والسنتيمتر.",
+   "pg": "3"
+  },
+  {
+   "id": "dr-m4",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 4,
+   "q": "Development refers to",
+   "opts": [
+    "Increase in body weight only",
+    "Progressive increase in skill and functional capacity",
+    "Increase in head circumference only",
+    "Increase in height only"
+   ],
+   "ans": "B",
+   "ar": "يُقصد بالتطور:",
+   "why": "تعريف الكتاب: زيادة تدريجية في المهارة والقدرة على أداء الوظيفة (progressive increase in skill and capacity of function).",
+   "wrong": "الوزن ومحيط الرأس والطول — دي قياسات نمو جسماني (physical growth)، مش تطور.",
+   "pg": "3"
+  },
+  {
+   "id": "dr-m5",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 5,
+   "q": "The embryonic stage extends from conception to approximately which of the following week?",
+   "opts": [
+    "4",
+    "6",
+    "8",
+    "12"
+   ],
+   "ans": "C",
+   "ar": "تمتد المرحلة الجنينية (embryonic stage) من الإخصاب إلى الأسبوع رقم تقريبًا:",
+   "why": "الكتاب: المرحلة الجنينية من الإخصاب لحد 8 أسابيع، وبعدها المرحلة الجنينية المتأخرة (fetal stage) من 8 أسابيع لحد الولادة.",
+   "wrong": "«12 أسبوع» — ده بيخلط بين embryonic وfetal؛ الفاصل بينهم 8 أسابيع.",
+   "pg": "4"
+  },
+  {
+   "id": "dr-m6",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 6,
+   "q": "The prenatal period extends from",
+   "opts": [
+    "Birth to 12 months",
+    "Conception to birth",
+    "1 to 3 years",
+    "3 to 6 years"
+   ],
+   "ans": "B",
+   "ar": "تمتد فترة ما قبل الولادة (prenatal period) من:",
+   "why": "الكتاب: فترة ما قبل الولادة من الإخصاب لحد الولادة، وجواها مرحلتين: embryonic وfetal.",
+   "wrong": "«Birth to 12 months» — دي فترة الرضاعة (infancy) مش prenatal.",
+   "pg": "4"
+  },
+  {
+   "id": "dr-m7",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 7,
+   "q": "Growth and development are",
+   "opts": [
+    "Intermittent processes",
+    "Continuous processes",
+    "Completely unpredictable processes",
+    "Processes occurring only during infancy"
+   ],
+   "ans": "B",
+   "ar": "النمو والتطور عمليتان:",
+   "why": "أول مبدأ في الكتاب: النمو والتطور عمليتان مستمرتان (continuous processes) من الحمل لحد البلوغ.",
+   "wrong": "«متقطعة» أو «بتحصل في الرضاعة بس» — النمو مستمر، بس سرعته بتختلف من مرحلة لمرحلة.",
+   "pg": "4"
+  },
+  {
+   "id": "dr-m8",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 8,
+   "q": "Love and fear are examples of",
+   "opts": [
+    "Emotional development",
+    "Motor development",
+    "Cognitive development",
+    "Physiological growth"
+   ],
+   "ans": "A",
+   "ar": "الحب والخوف من أمثلة:",
+   "why": "الكتاب بيحط الحب والخوف تحت التطور الانفعالي (emotional development)، جنب الحركي (motor) والمعرفي (cognitive) والاجتماعي (social).",
+   "wrong": "«Motor» و«Cognitive» — الحب والخوف مش حركة ولا تفكير؛ دول انفعالات.",
+   "pg": "4"
+  },
+  {
+   "id": "dr-m9",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 9,
+   "q": "Proximodistal development means development proceeds from which of the following?",
+   "opts": [
+    "Head to toe",
+    "Periphery to center",
+    "Center of the body to the periphery",
+    "Simple to complex"
+   ],
+   "ans": "C",
+   "ar": "يعني التطور من المركز إلى الأطراف (proximodistal) أن النمو يسير من:",
+   "why": "الكتاب: proximodistal يعني أن النمو يسير من مركز الجسم إلى الأطراف (center of the body to the periphery).",
+   "wrong": "«Periphery to center» — ده عكس الاتجاه؛ و«head to toe» هو cephalocaudal.",
+   "pg": "3"
+  },
+  {
+   "id": "dr-m10",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 10,
+   "q": "Cephalocaudal development means development proceeds from",
+   "opts": [
+    "Head down to the toes",
+    "Center to periphery",
+    "Toes toward the head",
+    "General to specific"
+   ],
+   "ans": "A",
+   "ar": "يعني التطور من الرأس إلى القدم (cephalocaudal) أن النمو يسير من:",
+   "why": "الكتاب: cephalocaudal يعني أن النمو يسير من الرأس نازلًا إلى الأطراف السفلية (head down to toes).",
+   "wrong": "«General to specific» — ده اتجاه تالت مختلف (من البسيط للمركب) مش cephalocaudal.",
+   "pg": "3"
+  },
+  {
+   "id": "dr-m11",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 11,
+   "q": "Reasoning and mental thinking are examples of",
+   "opts": [
+    "Motor development",
+    "Physical growth",
+    "Emotional development",
+    "Cognitive development"
+   ],
+   "ans": "D",
+   "ar": "الاستدلال والتفكير الذهني من أمثلة:",
+   "why": "الكتاب: التطور المعرفي (cognitive/intellectual development) أمثلته الاستدلال والتفكير الذهني.",
+   "wrong": "«Motor» و«Emotional» — دي حركة وانفعالات؛ التفكير والاستدلال قدرات ذهنية = cognitive.",
+   "pg": "4"
+  },
+  {
+   "id": "dr-m12",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 12,
+   "q": "Sitting and walking are examples of which of the following development?",
+   "opts": [
+    "Motor development",
+    "Emotional development",
+    "Cognitive development",
+    "Social development"
+   ],
+   "ans": "A",
+   "ar": "الجلوس والمشي من أمثلة أي نوع من التطور؟",
+   "why": "الكتاب: التطور الحركي (motor development) أمثلته الجلوس والمشي.",
+   "wrong": "«Social» — المهارة الاجتماعية زي تكوين الصداقة والإحساس بالثقة، مش الجلوس والمشي.",
+   "pg": "4"
+  },
+  {
+   "id": "dr-m13",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 13,
+   "q": "A newborn normally loses approximately what percentage of birth weight during the first few days?",
+   "opts": [
+    "1-2%",
+    "3-4%",
+    "5-10%",
+    "15-20%"
+   ],
+   "ans": "C",
+   "ar": "يفقد المولود عادةً في الأيام الأولى حوالي كم في المية من وزن الولادة؟",
+   "why": "الكتاب: المولود بيفقد من 5% لـ10% من وزنه بحلول اليوم 3–4 بعد الولادة، بسبب انسحاب هرمونات الأم وفقد السوائل وخروج العقي وقلة الأكل.",
+   "wrong": "«15–20%» — رقم كبير جدًا ومش طبيعي؛ الفقد الطبيعي 5–10% ووزنه بيرجع بعد أسبوعين تقريبًا.",
+   "pg": "6"
+  },
+  {
+   "id": "dr-m14",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 14,
+   "q": "The normal birth weight of most newborn is",
+   "opts": [
+    "1-2 kg",
+    "2.70-4 kg",
+    "4.5-5.5 kg",
+    "5-6 kg"
+   ],
+   "ans": "B",
+   "ar": "وزن الولادة الطبيعي لأغلب المواليد هو:",
+   "why": "الكتاب: أغلب المواليد وزنهم من 2.70 لـ4 كجم عند الولادة، والطول المتوسط 50 سم للولد و49 للبنت.",
+   "wrong": "«1–2 كجم» وزن ناقص (low birth weight) و«4.5–6 كجم» وزن كبير جدًا (LGA) — الاتنين مش الطبيعي.",
+   "pg": "6"
+  },
+  {
+   "id": "dr-m15",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 15,
+   "q": "Which of the following is assessed in the APGAR score?",
+   "opts": [
+    "Birth weight",
+    "Head circumference",
+    "Blood glucose level",
+    "Heart rate"
+   ],
+   "ans": "D",
+   "ar": "أي مما يلي يُقيَّم في مقياس أبجار (APGAR)؟",
+   "why": "عناصر أبجار الخمسة: ضربات القلب، البكاء والتنفس، اللون، الحركة والتوتر العضلي، والـ grimace — فضربات القلب جزء منه.",
+   "wrong": "«الوزن ومحيط الرأس وسكر الدم» — دي بتتقاس في الفحص العام، بس مش ضمن درجات أبجار.",
+   "pg": "19"
+  },
+  {
+   "id": "dr-m16",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 16,
+   "q": "The primary purpose of APGAR scoring is to assess the newborn's",
+   "opts": [
+    "Long-term growth and development",
+    "Immediate adjustment to extra uterine life",
+    "Feeding pattern",
+    "Hearing ability"
+   ],
+   "ans": "B",
+   "ar": "الغرض الأساسي من مقياس أبجار هو تقييم:",
+   "why": "الكتاب: الغرض هو تقييم تكيّف المولود الفوري مع الحياة خارج الرحم (immediate adjustment to extra-uterine life).",
+   "wrong": "«النمو طويل المدى» و«السمع» — أبجار تقييم لحظي بعد الولادة، مش متابعة نمو.",
+   "pg": "19"
+  },
+  {
+   "id": "dr-m17",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 17,
+   "q": "The normal posture of a healthy newborn is characterized by",
+   "opts": [
+    "Complete extension of all extremities",
+    "Marked flexion of the head and extremities",
+    "Persistent opisthotonus",
+    "Flaccidity of the arms and legs"
+   ],
+   "ans": "B",
+   "ar": "تتميز الوضعية الطبيعية للمولود السليم بـ:",
+   "why": "الكتاب في الفحص العام: الوضعية انثناء الرأس والأطراف ناحية الصدر والبطن (flexion of head & extremities).",
+   "wrong": "«الامتداد الكامل» و«الارتخاء» — دول علامات غير طبيعية، وopisthotonus تقوس مرضي مش وضعية طبيعية.",
+   "pg": "20"
+  },
+  {
+   "id": "dr-m18",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 18,
+   "q": "Vernix caseosa is best described as",
+   "opts": [
+    "A soft, yellowish creamy layer covering the skin",
+    "A bluish discoloration over the buttocks",
+    "A collection of blood beneath the periosteum",
+    "Fine hair covering the forehead only"
+   ],
+   "ans": "A",
+   "ar": "أفضل وصف للطلاء الجبني (vernix caseosa) أنه:",
+   "why": "الكتاب: طبقة كريمية صفراء ناعمة قد تغطي جلد المولود (soft yellowish cream layer).",
+   "wrong": "«اللون الأزرق على المقعدة» ده mongolian spots، و«الدم تحت السمحاق» ده cephalohematoma، و«الشعر الناعم» ده lanugo.",
+   "pg": "20"
+  },
+  {
+   "id": "dr-m19",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 19,
+   "q": "Acrocyanosis refers to a bluish discoloration of the newborn's",
+   "opts": [
+    "Entire body",
+    "Face and trunk",
+    "Hands and feet",
+    "Sclera"
+   ],
+   "ans": "C",
+   "ar": "يُقصد بالازرقاق الطرفي (acrocyanosis) ازرقاق في:",
+   "why": "الكتاب تحت وصف الجلد: ازرقاق الكفين والقدمين (cyanosis of hands & feet) وده طبيعي في أول أيام.",
+   "wrong": "«الجسم كله» أو «الوجه والجذع» — ده ازرقاق مركزي مرضي ومحتاج تدخل، مش acrocyanosis.",
+   "pg": "20"
+  },
+  {
+   "id": "dr-m20",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 20,
+   "q": "Physiological jaundice typically appears on which day of life?",
+   "opts": [
+    "First day",
+    "Second day",
+    "Third day",
+    "Fourteenth day"
+   ],
+   "ans": "C",
+   "ar": "تظهر الصفراء الفسيولوجية عادةً في يوم الحياة:",
+   "why": "الكتاب: اصفرار الجلد وبياض العين بيظهر في اليوم الثالث من الحياة، وبيختفي بدون علاج بين اليوم السابع والعاشر.",
+   "wrong": "«First day» — الصفراء في أول 24 ساعة علامة خطر ومش فسيولوجية؛ و«Fourteenth day» متأخر جدًا.",
+   "pg": "21"
+  },
+  {
+   "id": "dr-m21",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 21,
+   "q": "Mongolian spots are commonly observed over the",
+   "opts": [
+    "Palms and soles",
+    "Lower back and buttocks",
+    "Anterior chest",
+    "Face and eyelids"
+   ],
+   "ans": "B",
+   "ar": "تُلاحظ الوحمات المنغولية (mongolian spots) عادةً على:",
+   "why": "الكتاب: لون أزرق على أسفل الظهر والمقعدة (lower back and buttocks) وبيختفي لوحده في سن ما قبل المدرسة.",
+   "wrong": "«الكفوف والأخماص» و«الوجه والجفون» — مش أماكن المونجوليان.",
+   "pg": "20"
+  },
+  {
+   "id": "dr-m22",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 22,
+   "q": "Cephalohematoma is a collection of blood located",
+   "opts": [
+    "Above the skin surface only",
+    "Within the cranial cavity",
+    "In subcutaneous tissue across sutures",
+    "Between the skull bone and periosteum"
+   ],
+   "ans": "D",
+   "ar": "يتواجد تجمّع الدم في الورم الدموي الرأسي (cephalohematoma):",
+   "why": "الكتاب: تجمّع دم تحت السمحاق بين عظم الجمجمة والسمحاق (between the skull and the periosteum)، ومحدود بخطوط الدروز ومش بيعديها.",
+   "wrong": "«across sutures» — ده وصف caput succedaneum اللي بيعدي الدروز، عكس cephalohematoma اللي بيقف عندها.",
+   "pg": "22"
+  },
+  {
+   "id": "dr-m23",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 23,
+   "q": "Which of the following belongs to the lower respiratory tract?",
+   "opts": [
+    "Nose",
+    "Pharynx",
+    "Larynx",
+    "Bronchioles"
+   ],
+   "ans": "D",
+   "ar": "أي مما يلي ينتمي إلى الجهاز التنفسي السفلي؟",
+   "why": "الكتاب: الجهاز التنفسي العلوي = الأنف والبلعوم أساسًا، والسفلي = الشعب والشعيبات الهوائية (bronchi & bronchioles).",
+   "wrong": "«Nose» و«Pharynx» — دول فوق. الحنجرة كمان جزء من المسار العلوي، والسفلي هو الشعيبات.",
+   "pg": "42"
+  },
+  {
+   "id": "dr-m24",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 24,
+   "q": "Which structures belong to the upper respiratory tract?",
+   "opts": [
+    "Trachea, and lungs",
+    "Trachea, bronchioles, and lungs",
+    "Bronchioles and alveoli",
+    "Nose and pharynx"
+   ],
+   "ans": "D",
+   "ar": "أي التراكيب تنتمي إلى الجهاز التنفسي العلوي؟",
+   "why": "الكتاب: العلوي = الأنف والبلعوم (nose & pharynx)، والسفلي = القصبات والشعيبات.",
+   "wrong": "«Trachea, bronchioles, and lungs» — دي تراكيب تحت مش فوق.",
+   "pg": "42"
+  },
+  {
+   "id": "dr-m25",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 25,
+   "q": "Nasopharyngitis (common cold) is defined as a viral infection of the",
+   "opts": [
+    "Lungs and alveoli",
+    "Nose and throat",
+    "Bronchi and bronchioles",
+    "Pleural membrane"
+   ],
+   "ans": "B",
+   "ar": "يُعرَّف التهاب الأنف والبلعوم (البرد الشائع) بأنه عدوى فيروسية في:",
+   "why": "الكتاب: التهاب الأنف والبلعوم (البرد الشائع) عدوى فيروسية في الأنف والزور (nose & throat).",
+   "wrong": "«Lungs and alveoli» و«Bronchi» — دي أماكن التهاب رئوي أو شعبي، مش برد.",
+   "pg": "43"
+  },
+  {
+   "id": "dr-m26",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 26,
+   "q": "Why are young children more susceptible to severe respiratory obstruction?",
+   "opts": [
+    "Their airways are larger",
+    "Their respiratory rate is slower",
+    "Their airways are smaller",
+    "Their lungs are fully developed"
+   ],
+   "ans": "C",
+   "ar": "لماذا يكون الأطفال الصغار أكثر عرضة للانسداد التنفسي الشديد؟",
+   "why": "الكتاب في العوامل المؤثرة: كل ما حجم الممر الهوائي صغير في الأطفال الصغار، كل ما التدهور أكبر بسبب ضيق كبير من الوذمة والالتهاب.",
+   "wrong": "«مجاريهم أكبر» و«رئاتهم مكتملة» — العكس هو اللي بيزود الخطورة.",
+   "pg": "42"
+  },
+  {
+   "id": "dr-m27",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 27,
+   "q": "Which of the following infections is the most common cause of bronchiolitis?",
+   "opts": [
+    "Bacterial",
+    "Fungal",
+    "Viral",
+    "Parasitic"
+   ],
+   "ans": "C",
+   "ar": "أي أنواع العدوى هي أكثر سبب شيوعًا لالتهاب الشعيبات (bronchiolitis)؟",
+   "why": "الكتاب: التهاب الشعيبات الحاد عدوى فيروسية بتركز تأثيرها في مستوى الشعيبات، والفيروس مسؤول عن أكتر من نص الحالات.",
+   "wrong": "«Bacterial» و«Fungal» — مش الأسباب الشائعة للـ bronchiolitis.",
+   "pg": "51"
+  },
+  {
+   "id": "dr-m28",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 28,
+   "q": "Which of the following manifestations occur in younger children with nasopharyngitis?",
+   "opts": [
+    "Vomiting and diarrhea",
+    "Hematuria",
+    "Joint deformity",
+    "Severe constipation only"
+   ],
+   "ans": "A",
+   "ar": "أي الأعراض التالية تحدث في الأطفال الأصغر المصابين بالتهاب الأنف والبلعوم؟",
+   "why": "الكتاب: في الطفل الأصغر — حرارة وعطس وتهيُّج وقيء وإسهال (vomiting & diarrhea).",
+   "wrong": "«Hematuria» و«Joint deformity» — مالهمش علاقة بالبرد؛ الطفل الأكبر بيشتكي من جفاف الأنف والزور وآلام عضلية.",
+   "pg": "43"
+  },
+  {
+   "id": "dr-m29",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 29,
+   "q": "Bronchopneumonia usually begins in which of the following?",
+   "opts": [
+    "Terminal bronchioles",
+    "Nasal cavity",
+    "Esophagus",
+    "Pleural cavity"
+   ],
+   "ans": "A",
+   "ar": "يبدأ الالتهاب الرئوي الشعبي (bronchopneumonia) عادةً في:",
+   "why": "الكتاب: bronchopneumonia بيبدأ في الشعيبات الانتهائية (terminal bronchioles) اللي بتنسد بالإفرازات المخاطية القيحية.",
+   "wrong": "«Nasal cavity» و«Esophagus» و«Pleural cavity» — مش نقطة بدايته.",
+   "pg": "52"
+  },
+  {
+   "id": "dr-m30",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 30,
+   "q": "Which of the following is a common clinical manifestation of pneumonia in children?",
+   "opts": [
+    "Increased appetite",
+    "Bradycardia without respiratory symptoms",
+    "Cough, tachypnea, and fever",
+    "Absence of chest findings"
+   ],
+   "ans": "C",
+   "ar": "أي مما يلي من الأعراض الإكلينيكية الشائعة للالتهاب الرئوي في الأطفال؟",
+   "why": "الكتاب: حرارة عالية، كحة بتتحول من جافة لمنتجة، وسرعة تنفس (tachypnea)، وعلامات في الصدر زي rhonchi وcrackles.",
+   "wrong": "«Increased appetite» — الشهية بتقل؛ و«Bradycardia» و«Absence of chest findings» — مفيش حاجة اسمها كده هنا.",
+   "pg": "53"
+  },
+  {
+   "id": "dr-m31",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 31,
+   "q": "Pneumonia is defined as inflammation of which structure?",
+   "opts": [
+    "Nasal mucosa",
+    "Lung parenchyma",
+    "External ear",
+    "Pharyngeal muscles"
+   ],
+   "ans": "B",
+   "ar": "يُعرَّف الالتهاب الرئوي بأنه التهاب في أي تركيب؟",
+   "why": "الكتاب: الالتهاب الرئوي التهاب في نسيج الرئة (pulmonary parenchyma).",
+   "wrong": "«Nasal mucosa» و«External ear» — أماكن تانية؛ pneumonia لازم يشمل نسيج الرئة.",
+   "pg": "52"
+  },
+  {
+   "id": "dr-m32",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 32,
+   "q": "What characterizes lobar pneumonia?",
+   "opts": [
+    "Involvement of all or a large segment of one or more pulmonary lobes",
+    "Inflammation limited to the nose",
+    "Infection limited to the external ear",
+    "Inflammation limited to the pleural membrane in every case"
+   ],
+   "ans": "A",
+   "ar": "ما الذي يميّز الالتهاب الرئوي الفصّي (lobar pneumonia)؟",
+   "why": "الكتاب: في lobar pneumonia بيتأثر كل الفص أو جزء كبير من فص أو أكتر من فصوص الرئة.",
+   "wrong": "«Inflammation limited to the nose» و«to the external ear» — مش lobar pneumonia خالص.",
+   "pg": "52"
+  },
+  {
+   "id": "dr-m33",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 33,
+   "q": "Parents of a child with acute otitis media should be informed about the possibility of",
+   "opts": [
+    "Conductive hearing loss",
+    "Diabetes mellitus",
+    "Congenital blindness",
+    "Bone fracture"
+   ],
+   "ans": "A",
+   "ar": "يجب إبلاغ والدي الطفل المصاب بالتهاب الأذن الوسطى الحاد باحتمال حدوث:",
+   "why": "الكتاب في إرشاد الأسرة: لازم يكونوا عارفين المضاعفات المحتملة للالتهاب الحاد، ومنها ضعف السمع التوصيلي (conductive hearing loss).",
+   "wrong": "«Diabetes mellitus» و«Congenital blindness» و«Bone fracture» — مالهمش علاقة بمضاعفات الأذن الوسطى.",
+   "pg": "49"
+  },
+  {
+   "id": "dr-m34",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 34,
+   "q": "Which of the following is a common manifestation of acute otitis media?",
+   "opts": [
+    "Otalgia and fever",
+    "Joint pain and swelling",
+    "Hematuria",
+    "Skin rash only"
+   ],
+   "ans": "A",
+   "ar": "أي مما يلي من الأعراض الشائعة لالتهاب الأذن الوسطى الحاد؟",
+   "why": "الكتاب: من أعراض AOM ألم الأذن (otalgia) والحرارة والإفرازات، مع تغيرات في طبلة الأذن زي الاحمرار والانتفاخ.",
+   "wrong": "«Joint pain» و«Hematuria» و«Skin rash only» — مش أعراض التهاب الأذن الوسطى.",
+   "pg": "46"
+  },
+  {
+   "id": "dr-m35",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 35,
+   "q": "Which nursing intervention is appropriate for a child with bronchiolitis who has feeding difficulties?",
+   "opts": [
+    "Offer large meals at long intervals",
+    "Provide small, frequent meals",
+    "Stop all oral feeding permanently",
+    "Restrict fluids between feedings"
+   ],
+   "ans": "B",
+   "ar": "أي تدخل تمريضي مناسب لطفل مصاب بالتهاب الشعيبات وعنده صعوبة في التغذية؟",
+   "why": "الكتاب في رعاية bronchiolitis: وجبات صغيرة متكررة لحل مشكلة التغذية، مع زيادة السوائل بين الرضعات.",
+   "wrong": "«وجبات كبيرة» — بتبذل مجهود تنفسي وتتعب الطفل؛ و«منع الأكل نهائيًا» خطر عليه.",
+   "pg": "51"
+  },
+  {
+   "id": "dr-m36",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 36,
+   "q": "Which nursing intervention is appropriate for a child with tonsillitis?",
+   "opts": [
+    "Encourage hard and dry foods",
+    "Restrict all oral fluids",
+    "Encourage bed rest and a soft liquid diet",
+    "Prevent oral hygiene"
+   ],
+   "ans": "C",
+   "ar": "أي تدخل تمريضي مناسب لطفل مصاب بالتهاب اللوزتين؟",
+   "why": "الكتاب: راحة في السرير، ووجبات سائلة لينة حسب رغبة الطفل، مع جو رطب بارد.",
+   "wrong": "«أكل خشن وجاف» بيعوّر اللوز، و«منع السوائل» غلط تمامًا.",
+   "pg": "44"
+  },
+  {
+   "id": "dr-m37",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 37,
+   "q": "Post-streptococcal acute glomerulonephritis (PSAGN) is classified as",
+   "opts": [
+    "A primary infectious renal disease",
+    "A primary noninfectious renal disease",
+    "A congenital renal disorder",
+    "A chronic urinary tract infection"
+   ],
+   "ans": "B",
+   "ar": "يُصنَّف التهاب الكلى الحاد بعد المكورات (PSAGN) بأنه:",
+   "why": "الكتاب: PSAGN هو أكثر أمراض الكلى غير المُعدية شيوعًا في الطفولة (most common noninfectious renal disease)، وبيجي بعد عدوى سابقة بالمكورات.",
+   "wrong": "«A primary infectious renal disease» — الكلية نفسها مش مصابة بعدوى؛ العدوى كانت في الزور أو الجلد.",
+   "pg": "56"
+  },
+  {
+   "id": "dr-m38",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 38,
+   "q": "The male-to-female ratio in PSAGN is approximately",
+   "opts": [
+    "1:1",
+    "1:2",
+    "2:1",
+    "3:1"
+   ],
+   "ans": "C",
+   "ar": "نسبة الذكور إلى الإناث في PSAGN تقريبًا:",
+   "why": "الكتاب في معدل الحدوث: نسبة الذكور إلى الإناث = 2:1.",
+   "wrong": "«1:2» — معناه الإناث ضعف الذكور، وده عكس اللي في الكتاب.",
+   "pg": "56"
+  },
+  {
+   "id": "dr-m39",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 39,
+   "q": "The facial manifestation of PSAGN is",
+   "opts": [
+    "Facial paralysis",
+    "Periorbital edema",
+    "Facial cyanosis",
+    "Facial rash"
+   ],
+   "ans": "B",
+   "ar": "المظهر الوجهي في PSAGN هو:",
+   "why": "الكتاب: وذمة خفيفة على شكل انتفاخ حول العينين (periorbital) وفي الوجه.",
+   "wrong": "«Facial paralysis» و«Facial cyanosis» و«Facial rash» — مش من مظاهر PSAGN.",
+   "pg": "56"
+  },
+  {
+   "id": "dr-m40",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 40,
+   "q": "Which of the following manifestation may occur in PSAGN?",
+   "opts": [
+    "Anorexia",
+    "Increased appetite",
+    "Dysphagia",
+    "Hematemesis"
+   ],
+   "ans": "A",
+   "ar": "أي من الأعراض التالية قد يحدث في PSAGN؟",
+   "why": "الكتاب: من الأعراض فقدان الشهية (anorexia) والغثيان والقيء والإمساك أو الإسهال.",
+   "wrong": "«Increased appetite» — الشهية بتقل مش بتزيد؛ وصعوبة البلع وقيء الدم مش من الصورة.",
+   "pg": "56"
+  },
+  {
+   "id": "dr-m41",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 41,
+   "q": "Gross hematuria in PSAGN refers to",
+   "opts": [
+    "Presence of glucose in urine",
+    "Presence of blood in urine",
+    "Presence of ketones in urine",
+    "Presence of bacteria in urine"
+   ],
+   "ans": "B",
+   "ar": "يُقصد بالدم الظاهر في البول (gross hematuria) في PSAGN:",
+   "why": "الكتاب: مرور بول غامق اللون (gross hematuria) بلون الشاي أو الكولا، وكميته بتقل.",
+   "wrong": "«glucose» = glycosuria، «ketones» = ketonuria، «bacteria» = bacteriuria؛ hematuria معناها دم.",
+   "pg": "56"
+  },
+  {
+   "id": "dr-m42",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 42,
+   "q": "The most common age range for PSAGN is",
+   "opts": [
+    "1-3 years",
+    "5-10 years",
+    "12-15 years",
+    "Above 15 years"
+   ],
+   "ans": "B",
+   "ar": "أكثر مدى عمري شيوعًا للإصابة بـ PSAGN هو:",
+   "why": "الكتاب في معدل الحدوث: العمر عادةً من 5 لـ10 سنوات.",
+   "wrong": "«1–3 years» سن الطودلر — الأكثر شيوعًا 5–10 سنوات.",
+   "pg": "56"
+  },
+  {
+   "id": "dr-m43",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 43,
+   "q": "Post streptococcal acute glomerulonephritis (PSAGN) commonly develops following infection with",
+   "opts": [
+    "Staphylococcus aureus",
+    "Escherichia coli",
+    "Group A beta-hemolytic streptococcus",
+    "Pseudomonas aeruginosa"
+   ],
+   "ans": "C",
+   "ar": "يتطور PSAGN عادةً بعد عدوى بـ:",
+   "why": "الكتاب: بيحصل بعد عدوى سابقة بالمكورات العقدية بيتا الانحلالية من المجموعة A في الزور أو الجلد (1–2 أسبوع بعد عدوى الزور و3–6 أسابيع بعد عدوى الجلد).",
+   "wrong": "«Staphylococcus aureus» و«E. coli» و«Pseudomonas» — مش المسبب الكلاسيكي لـ PSAGN.",
+   "pg": "56"
+  },
+  {
+   "id": "dr-m44",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 44,
+   "q": "Which of the following is a common clinical manifestation of PSAGN?",
+   "opts": [
+    "Hypotension",
+    "Hypertension",
+    "Severe dehydration",
+    "Polyuria"
+   ],
+   "ans": "B",
+   "ar": "أي مما يلي من الأعراض الإكلينيكية الشائعة لـ PSAGN؟",
+   "why": "الكتاب: ارتفاع ضغط الدم (hypertension) من الأعراض، ومعاه قلة البول (oliguria) مش كترته.",
+   "wrong": "«Hypotension» و«Polyuria» — الضغط بيرتفع والبول بيقل، مش العكس.",
+   "pg": "56"
+  },
+  {
+   "id": "dr-m45",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 45,
+   "q": "The urine color in a child with PSAGN is",
+   "opts": [
+    "Dark tea or cola-colored",
+    "Clear and colorless",
+    "Bright yellow",
+    "Milky white"
+   ],
+   "ans": "A",
+   "ar": "لون البول في طفل مصاب بـ PSAGN هو:",
+   "why": "الكتاب: البول بلون بني دخاني يشبه الشاي أو الكولا (resemble tea or cola color).",
+   "wrong": "«Clear and colorless» بول طبيعي، و«Milky white» مش لون PSAGN.",
+   "pg": "56"
+  },
+  {
+   "id": "dr-m46",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 46,
+   "q": "Fluid accumulation in the thoracic cavity in the child with nephrotic syndrome is called",
+   "opts": [
+    "Ascites",
+    "Hydrothorax",
+    "Hydrocele",
+    "Edema"
+   ],
+   "ans": "B",
+   "ar": "يُسمى تجمّع السوائل في التجويف الصدري في المتلازمة الكلائية:",
+   "why": "الكتاب: السوائل بتتجمع في التجويف الصدري (hydrothorax)، والبطن (ascites)، وكيس الصفن (hydrocele).",
+   "wrong": "«Ascites» = البطن و«Hydrocele» = كيس الصفن؛ الصدر هو hydrothorax.",
+   "pg": "59"
+  },
+  {
+   "id": "dr-m47",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 47,
+   "q": "The major urinary abnormality in nephrotic syndrome is",
+   "opts": [
+    "Hematuria only",
+    "Bacteriuria",
+    "Glycosuria",
+    "Massive proteinuria"
+   ],
+   "ans": "D",
+   "ar": "أهم خلل في البول في المتلازمة الكلائية هو:",
+   "why": "الكتاب: زيادة نفاذية الكبيبات لبروتين البلازما بتسبب فقد بروتين ضخم في البول (massive urinary protein loss).",
+   "wrong": "«Hematuria only» — الدم في البول علامة PSAGN؛ في nephrotic الأساس خسارة بروتين.",
+   "pg": "59"
+  },
+  {
+   "id": "dr-m48",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 48,
+   "q": "Hypoalbuminemia in nephrotic syndrome means",
+   "opts": [
+    "Increased albumin in blood",
+    "Decreased albumin in blood",
+    "Increased glucose in blood",
+    "Decreased cholesterol in blood"
+   ],
+   "ans": "B",
+   "ar": "يُقصد بنقص ألبومين الدم (hypoalbuminemia) في المتلازمة الكلائية:",
+   "why": "الكتاب: انخفاض مستوى البروتين في الدم بيقلل الضغط الأسموزي في الشعيرات، فالسوائل بتتجمع في الأنسجة والتجاويف.",
+   "wrong": "«Decreased cholesterol» — الكوليسترول بيرتفع (hyperlipidemia) مش بيقل.",
+   "pg": "59"
+  },
+  {
+   "id": "dr-m49",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 49,
+   "q": "Fluid accumulation in the abdominal cavity in the child with nephrotic syndrome is called",
+   "opts": [
+    "Hydrothorax",
+    "Hydrocele",
+    "Ascites",
+    "Hematuria"
+   ],
+   "ans": "C",
+   "ar": "يُسمى تجمّع السوائل في تجويف البطن في المتلازمة الكلائية:",
+   "why": "الكتاب: السوائل بتتجمع في تجويف البطن (ascites) بشكل خاص، ومعاها الصدر وكيس الصفن.",
+   "wrong": "«Hydrothorax» = الصدر، «Hydrocele» = كيس الصفن، «Hematuria» = دم في البول.",
+   "pg": "59"
+  },
+  {
+   "id": "dr-m50",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 50,
+   "q": "Fluid accumulation in the scrotum in the child with nephrotic syndrome is called",
+   "opts": [
+    "Hydrocele",
+    "Ascites",
+    "Hydrothorax",
+    "Hematoma"
+   ],
+   "ans": "A",
+   "ar": "يُسمى تجمّع السوائل في كيس الصفن في المتلازمة الكلائية:",
+   "why": "الكتاب: من الأماكن الشائعة لتجمّع السوائل كيس الصفن (hydrocele).",
+   "wrong": "«Ascites» = البطن و«Hydrothorax» = الصدر؛ «Hematoma» تجمّع دم مش سوائل.",
+   "pg": "59"
+  },
+  {
+   "id": "dr-m51",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 51,
+   "q": "Which maternal condition increases the incidence of congenital heart disease (CHD)?",
+   "opts": [
+    "Diabetes Mellitus (DM)",
+    "Maternal age under 25 years",
+    "Routine prenatal folic acid use",
+    "Second-trimester mild exercise"
+   ],
+   "ans": "A",
+   "ar": "أي حالة للأم تزيد نسبة حدوث عيوب القلب الخلقية (CHD)؟",
+   "why": "الكتاب في الأسباب: من ظروف الأم غير المواتية داء السكري (DM) وSLE والحصبة الألمانية الخلقية والتعرض للإشعاع في الثلث الأول.",
+   "wrong": "«فوليك أسيد» و«رياضة خفيفة» مش عوامل خطر؛ السن اللي بيزود الخطورة فوق 40 مش تحت 25.",
+   "pg": "74"
+  },
+  {
+   "id": "dr-m52",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 52,
+   "q": "Which maternal drug ingestion increases the risk of congenital heart disease (CHD)?",
+   "opts": [
+    "Anticonvulsants and aspirin",
+    "Oral iron supplements",
+    "Prenatal multivitamins",
+    "Calcium carbonate"
+   ],
+   "ans": "A",
+   "ar": "أي أدوية تتناولها الأم تزيد خطر عيوب القلب الخلقية؟",
+   "why": "الكتاب: من الأسباب تناول الأم لأدوية زي مضادات الصرع (anticonvulsants) والأسبرين.",
+   "wrong": "«الحديد» و«الفيتامينات» و«الكالسيوم» مكملات مش بتزود خطر CHD.",
+   "pg": "74"
+  },
+  {
+   "id": "dr-m53",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 53,
+   "q": "In Atrial Septal Defect (ASD), blood flows from the higher-pressure left atrium to the lower-pressure right atrium during",
+   "opts": [
+    "Systole",
+    "Diastole",
+    "Sleep only",
+    "Expiration only"
+   ],
+   "ans": "B",
+   "ar": "في عيب الحاجز الأذيني (ASD) يمر الدم من الأذين الأيسر الأعلى ضغطًا إلى الأذين الأيمن الأقل ضغطًا خلال:",
+   "why": "الكتاب: في ASD الدم بيمشي من الأذين الأيسر الأعلى ضغطًا للأيمن الأقل ضغطًا خلال الانبساط (diastole).",
+   "wrong": "«Systole» — ده توقيت الشنت في VSD مش ASD.",
+   "pg": "75"
+  },
+  {
+   "id": "dr-m54",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 54,
+   "q": "In Ventricular Septal Defect (VSD), blood flows from the higher-pressure left ventricle to the lower-pressure right ventricle during",
+   "opts": [
+    "Diastole",
+    "Systole",
+    "Atrial relaxation",
+    "Sleep only"
+   ],
+   "ans": "B",
+   "ar": "في عيب الحاجز البطيني (VSD) يمر الدم من البطين الأيسر الأعلى ضغطًا إلى البطين الأيمن الأقل ضغطًا خلال:",
+   "why": "الكتاب: في VSD الدم بيمشي من البطين الأيسر الأعلى ضغطًا للأيمن الأقل ضغطًا خلال الانقباض (systole).",
+   "wrong": "«Diastole» — ده توقيت ASD؛ البطينين بيشتغلوا في الانقباض.",
+   "pg": "75"
+  },
+  {
+   "id": "dr-m55",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 55,
+   "q": "CHD is more common in which infant group?",
+   "opts": [
+    "Post-term infants",
+    "Premature infants",
+    "Large-for-gestational-age infants only",
+    "Twins only"
+   ],
+   "ans": "B",
+   "ar": "عيوب القلب الخلقية أكثر شيوعًا في أي مجموعة من المواليد؟",
+   "why": "الكتاب: عيوب القلب الخلقية أكثر شيوعًا في المبتسرين (more common in premature infants).",
+   "wrong": "«Post-term» و«LGA» و«Twins only» — مفيش علاقة؛ المبتسرين هم الأكثر عرضة.",
+   "pg": "73"
+  },
+  {
+   "id": "dr-m56",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 56,
+   "q": "Which CHD defects are more common in females?",
+   "opts": [
+    "Transposition of great arteries (TGA)",
+    "Aortic stenosis (AS)",
+    "Ventricular Septal Defect (VSD)",
+    "Tetralogy of Fallot (TOF)"
+   ],
+   "ans": "C",
+   "ar": "أي عيوب القلب الخلقية أكثر شيوعًا في الإناث؟",
+   "why": "الكتاب في دور الجنس: VSD وASD أكثر في الإناث.",
+   "wrong": "«TGA» و«AS» و«TOF» — دول أكثر في الذكور (TGA والعيوب الانسدادية اليسرى).",
+   "pg": "74"
+  },
+  {
+   "id": "dr-m57",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 57,
+   "q": "Which CHD defects are more common in males?",
+   "opts": [
+    "Transposition of great arteries (TGA)",
+    "Aortic stenosis (AS)",
+    "Ventricular Septal Defect (VSD)",
+    "Tetralogy of Fallot (TOF)"
+   ],
+   "ans": "A",
+   "ar": "أي عيوب القلب الخلقية أكثر شيوعًا في الذكور؟",
+   "why": "الكتاب: TGA والعيوب الانسدادية في الجانب الأيسر أكثر في الذكور.",
+   "wrong": "«VSD» — ده أكثر في الإناث زي ASD.",
+   "pg": "74"
+  },
+  {
+   "id": "dr-m58",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 58,
+   "q": "Which upper body finding is characteristic of Coarctation of the Aorta?",
+   "opts": [
+    "Severe muscle cramps in lower legs during exercise",
+    "Headache, or cerebrovascular accidents",
+    "Absent femoral pulses",
+    "Cooler lower extremities than upper extremities"
+   ],
+   "ans": "B",
+   "ar": "أي علامة في الجزء العلوي من الجسم تميّز تضيّق الأورطي (COA)؟",
+   "why": "الكتاب: ارتفاع ضغط الدم في الجزء العلوي من الجسم بيسبب صداع ورعاف وجلطات مخية (cerebrovascular accidents).",
+   "wrong": "«تشنجات الساق» و«غيبوبة النبض الفخذي» و«برودة الأطراف السفلية» — دي علامات في الجزء السفلي مش العلوي.",
+   "pg": "76"
+  },
+  {
+   "id": "dr-m59",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 59,
+   "q": "Which lower-body finding is characteristic of Coarctation of the Aorta?",
+   "opts": [
+    "Bounding bilateral femoral pulses",
+    "Absence or severe diminishing of bilateral femoral pulses",
+    "Upper-body cyanosis only",
+    "Warm, flushed calves at rest"
+   ],
+   "ans": "B",
+   "ar": "أي علامة في الجزء السفلي من الجسم تميّز تضيّق الأورطي؟",
+   "why": "الكتاب: انخفاض ضغط الدم في الجزء السفلي بيسبب غياب أو ضعف شديد في النبض الفخذي في الجهتين، والساقين أبرد من الذراعين.",
+   "wrong": "«Bounding pulses» — النبض الفخذي في COA بيضعف أو يغيب مش بيبقى قوي.",
+   "pg": "76"
+  },
+  {
+   "id": "dr-m60",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 60,
+   "q": "In Ventricular Septal Defect (VSD), blood flows from the higher-pressure left ventricle to the lower-pressure right ventricle during",
+   "opts": [
+    "Diastole",
+    "Systole",
+    "Atrial relaxation",
+    "Sleep only"
+   ],
+   "ans": "B",
+   "ar": "في عيب الحاجز البطيني (VSD) يمر الدم من البطين الأيسر إلى البطين الأيمن خلال:",
+   "why": "الكتاب: الشنت في VSD بيحصل خلال الانقباض (systole) من البطين الأيسر الأعلى ضغطًا للأيمن.",
+   "wrong": "«Atrial relaxation» و«Diastole» — توقيتات الأذينين؛ الشنت البطيني مع الانقباض.",
+   "pg": "75"
+  },
+  {
+   "id": "dr-m61",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 61,
+   "q": "Which lesion involves an obstruction that interferes with blood flow from the right ventricle to the pulmonary artery, leading to right ventricular hypertrophy?",
+   "opts": [
+    "Coarctation of the Aorta (COA)",
+    "Pulmonic Stenosis (PS)",
+    "Atrial Septal Defect (ASD)",
+    "Tricuspid Atresia (TA)"
+   ],
+   "ans": "B",
+   "ar": "أي عيب فيه انسداد يعوق مرور الدم من البطين الأيمن إلى الشريان الرئوي ويؤدي إلى تضخم البطين الأيمن؟",
+   "why": "الكتاب: Pulmonic stenosis عيب انسدادي بيعوق مرور الدم من البطين الأيمن للشريان الرئوي، فالبطين الأيمن بيتضخم من المجهود.",
+   "wrong": "«COA» تضيّق في الأورطي، «ASD» فتحة بين الأذينين، «TA» انسداد الصمام ثلاثي الشرف — مفيش واحد فيهم الوصف ده.",
+   "pg": "75"
+  },
+  {
+   "id": "dr-m62",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 62,
+   "q": "In Aortic Stenosis (AS), narrowing/resistance to blood flow can cause left ventricular hypertrophy and lead to",
+   "opts": [
+    "Right atrial atresia",
+    "Mitral regurgitation and pulmonary vein congestion",
+    "Absence of the tricuspid valve",
+    "Lower-extremity hypertension"
+   ],
+   "ans": "B",
+   "ar": "في تضيّق الأورطي (AS) المقاومة على تدفق الدم قد تسبب تضخم البطين الأيسر وتؤدي إلى:",
+   "why": "الكتاب: تضيّق الصمام الأورطي بيرفع مقاومة تدفق الدم على البطين الأيسر فيتضخم، ومعه قلس الصمام الميترالي (mitral regurgitation) ورجوع الدم للأذين الأيسر فيحدث احتقان في الأوردة الرئوية.",
+   "wrong": "«Right atrial atresia» و«Absence of the tricuspid valve» عيوب خلقية تانية، و«Lower-extremity hypertension» علامة COA.",
+   "pg": "75"
+  },
+  {
+   "id": "dr-m63",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 63,
+   "q": "Which components are part of supportive medical management for Congestive Heart Failure (CHF) in CHD?",
+   "opts": [
+    "High sodium diet and fluid overload",
+    "Fluid restriction, diuretics, and digitalization",
+    "Immediate discontinuation of all medications",
+    "Antibiotics alone"
+   ],
+   "ans": "B",
+   "ar": "أي العناصر جزء من العلاج الداعم لهبوط القلب الاحتقاني (CHF) في عيوب القلب الخلقية؟",
+   "why": "الكتاب في العلاج: العلاج الداعم لهبوط القلب = تقييد السوائل ومدرات البول والرقمنة بالديجيتال (fluid restriction, diuretics and digitalization).",
+   "wrong": "«ملح عالي وسوائل زيادة» بيفاقموا هبوط القلب، و«مضادات حيوية لوحدها» مش علاج CHF.",
+   "pg": "76"
+  },
+  {
+   "id": "dr-m64",
+   "k": "mcq",
+   "lec": "dr",
+   "num": 64,
+   "q": "Which four defects make up Tetralogy of Fallot (TOF)?",
+   "opts": [
+    "ASD, VSD, PS, and COA",
+    "Pulmonary stenosis, VSD, overriding aorta, and right ventricular hypertrophy",
+    "TGA, TA, PDA, and AS",
+    "Mitral stenosis, ASD, PDA, and LVH"
+   ],
+   "ans": "B",
+   "ar": "أي أربعة عيوب تكوّن رباعية فالو (TOF)؟",
+   "why": "الكتاب: رباعية فالو = تضيّق الشريان الرئوي (PS) + عيب الحاجز البطيني (VSD) + أورطي راكب (overriding aorta) + تضخم البطن الأيمن (RVH).",
+   "wrong": "أي مجموعة مش الأربعة دول مش TOF؛ زي «ASD, VSD, PS, COA» فيها عيوب مالهاش علاقة بالرباعية.",
+   "pg": "77"
+  }
+ ]
+}
