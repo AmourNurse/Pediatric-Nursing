@@ -431,23 +431,6 @@
    "ar": "أي لقاح لا يجب إعطاؤه إطلاقًا لطفل مصاب باللوكيميا؟"
   },
   {
-   "id": "lec8-m26",
-   "k": "mcq",
-   "lec": "lec8",
-   "num": 26,
-   "q": "The average duration of chemotherapy in leukemia is:",
-   "opts": [
-    "10 years",
-    "2 to 2.5 years",
-    "2 to 3 months of induction only",
-    "Six weeks"
-   ],
-   "ans": "B",
-   "why": "العلاج النوعي كيماوي مع أو بدون أشعة، ومتوسط المدة من 2 لـ 2.5 سنة.",
-   "wrong": "الخيار «2–3 شهور» — مدة قصيرة جدًا عن المعتاد.",
-   "ar": "متوسط مدة العلاج الكيماوي في اللوكيميا هو:"
-  },
-  {
    "id": "lec8-m27",
    "k": "mcq",
    "lec": "lec8",
@@ -463,57 +446,6 @@
    "why": "السيطرة على النزف بتكون بنقل دم طازج وصفائح، مع تدابير موضعية لإيقاف النزف، وتقييد الأنشطة اللي ممكن تسبب إصابة.",
    "wrong": "الخيار «الأسبرين ومضادات التجلط» — ممنوع تمامًا لأنه بيزيد النزف.",
    "ar": "تتم السيطرة على النزف في اللوكيميا عن طريق:"
-  },
-  {
-   "id": "lec8-m28",
-   "k": "mcq",
-   "lec": "lec8",
-   "num": 28,
-   "q": "Oral hygiene during chemotherapy is provided:",
-   "opts": [
-    "Only once every morning",
-    "Immediately before each meal only",
-    "With a soft sponge toothbrush",
-    "Four hours after the drug"
-   ],
-   "ans": "D",
-   "why": "العناية بالفم بتتعمل بعد الدواء بأربع ساعات وبعد الوجبات بمحلول ملح عادي أو بيكربونات صوديوم، مع فحص الفم يوميًا للتقرحات، وتجنب مقياس الحرارة الفموي، وتجنب فرشاة الإسفنج الناعمة أو القطن أو الشاش على الصباع.",
-   "wrong": "الخيار «بفرشاة إسفنجية ناعمة» — ممنوع لأنها بتجرح اللثة.",
-   "ar": "تُقدَّم العناية بالفم أثناء العلاج الكيماوي:"
-  },
-  {
-   "id": "lec8-m29",
-   "k": "mcq",
-   "lec": "lec8",
-   "num": 29,
-   "q": "Which measure is correct for a child with oral ulcers during chemotherapy?",
-   "opts": [
-    "Applying a local anesthetic before meals",
-    "Giving hot soup and citrus juice",
-    "Using a gauze-wrapped finger for cleaning",
-    "Taking the temperature rectally"
-   ],
-   "ans": "A",
-   "why": "بيتعمل تخدير موضعي للتقرحات قبل الوجبات، وتشجيع السوائل بأنبوبة لتجاوز المناطق المؤلمة، وتجنب العصائر اللي فيها فيتامين سي والطعام الساخن أو البارد جدًا، ونظام بارد رطب طري، وتجنب مقياس الحرارة الشرجي واللبوس.",
-   "wrong": "الخيار «شوربة ساخنة وعصير ليمون» — الساخن والحمضي بيزودوا الألم.",
-   "ar": "أي إجراء صحيح لطفل عنده تقرحات فموية أثناء العلاج الكيماوي؟"
-  },
-  {
-   "id": "lec8-m30",
-   "k": "mcq",
-   "lec": "lec8",
-   "num": 30,
-   "q": "The nurse should tell the family that hair regrowth after chemotherapy begins in:",
-   "opts": [
-    "2 weeks",
-    "3 to 6 months",
-    "2 years",
-    "It never regrows"
-   ],
-   "ans": "B",
-   "why": "بيتوضح للأسرة إن الشعر بيبدأ ينمو تاني في 3–6 شهور وممكن يختلف قليلًا في الملمس أو اللون، وإن تغيرات الوش مؤقتة، مع العناية بفروة الرأس وتغطية الرأس في الشمس والبرد والرياح.",
-   "wrong": "الخيار «لا ينمو مرة أخرى» — معلومة خاطئة وبتزيد قلق الأسرة.",
-   "ar": "يجب أن يخبر التمريض الأسرة أن الشعر يبدأ في النمو مرة أخرى بعد العلاج الكيماوي في:"
   },
   {
    "k": "mcq",
@@ -584,23 +516,6 @@
    "lec": "lec8"
   },
   {
-   "k": "mcq",
-   "q": "Which analgesic should be avoided in a child with leukemia?",
-   "opts": [
-    "Ibuprofen in low dose",
-    "Paracetamol",
-    "Aspirin",
-    "Local cold application"
-   ],
-   "ans": "C",
-   "why": "الأسبرين ممنوع للأطفال بشكل عام، وفي اللوكيميا بيفضل تجنبه بسبب خطر النزيف ومتلازمة راي.",
-   "wrong": "الباراسيتامول هو المسكن الآمن المفضل في الحالة دي.",
-   "ar": "أي مسكن يجب تجنبه لطفل مصاب بابيضاض الدم؟",
-   "num": 35,
-   "id": "lec8-m35",
-   "lec": "lec8"
-  },
-  {
    "id": "lec8-tf1",
    "k": "tf",
    "lec": "lec8",
@@ -632,17 +547,6 @@
    "why": "من الرعاية الداعمة: تقليل الحجز لأقل حد، ونظافة وتغذية جيدة، وتحديد علامات العدوى مبكرًا وإعطاء مضادات حيوية مناسبة.",
    "wrong": "لو قلت «غلط» يبقى تجاهلت مبدأ تقليل التعرض للعدوى داخل المستشفى.",
    "ar": "يجب تقليل مدة حجز الطفل المصاب باللوكيميا إلى أقل حد ممكن."
-  },
-  {
-   "id": "lec8-tf4",
-   "k": "tf",
-   "lec": "lec8",
-   "num": 4,
-   "q": "Rectal temperature and suppositories should be avoided in the child with leukemia.",
-   "ans": "T",
-   "why": "بيتجنب قياس الحرارة الشرجي واللبوس لمنع النزف والإصابة في منطقة مهددة مع نقص الصفائح، مع متابعة حركة الأمعاء واستخدام ملينات البراز للإمساك.",
-   "wrong": "لو قلت «غلط» يبقى فاتك خطر النزف من المستقيم.",
-   "ar": "يجب تجنب قياس الحرارة الشرجي واللبوس في طفل مصاب باللوكيميا."
   },
   {
    "id": "lec8-tf5",
@@ -688,5 +592,104 @@
    "wrong": "",
    "ar": "أمراض الدم: النتائج والرعاية — صِل كل بند بالعبارة التي تخصه."
   }
- ]
+ ],
+ "archived": [
+  {
+   "id": "lec8-m26",
+   "k": "mcq",
+   "lec": "lec8",
+   "num": 26,
+   "q": "The average duration of chemotherapy in leukemia is:",
+   "opts": [
+    "10 years",
+    "2 to 2.5 years",
+    "2 to 3 months of induction only",
+    "Six weeks"
+   ],
+   "ans": "B",
+   "why": "العلاج النوعي كيماوي مع أو بدون أشعة، ومتوسط المدة من 2 لـ 2.5 سنة.",
+   "wrong": "الخيار «2–3 شهور» — مدة قصيرة جدًا عن المعتاد.",
+   "ar": "متوسط مدة العلاج الكيماوي في اللوكيميا هو:"
+  },
+  {
+   "id": "lec8-m28",
+   "k": "mcq",
+   "lec": "lec8",
+   "num": 28,
+   "q": "Oral hygiene during chemotherapy is provided:",
+   "opts": [
+    "Only once every morning",
+    "Immediately before each meal only",
+    "With a soft sponge toothbrush",
+    "Four hours after the drug"
+   ],
+   "ans": "D",
+   "why": "العناية بالفم بتتعمل بعد الدواء بأربع ساعات وبعد الوجبات بمحلول ملح عادي أو بيكربونات صوديوم، مع فحص الفم يوميًا للتقرحات، وتجنب مقياس الحرارة الفموي، وتجنب فرشاة الإسفنج الناعمة أو القطن أو الشاش على الصباع.",
+   "wrong": "الخيار «بفرشاة إسفنجية ناعمة» — ممنوع لأنها بتجرح اللثة.",
+   "ar": "تُقدَّم العناية بالفم أثناء العلاج الكيماوي:"
+  },
+  {
+   "id": "lec8-m29",
+   "k": "mcq",
+   "lec": "lec8",
+   "num": 29,
+   "q": "Which measure is correct for a child with oral ulcers during chemotherapy?",
+   "opts": [
+    "Applying a local anesthetic before meals",
+    "Giving hot soup and citrus juice",
+    "Using a gauze-wrapped finger for cleaning",
+    "Taking the temperature rectally"
+   ],
+   "ans": "A",
+   "why": "بيتعمل تخدير موضعي للتقرحات قبل الوجبات، وتشجيع السوائل بأنبوبة لتجاوز المناطق المؤلمة، وتجنب العصائر اللي فيها فيتامين سي والطعام الساخن أو البارد جدًا، ونظام بارد رطب طري، وتجنب مقياس الحرارة الشرجي واللبوس.",
+   "wrong": "الخيار «شوربة ساخنة وعصير ليمون» — الساخن والحمضي بيزودوا الألم.",
+   "ar": "أي إجراء صحيح لطفل عنده تقرحات فموية أثناء العلاج الكيماوي؟"
+  },
+  {
+   "id": "lec8-m30",
+   "k": "mcq",
+   "lec": "lec8",
+   "num": 30,
+   "q": "The nurse should tell the family that hair regrowth after chemotherapy begins in:",
+   "opts": [
+    "2 weeks",
+    "3 to 6 months",
+    "2 years",
+    "It never regrows"
+   ],
+   "ans": "B",
+   "why": "بيتوضح للأسرة إن الشعر بيبدأ ينمو تاني في 3–6 شهور وممكن يختلف قليلًا في الملمس أو اللون، وإن تغيرات الوش مؤقتة، مع العناية بفروة الرأس وتغطية الرأس في الشمس والبرد والرياح.",
+   "wrong": "الخيار «لا ينمو مرة أخرى» — معلومة خاطئة وبتزيد قلق الأسرة.",
+   "ar": "يجب أن يخبر التمريض الأسرة أن الشعر يبدأ في النمو مرة أخرى بعد العلاج الكيماوي في:"
+  },
+  {
+   "k": "mcq",
+   "q": "Which analgesic should be avoided in a child with leukemia?",
+   "opts": [
+    "Ibuprofen in low dose",
+    "Paracetamol",
+    "Aspirin",
+    "Local cold application"
+   ],
+   "ans": "C",
+   "why": "الأسبرين ممنوع للأطفال بشكل عام، وفي اللوكيميا بيفضل تجنبه بسبب خطر النزيف ومتلازمة راي.",
+   "wrong": "الباراسيتامول هو المسكن الآمن المفضل في الحالة دي.",
+   "ar": "أي مسكن يجب تجنبه لطفل مصاب بابيضاض الدم؟",
+   "num": 35,
+   "id": "lec8-m35",
+   "lec": "lec8"
+  },
+  {
+   "id": "lec8-tf4",
+   "k": "tf",
+   "lec": "lec8",
+   "num": 4,
+   "q": "Rectal temperature and suppositories should be avoided in the child with leukemia.",
+   "ans": "T",
+   "why": "بيتجنب قياس الحرارة الشرجي واللبوس لمنع النزف والإصابة في منطقة مهددة مع نقص الصفائح، مع متابعة حركة الأمعاء واستخدام ملينات البراز للإمساك.",
+   "wrong": "لو قلت «غلط» يبقى فاتك خطر النزف من المستقيم.",
+   "ar": "يجب تجنب قياس الحرارة الشرجي واللبوس في طفل مصاب باللوكيميا."
+  }
+ ],
+ "archived_note": "Removed from the lecture on 19 Dec 2026 at Amr's request: too many questions on printed pages 68-70 (nursing care). Kept here verbatim so they can be restored."
 }
