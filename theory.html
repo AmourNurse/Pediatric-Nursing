@@ -91,6 +91,7 @@ select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);bac
 .trick b{color:var(--brand)}
 .mot{margin:14px auto 0;max-width:520px;text-align:center;font-size:14.5px;line-height:1.7;color:var(--ink);background:var(--ok-bg);border:1px solid var(--line);border-radius:12px;padding:11px 13px}
 .lec.mock{border-color:var(--brand);border-style:dashed}
+.lec.drbank{border-color:var(--brand);background:var(--chip)}
 .res{text-align:center;padding:26px 16px}
 .res .big{font-size:46px;font-weight:800;color:var(--brand);line-height:1}
 .res .lbl{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.08em}
@@ -223,16 +224,18 @@ const TOC = [
  {id:'lec8', no:'8', en:'Blood disorders', ar:'أمراض الدم', page:'62-70'},
  {id:'lec9', no:'9', en:'Cardiovascular disorders', ar:'اضطرابات القلب والأوعية', page:'71-82'},
  {id:'lec10', no:'10', en:'Nervous system disorders', ar:'اضطرابات الجهاز العصبي', page:'83-86, 88, 91-92'},
+ {id:'dr', no:'13', en:"Doctor's bank — 64 MCQs", ar:'بنك الدكتوره — ٦٤ سؤال', page:'3-77', file:'dr64.json'},
  {id:'final', no:'11', en:'Final exam — all ten lectures', ar:'امتحان الفاينال — العشر محاضرات', page:'3-97', file:'final.json', final:true},
  {id:'mock', no:'12', en:'Mock exam — 42 MCQ + 4 essays', ar:'امتحان تجريبي — ٤٢ اختياري + ٤ مقالي', page:'3-97', file:'mock.json', mock:true}
 ];
 const DATA = {lectures: [], items: []};
 
 let LEC = {}, BY = {};
+const CORE = l => l!=='final' && l!=='mock' && l!=='dr';
 function buildIndex(){ LEC = {}; BY = {}; DATA.lectures.forEach(l => LEC[l.id] = l); DATA.items.forEach(i => (BY[i.lec] = BY[i.lec] || []).push(i)); }
 const KINDNAME = {mcq:'Multiple choice', tf:'True / false', ord:'Ordering', mat:'Matching', essay:'Essay'};
 const LS = 'amour.theory.v1';
-const DATA_V = '20261218c';
+const DATA_V = '20261219d';
 
 let S = {screen:'home', mode:null, lec:null, queue:[], idx:0, picks:{}, reveal:false, startedAt:0, endsAt:0, done:false};
 let settings = {theme:'light', sound:true};
@@ -280,7 +283,7 @@ function wrongIds(lec){
   const w = wrongAll();
   const keys = lec==='all' ? Object.keys(w).reduce((a,k)=>a.concat(Object.keys(w[k]||{})),[]) : Object.keys(w[lec]||{});
   const set = new Set(keys);
-  return DATA.items.filter(i=>set.has(i.id) && i.k!=='essay' && (lec==='all'? (i.lec!=='final'&&i.lec!=='mock') : i.lec===lec)).map(i=>i.id);
+  return DATA.items.filter(i=>set.has(i.id) && i.k!=='essay' && (lec==='all'? CORE(i.lec) : i.lec===lec)).map(i=>i.id);
 }
 function wrongCount(lec){ return wrongIds(lec).length; }
 function origNo(it){ return (BY[it.lec]||[]).findIndex(x=>x.id===it.id)+1; }
@@ -320,6 +323,24 @@ function renderHome(){
       b.disabled=true;
       wrap.appendChild(b); list.appendChild(wrap); return;
     }
+    if(t.id==='dr'){
+      const dbp = bestOf(t.id);
+      b.classList.add('drbank');
+      b.innerHTML = `<span class="no">D</span><span class="t"><b>${t.en}</b><small dir="rtl">${t.ar}</small></span>`+
+        `<span class="pg" dir="rtl">بنك الدكتوره</span>`+
+        (dbp?`<span class="best" dir="rtl">أفضل ${dbp}%</span>`:'')+`<span class="c">${l.count}</span>`;
+      b.onclick = ()=> openLecture(activeMode, t.id);
+      wrap.appendChild(b);
+      const dwc = wrongCount(t.id);
+      if(dwc){
+        const rb=document.createElement('button'); rb.className='lecRetry'; rb.dataset.retry=t.id;
+        rb.title='حل الأسئلة اللي غلطت فيها في بنك الدكتوره';
+        rb.innerHTML = `<span class="n">${dwc}</span><span dir="rtl">غلط</span>`;
+        rb.onclick = ()=>{ start('retry', t.id); };
+        wrap.appendChild(rb);
+      }
+      list.appendChild(wrap); return;
+    }
     const bp = bestOf(t.id);
     b.innerHTML = `<span class="no">${t.no}</span><span class="t"><b>${t.en}</b><small dir="rtl">${t.ar}</small></span>`+
       (t.page?`<span class="pg">${pageLabel(t.page)}</span>`:'')+
@@ -339,7 +360,7 @@ function renderHome(){
   const all=document.createElement('button'); all.className='lec'; all.dataset.lec='all';
   const bpa = bestOf('all');
   all.innerHTML = `<span class="no">Σ</span><span class="t"><b>All lectures</b><small>every theory lecture that is ready, in book order</small></span>`+
-    (bpa?`<span class="best" dir="rtl">أفضل ${bpa}%</span>`:'')+`<span class="c">${DATA.items.filter(i=>i.lec!=='final'&&i.lec!=='mock').length}</span>`;
+    (bpa?`<span class="best" dir="rtl">أفضل ${bpa}%</span>`:'')+`<span class="c">${DATA.items.filter(i=>CORE(i.lec)).length}</span>`;
   all.onclick = ()=> openLecture(activeMode, 'all');
   list.appendChild(all);
   const finToc = TOC.find(t=>t.final);
@@ -384,7 +405,7 @@ function renderHome(){
     }
     list.appendChild(mw);
   }
-  const fc=el('footCount'); if(fc) fc.textContent=DATA.items.filter(i=>i.lec!=='final'&&i.lec!=='mock').length;
+  const fc=el('footCount'); if(fc) fc.textContent=DATA.items.filter(i=>CORE(i.lec)).length;
 }
 let activeMode='study';
 document.querySelectorAll('.mode').forEach(b=>{
@@ -392,7 +413,7 @@ document.querySelectorAll('.mode').forEach(b=>{
 });
 
 function queueFor(mode, lec){
-  let items = lec==='all' ? DATA.items.filter(i=>i.lec!=='final'&&i.lec!=='mock') : (BY[lec]||[]).slice();
+  let items = lec==='all' ? DATA.items.filter(i=>CORE(i.lec)) : (BY[lec]||[]).slice();
   if(mode==='review') items = DATA.items.filter(i=>i.flag||i.gap);
   if(mode==='retry'){ const ids=wrongIds(lec); items = ids.map(id=>DATA.items.find(i=>i.id===id)).filter(Boolean); }
   if(mode==='ordering') items = items.filter(i=>i.k==='ord');
@@ -756,8 +777,8 @@ boot();
 function selftest(){
   const out=[];
   const ok=(name,cond)=>out.push((cond?'PASS ':'FAIL ')+name);
-  ok('items 562', DATA.items.length===562);
-  ok('lectures 12', DATA.lectures.filter(l=>l.count).length===12);
+  ok('items 626', DATA.items.length===626);
+  ok('lectures 13', DATA.lectures.filter(l=>l.count).length===13);
   ok('thermometer types opens vital signs', (BY['vitals'][0]||{}).id==='m61');
   ok('lecture counts follow the move', BY['vitals'].length===50 && BY['growth'].length===45 && LEC['vitals'].count===50 && LEC['growth'].count===45);
   ok('no empty why on mcq', DATA.items.filter(i=>i.k==='mcq'&&!i.why).length===0);
