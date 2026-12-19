@@ -479,7 +479,7 @@ function renderQ(){
   const it = cur(); if(!it){ finish(); return; }
   const host = el('qHost'); host.innerHTML='';
   const lec = LEC[it.lec];
-  el('qMeta').innerHTML = (S.mode==='retry'? '<span dir="rtl">إعادة</span> · ' : '') + `<span dir="ltr">${S.idx+1} / ${S.queue.length}</span> · ${lec.en}`;
+  el('qMeta').innerHTML = (S.mode==='retry'? '<span dir="rtl">إعادة</span> · ' : '') + `<span dir="ltr">${S.idx+1} / ${S.queue.length}</span> · ${S.lec==='all'?'Combined · ':''}${lec.en}`;
 
   const head = document.createElement('div'); head.className='qhead';
   const shownNo = S.mode==='retry' ? origNo(it) : S.idx+1;
