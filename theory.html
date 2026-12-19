@@ -120,6 +120,8 @@ select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);bac
 .ayahcard::before{content:"";position:absolute;inset:5px;border:1px solid var(--warn);border-radius:11px;opacity:.4;pointer-events:none}
 .ayahcard .verse{position:relative;direction:rtl;font-family:"Noto Naskh Arabic","Traditional Arabic","Segoe UI Arabic",Georgia,serif;font-size:21px;line-height:2.1;font-weight:600;color:var(--brand);padding:0 6px}
 .ayahcard .cite{position:relative;display:inline-block;margin-top:10px;padding-top:8px;border-top:1px solid var(--line);direction:rtl;font-size:12.5px;color:var(--muted)}
+.duacard{position:relative;margin:14px auto 0;max-width:620px;padding:16px 16px 14px;border:1px solid var(--line);border-radius:16px;background:var(--card);text-align:center;box-shadow:var(--shadow)}
+.duacard .dua{position:relative;direction:rtl;font-family:"Noto Naskh Arabic","Traditional Arabic","Segoe UI Arabic",Georgia,serif;font-size:19px;line-height:2.15;font-weight:600;color:var(--brand);padding:0 4px}
 .lec.final{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand) inset}
 .lec.locked{opacity:.5;cursor:default;box-shadow:none}
 .lec.locked:hover{border-color:var(--line)}
@@ -167,6 +169,7 @@ select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);bac
       <div class="big" id="scoreBig">0%</div>
       <div id="scoreSub" class="meta" style="color:var(--muted);margin-top:6px"></div>
       <p class="mot hidden" id="mockMot">كل غلطة هنا بتوفر عليك غلطة في الامتحان — راجعها وارجع تاني.<br><span style="color:var(--muted)">Every mistake here saves you one in the real exam.</span></p>
+      <div class="duacard" id="duaCard" dir="rtl"><div class="dua" id="duaText">اللهم إني أسألك فهم النبيين، وحفظ المرسلين والملائكة المقربين، اللهم اجعل هذه سنة عامرة بذكرك، وقلوبنا بخشيتك، وأسرارنا بطاعتك، إنك على كل شيء قدير</div></div>
       <div class="row" style="justify-content:center">
         <button class="btn" id="btnAgain">Try again</button>
         <button class="btn ghost" id="btnHome">Home</button>
