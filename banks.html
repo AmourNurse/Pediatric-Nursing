@@ -103,6 +103,11 @@ select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);bac
 .footnote{color:var(--muted);font-size:12.5px;margin-top:18px;line-height:1.5}
 .hidden{display:none !important}
 .lecwrap{display:flex;gap:8px;align-items:stretch;margin-bottom:8px}
+.dochead{display:flex;flex-direction:column;gap:2px;margin:18px 2px 10px;padding:10px 2px 8px;border-top:1px solid var(--line)}
+.dochead:first-child{margin-top:4px;border-top:0}
+.dochead b{font-size:15px;color:var(--brand);letter-spacing:.2px}
+.dochead span{font-size:13px;color:var(--ink);opacity:.85}
+.dochead small{font-size:12px;color:var(--muted);line-height:1.45}
 .lecwrap .lec{margin-bottom:0;flex:1}
 .lecRetry{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;background:var(--card);border:1px solid var(--warn);color:var(--warn);border-radius:14px;padding:8px 12px;cursor:pointer;font-size:12px;font-weight:700;font-family:inherit;box-shadow:var(--shadow);min-width:52px;padding:6px 10px}
 .lecRetry .n{font-size:16px;font-weight:800;line-height:1}
@@ -214,18 +219,22 @@ select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);bac
 <div class="toast" id="toast"></div>
 <script>
 const TOC = [
- {id:'lec1', no:'1', en:'Growth & development: newborn and infant', ar:'النمو والتطور: المولود والرضيع', page:'3-10'},
- {id:'lec2', no:'2', en:'Toddler, preschool, school age & adolescent', ar:'الطودلر وما قبل المدرسة وسن المدرسة والمراهق', page:'11-18'},
- {id:'lec3', no:'3', en:'Normal newborn', ar:'المولود الطبيعي', page:'19-25'},
- {id:'lec4', no:'4', en:'High-risk neonates', ar:'المواليد عالية الخطورة', page:'26-34'},
- {id:'lec5', no:'5', en:'Gastrointestinal disorders', ar:'اضطرابات الجهاز الهضمي', page:'35-41'},
- {id:'lec6', no:'6', en:'Respiratory system disorders', ar:'اضطرابات الجهاز التنفسي', page:'42-53'},
- {id:'lec7', no:'7', en:'Urinary system disorders', ar:'اضطرابات الجهاز البولي', page:'54-61'},
- {id:'lec8', no:'8', en:'Blood disorders', ar:'أمراض الدم', page:'62-70'},
- {id:'lec9', no:'9', en:'Cardiovascular disorders', ar:'اضطرابات القلب والأوعية', page:'71-82'},
- {id:'lec10', no:'10', en:'Nervous system disorders', ar:'اضطرابات الجهاز العصبي', page:'83-97'},
- {id:'all', no:'11', en:'Combined exam — both banks', ar:'امتحان شامل — البنكين', page:'3-97', combined:true}
+ {id:'lec1', doc:'aml', no:'1', en:'Growth & development: newborn and infant', ar:'النمو والتطور: المولود والرضيع', page:'3-10'},
+ {id:'lec3', doc:'aml', no:'3', en:'Normal newborn', ar:'المولود الطبيعي', page:'19-25'},
+ {id:'lec6', doc:'aml', no:'6', en:'Respiratory system disorders', ar:'اضطرابات الجهاز التنفسي', page:'42-53'},
+ {id:'lec7', doc:'aml', no:'7', en:'Urinary system disorders', ar:'اضطرابات الجهاز البولي', page:'54-61'},
+ {id:'lec9', doc:'aml', no:'9', en:'Cardiovascular disorders', ar:'اضطرابات القلب والأوعية', page:'71-82'},
+ {id:'lec2', doc:'sh', no:'2', en:'Toddler, preschool, school age & adolescent', ar:'الطودلر وما قبل المدرسة وسن المدرسة والمراهق', page:'11-18'},
+ {id:'lec4', doc:'sh', no:'4', en:'High-risk neonates', ar:'المواليد عالية الخطورة', page:'26-34'},
+ {id:'lec5', doc:'sh', no:'5', en:'Gastrointestinal disorders', ar:'اضطرابات الجهاز الهضمي', page:'35-41'},
+ {id:'lec8', doc:'sh', no:'8', en:'Blood disorders', ar:'أمراض الدم', page:'62-70'},
+ {id:'lec10', doc:'sh', no:'10', en:'Nervous system disorders', ar:'اضطرابات الجهاز العصبي', page:'83-97'},
+ {id:'all', doc:'all', no:'11', en:'Combined exam — both doctors', ar:'امتحان شامل — البنكين مع بعض', page:'3-97', combined:true}
 ];
+const DOCNAME = {
+  aml: {en:'Dr. Aml — her five lectures', ar:'بنك الدكتورة أمل — محاضراتها الخمس', sub:'The doctor\u2019s own 64 questions, on the lectures she gave.', subAr:'أسئلة الدكتوره الـ٦٤ على محاضراتها هي بس.'},
+  sh:  {en:'Dr. Sherihan — her five lectures', ar:'بنك مستر تميم — محاضرات الدكتورة شيرهان', sub:'Mr. Tamim\u2019s questions, on the lectures she gave.', subAr:'أسئلة مستر تميم على محاضراتها هي بس.'}
+};
 const DATA = {lectures: [], items: []};
 
 let LEC = {}, BY = {};
@@ -233,7 +242,7 @@ const CORE = l => l!=='final' && l!=='mock' && l!=='dr';
 function buildIndex(){ LEC = {}; BY = {}; DATA.lectures.forEach(l => LEC[l.id] = l); DATA.items.forEach(i => (BY[i.lec] = BY[i.lec] || []).push(i)); }
 const KINDNAME = {mcq:'Multiple choice', tf:'True / false', ord:'Ordering', mat:'Matching', essay:'Essay'};
 const LS = 'amour.banks.v1';
-const DATA_V = '20261220h';
+const DATA_V = '20261220i';
 
 let S = {screen:'home', mode:null, lec:null, queue:[], idx:0, picks:{}, reveal:false, startedAt:0, endsAt:0, done:false};
 let settings = {theme:'light', sound:true};
@@ -309,8 +318,16 @@ function pageLabel(p){
 
 function renderHome(){
   const list = el('lecList'); list.innerHTML='';
+  let lastDoc = null;
   TOC.forEach(t=>{
     if(t.final||t.mock||t.combined) return;
+    if(t.doc && t.doc !== lastDoc && DOCNAME[t.doc]){
+      lastDoc = t.doc;
+      const h = document.createElement('div'); h.className='dochead';
+      h.innerHTML = `<b>${DOCNAME[t.doc].en}</b><span dir="rtl">${DOCNAME[t.doc].ar}</span>`+
+                    `<small>${DOCNAME[t.doc].sub}</small><small dir="rtl">${DOCNAME[t.doc].subAr}</small>`;
+      list.appendChild(h);
+    }
     const l = LEC[t.id];
     const wrap=document.createElement('div'); wrap.className='lecwrap';
     const b=document.createElement('button'); b.className='lec'; b.dataset.lec=t.id;
@@ -766,8 +783,10 @@ async function boot(){
     ]);
     const tam = await rt.json();
     const dr  = await rd.json();
-    const tItems = (tam.items||[]).map(i=>Object.assign({}, i, {bank:'Tamim', lec:i.topic}));
-    const dItems = (dr.items||[]).map(i=>Object.assign({}, i, {bank:'Dr. Aml', lec:DR_TOPIC(i.num)}));
+    const SH = new Set(['lec2','lec4','lec5','lec8','lec10']);
+    const AM = new Set(['lec1','lec3','lec6','lec7','lec9']);
+    const tItems = (tam.items||[]).map(i=>Object.assign({}, i, {bank:'Tamim', lec:i.topic})).filter(i=>SH.has(i.lec));
+    const dItems = (dr.items||[]).map(i=>Object.assign({}, i, {bank:'Dr. Aml', lec:DR_TOPIC(i.num)})).filter(i=>AM.has(i.lec));
     DATA.items = tItems.concat(dItems);
     TOC.forEach(t=>{
       const n = t.combined ? DATA.items.length : DATA.items.filter(i=>i.lec===t.id).length;
