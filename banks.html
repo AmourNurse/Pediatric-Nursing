@@ -242,7 +242,7 @@ const CORE = l => l!=='final' && l!=='mock' && l!=='dr';
 function buildIndex(){ LEC = {}; BY = {}; DATA.lectures.forEach(l => LEC[l.id] = l); DATA.items.forEach(i => (BY[i.lec] = BY[i.lec] || []).push(i)); }
 const KINDNAME = {mcq:'Multiple choice', tf:'True / false', ord:'Ordering', mat:'Matching', essay:'Essay'};
 const LS = 'amour.banks.v1';
-const DATA_V = '20261220j';
+const DATA_V = '20261220k';
 
 let S = {screen:'home', mode:null, lec:null, queue:[], idx:0, picks:{}, reveal:false, startedAt:0, endsAt:0, done:false};
 let settings = {theme:'light', sound:true};
@@ -786,7 +786,8 @@ async function boot(){
     const SH = new Set(['lec2','lec4','lec5','lec8','lec10']);
     const AM = new Set(['lec1','lec3','lec6','lec7','lec9']);
     const tItems = (tam.items||[]).map(i=>Object.assign({}, i, {bank:'Tamim', lec:i.topic})).filter(i=>SH.has(i.lec));
-    const dItems = (dr.items||[]).map(i=>Object.assign({}, i, {bank:'Dr. Aml', lec:DR_TOPIC(i.num)})).filter(i=>AM.has(i.lec));
+    const PGFIX = {27:'48',29:'50',30:'51',31:'50',32:'50',33:'47',35:'49'};
+    const dItems = (dr.items||[]).map(i=>Object.assign({}, i, {bank:'Dr. Aml', lec:DR_TOPIC(i.num), pg: PGFIX[i.num] || i.pg})).filter(i=>AM.has(i.lec));
     DATA.items = tItems.concat(dItems);
     TOC.forEach(t=>{
       const n = t.combined ? DATA.items.length : DATA.items.filter(i=>i.lec===t.id).length;
