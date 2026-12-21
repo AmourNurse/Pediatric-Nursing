@@ -219,6 +219,7 @@ select{width:100%;padding:8px;border-radius:9px;border:1px solid var(--line);bac
 <div class="toast" id="toast"></div>
 <script>
 const TOC = [
+ {id:'exam80', doc:'exam80', no:'80', en:'Comprehensive exam — 80 MCQ', ar:'امتحان شامل — ٨٠ سؤال اختيار من متعدد، على المنهج كله', page:'3-97'},
  {id:'lec1', doc:'aml', no:'1', en:'Growth & development: newborn and infant', ar:'النمو والتطور: المولود والرضيع', page:'3-10'},
  {id:'lec3', doc:'aml', no:'3', en:'Normal newborn', ar:'المولود الطبيعي', page:'19-25'},
  {id:'lec6', doc:'aml', no:'6', en:'Respiratory system disorders', ar:'اضطرابات الجهاز التنفسي', page:'42-53'},
@@ -232,6 +233,7 @@ const TOC = [
  {id:'all', doc:'all', no:'11', en:'Combined exam — both doctors', ar:'امتحان شامل — البنكين مع بعض', page:'3-97', combined:true}
 ];
 const DOCNAME = {
+  exam80: {en:'The whole syllabus — 80 questions', ar:'المنهج كله — ٨٠ سؤال', sub:'Dr. Aml\u2019s questions from her bank, the rest written in her style and checked against the book.', subAr:'أسئلة دكتورة أمل من بنكها، والباقي مكتوب على نفس طريقتها ومتراجع على الكتاب.'},
   aml: {en:'Dr. Aml — her five lectures', ar:'بنك الدكتورة أمل — محاضراتها الخمس', sub:'The doctor\u2019s own 64 questions, on the lectures she gave.', subAr:'أسئلة الدكتوره الـ٦٤ على محاضراتها هي بس.'},
   sh:  {en:'Dr. Sherihan — her five lectures', ar:'بنك مستر تميم — محاضرات الدكتورة شيرهان', sub:'Mr. Tamim\u2019s questions, on the lectures she gave.', subAr:'أسئلة مستر تميم على محاضراتها هي بس.'}
 };
@@ -242,7 +244,7 @@ const CORE = l => l!=='final' && l!=='mock' && l!=='dr';
 function buildIndex(){ LEC = {}; BY = {}; DATA.lectures.forEach(l => LEC[l.id] = l); DATA.items.forEach(i => (BY[i.lec] = BY[i.lec] || []).push(i)); }
 const KINDNAME = {mcq:'Multiple choice', tf:'True / false', ord:'Ordering', mat:'Matching', essay:'Essay'};
 const LS = 'amour.banks.v1';
-const DATA_V = '20261220k';
+const DATA_V = '20261221a';
 
 let S = {screen:'home', mode:null, lec:null, queue:[], idx:0, picks:{}, reveal:false, startedAt:0, endsAt:0, done:false};
 let settings = {theme:'light', sound:true};
@@ -429,7 +431,7 @@ document.querySelectorAll('.mode').forEach(b=>{
 
 function queueFor(mode, lec){
   let items = lec==='all' ? DATA.items.slice() : (BY[lec]||[]).slice();
-  if(lec==='all'){ items = items.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(p=>p[1]); }
+  if(lec==='all'||lec==='exam80'){ items = items.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(p=>p[1]); }
   if(mode==='review') items = DATA.items.filter(i=>i.flag||i.gap);
   if(mode==='retry'){ const ids=wrongIds(lec); items = ids.map(id=>DATA.items.find(i=>i.id===id)).filter(Boolean); }
   if(mode==='ordering') items = items.filter(i=>i.k==='ord');
@@ -440,7 +442,7 @@ function queueFor(mode, lec){
 function start(mode, lec){
   const q = queueFor(mode, lec);
   if(!q.length){ toast(mode==='retry' ? 'مفيش أسئلة غلطت فيها هنا — كل حاجة صح' : 'Nothing in this lecture for that mode'); return; }
-  const mins = (lec==='all') ? 180 : (S.examMinutes||30);
+  const mins = (lec==='all') ? 180 : (lec==='exam80' ? 120 : (S.examMinutes||30));
   S = {screen:'quiz', mode, lec, queue:q.map(i=>i.id), idx:0, picks:{}, perm:{}, reveal:(mode==='reveal'), startedAt:Date.now(), endsAt:(mode==='exam'? Date.now()+ mins*60000 : 0), done:false, mins};
   show('quiz');
   el('timer').classList.toggle('hidden', mode!=='exam');
@@ -777,18 +779,21 @@ load(); applyTheme(); setSoundIcon(); buildIndex(); renderHome();
 const DR_TOPIC = n => (n<=14?'lec1': n<=22?'lec3': n<=36?'lec6': n<=50?'lec7':'lec9');
 async function boot(){
   try{
-    const [rt, rd] = await Promise.all([
+    const [rt, rd, r80] = await Promise.all([
       fetch('tamim.json?v='+DATA_V,{cache:'no-store'}),
-      fetch('dr64.json?v='+DATA_V,{cache:'no-store'})
+      fetch('dr64.json?v='+DATA_V,{cache:'no-store'}),
+      fetch('final80.json?v='+DATA_V,{cache:'no-store'})
     ]);
     const tam = await rt.json();
     const dr  = await rd.json();
+    const e80 = await r80.json();
     const SH = new Set(['lec2','lec4','lec5','lec8','lec10']);
     const AM = new Set(['lec1','lec3','lec6','lec7','lec9']);
     const tItems = (tam.items||[]).map(i=>Object.assign({}, i, {bank:'Tamim', lec:i.topic})).filter(i=>SH.has(i.lec));
     const PGFIX = {27:'48',29:'50',30:'51',31:'50',32:'50',33:'47',35:'49'};
     const dItems = (dr.items||[]).map(i=>Object.assign({}, i, {bank:'Dr. Aml', lec:DR_TOPIC(i.num), pg: PGFIX[i.num] || i.pg})).filter(i=>AM.has(i.lec));
-    DATA.items = tItems.concat(dItems);
+    const eItems = (e80.items||[]).map(i=>Object.assign({}, i, {lec:'exam80'}));
+    DATA.items = tItems.concat(dItems).concat(eItems);
     TOC.forEach(t=>{
       const n = t.combined ? DATA.items.length : DATA.items.filter(i=>i.lec===t.id).length;
       DATA.lectures.push({id:t.id,no:t.no,en:t.en,ar:t.ar,page:t.page,count:n});
