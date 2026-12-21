@@ -244,7 +244,7 @@ const CORE = l => l!=='final' && l!=='mock' && l!=='dr';
 function buildIndex(){ LEC = {}; BY = {}; DATA.lectures.forEach(l => LEC[l.id] = l); DATA.items.forEach(i => (BY[i.lec] = BY[i.lec] || []).push(i)); }
 const KINDNAME = {mcq:'Multiple choice', tf:'True / false', ord:'Ordering', mat:'Matching', essay:'Essay'};
 const LS = 'amour.banks.v1';
-const DATA_V = '20261221a';
+const DATA_V = '20261221b';
 
 let S = {screen:'home', mode:null, lec:null, queue:[], idx:0, picks:{}, reveal:false, startedAt:0, endsAt:0, done:false};
 let settings = {theme:'light', sound:true};
