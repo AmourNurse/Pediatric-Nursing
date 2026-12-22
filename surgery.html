@@ -86,7 +86,6 @@ header.top{display:flex;align-items:center;gap:10px;margin-bottom:4px}
       <div id="opts"></div>
       <div class="row" style="gap:8px;flex-wrap:wrap">
         <button class="btn ghost" id="arbtn" onclick="toggleAr()">عرض الترجمة</button>
-        <button class="btn ghost" id="boldbtn" onclick="toggleBold()">البصمة: مفعّلة</button>
       </div>
       <div class="ar" id="ar"></div>
       <div class="exp hide" id="exp"><div class="lbl">Why</div><div id="why"></div><div class="src" id="src"></div></div>
@@ -145,7 +144,8 @@ function paint(){
   const reveal=(MODE==='review'||MODE==='study');
   $('qscore').textContent=reveal?'':`${right}/${done}`;
   const qraw=esc(it.q);let qshown=qraw;
-  if(boldOn&&it.k){const kk=esc(it.k),at=qraw.indexOf(kk);if(at>=0)qshown=qraw.slice(0,at)+'<b class="kw">'+kk+'</b>'+qraw.slice(at+kk.length);}
+  const bold=(MODE==='basm'||MODE==='study');
+  if(bold&&it.k){const kk=esc(it.k),at=qraw.indexOf(kk);if(at>=0)qshown=qraw.slice(0,at)+'<b class="kw">'+kk+'</b>'+qraw.slice(at+kk.length);}
   $('qtext').innerHTML=qshown;
   const perm=[0,1,2,3];if(st){st.perm=perm;}
   if(!st){S.ans[qi]={picked:null,perm:perm,checked:false};}
@@ -163,8 +163,6 @@ function paint(){
   if(showExp){$('why').textContent=it.w;$('src').textContent=`Bank question ${it.n} · ${it.t}`;}
   $('ar').innerHTML=`<div class="aq">${it.qa}</div>`;
   $('ar').classList.remove('show');
-  $('boldbtn').textContent=boldOn?'البصمة: مفعّلة':'البصمة: مخفية';
-  $('boldbtn').style.borderColor=boldOn?'var(--brand)':'var(--line)';
   $('prev').disabled=S.i===0;
   $('next').textContent=(S.i===S.order.length-1)?'Finish':'Next ›';
 }
@@ -179,11 +177,10 @@ function pick(oi){
 }
 function toggleAr(){$('ar').classList.toggle('show');}
 let MODE=localStorage.getItem(KEY+'-mode')||'exam';
-let boldOn=localStorage.getItem(KEY+'-bold')!=='0';
 const MODES=[['exam','وضع الامتحان'],['basm','وضع البصمجة'],['review','وضع الريفيو'],['study','وضع المذاكرة']];
 function renderModes(){const html=MODES.map(([k,l])=>`<button class="btn mode${MODE===k?' on':''}" onclick="setMode('${k}')">${l}</button>`).join('');['modehome','modequiz'].forEach(id=>{const el=document.getElementById(id);if(el)el.innerHTML=html;});}
-function setMode(m){MODE=m;localStorage.setItem(KEY+'-mode',m);boldOn=(m==='basm'||m==='study');localStorage.setItem(KEY+'-bold',boldOn?'1':'0');renderModes();if(!document.getElementById('quiz').classList.contains('hide'))paint();}
-function toggleBold(){boldOn=!boldOn;localStorage.setItem(KEY+'-bold',boldOn?'1':'0');paint();}
+function setMode(m){MODE=m;localStorage.setItem(KEY+'-mode',m);renderModes();if(!document.getElementById('quiz').classList.contains('hide'))paint();}
+
 function go(d){
   if(d>0&&S.i===S.order.length-1){finish();return;}
   S.i=Math.max(0,Math.min(S.order.length-1,S.i+d));paint();
