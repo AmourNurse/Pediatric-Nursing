@@ -76,7 +76,10 @@ header.top{display:flex;align-items:center;gap:10px;margin-bottom:4px}
     <div class="card">
       <p class="qtext" id="qtext"></p>
       <div id="opts"></div>
-      <button class="btn ghost" id="arbtn" onclick="toggleAr()">عرض الترجمة</button>
+      <div class="row" style="gap:8px;flex-wrap:wrap">
+        <button class="btn ghost" id="arbtn" onclick="toggleAr()">عرض الترجمة</button>
+        <button class="btn ghost" id="boldbtn" onclick="toggleBold()">البصمة: مفعّلة</button>
+      </div>
       <div class="ar" id="ar"></div>
       <div class="exp hide" id="exp"><div class="lbl">Why</div><div id="why"></div><div class="src" id="src"></div></div>
     </div>
@@ -142,14 +145,16 @@ function paint(){
     if(cur.picked!==null){ if(oi===it.a)cls+=' ok'; else if(oi===cur.picked)cls+=' bad'; else cls+=' dim';}
     const raw=esc(it.o[oi]);
     let shown=raw;
-    if(cur.picked!==null&&oi===it.a&&it.k){const kk=esc(it.k),at=raw.indexOf(kk);if(at>=0)shown=raw.slice(0,at)+'<b class="kw">'+kk+'</b>'+raw.slice(at+kk.length);}
+    if(boldOn&&oi===it.a&&it.k){const kk=esc(it.k),at=raw.indexOf(kk);if(at>=0)shown=raw.slice(0,at)+'<b class="kw">'+kk+'</b>'+raw.slice(at+kk.length);}
     return `<button class="${cls}" onclick="pick(${oi})"><span class="k">${letters[pos]}</span><span>${shown}</span></button>`;
   }).join('');
   const showExp=cur.picked!==null;
   $('exp').classList.toggle('hide',!showExp);
   if(showExp){$('why').textContent=it.w;$('src').textContent=`Bank question ${it.n} · ${it.t}`;}
-  $('ar').innerHTML=`<div class="aq">${it.qa}</div>`+cur.perm.map((oi,pos)=>`<div class="ao">${letters[pos]}. ${it.oa[oi]}</div>`).join('')+`<div class="ao" style="margin-top:6px;color:var(--muted)">${it.wa}</div>`;
+  $('ar').innerHTML=`<div class="aq">${it.qa}</div>`;
   $('ar').classList.remove('show');
+  $('boldbtn').textContent=boldOn?'البصمة: مفعّلة':'البصمة: مخفية';
+  $('boldbtn').style.borderColor=boldOn?'var(--brand)':'var(--line)';
   $('prev').disabled=S.i===0;
   $('next').textContent=(S.i===S.order.length-1)?'Finish':'Next ›';
 }
@@ -162,12 +167,16 @@ function pick(oi){
   paint();
 }
 function toggleAr(){$('ar').classList.toggle('show');}
+let boldOn=localStorage.getItem(KEY+'-bold')!=='0';
+function toggleBold(){boldOn=!boldOn;localStorage.setItem(KEY+'-bold',boldOn?'1':'0');paint();}
 function go(d){
   if(d>0&&S.i===S.order.length-1){finish();return;}
   S.i=Math.max(0,Math.min(S.order.length-1,S.i+d));paint();
 }
 function finish(){
-  const right=S.order.length-S.wrong.length;
+  const isRight=qi=>S.ans[qi]&&S.ans[qi].picked!==null&&S.ans[qi].picked===DATA.items[qi].a;
+  const right=S.order.filter(isRight).length;
+  S.wrong=S.order.filter(qi=>!isRight(qi));
   const pct=Math.round(right/S.order.length*100);
   $('quiz').classList.add('hide');$('done').classList.remove('hide');
   $('final').textContent=pct+'%';
