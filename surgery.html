@@ -131,7 +131,7 @@ function paint(){
   const done=Object.keys(S.ans).filter(k=>S.ans[k]&&S.ans[k].picked!==null).length;const right=Object.keys(S.ans).filter(k=>S.ans[k]&&S.ans[k].picked!==null&&S.ans[k].picked===DATA.items[k].a).length;
   $('qscore').textContent=`${right}/${done}`;
   $('qtext').textContent=it.q;
-  const perm=st?st.perm:shuffle([0,1,2,3],qi*7919+S.i*104729);
+  const perm=[0,1,2,3];if(st){st.perm=perm;}
   if(!st){S.ans[qi]={picked:null,perm:perm,checked:false};}
   const cur=S.ans[qi];
   const letters='ABCD';
