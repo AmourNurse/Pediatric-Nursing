@@ -223,7 +223,7 @@ function paint(){
   if(showExp){
     exp.innerHTML=`<div class="beat"><b>الإجابة الصحيحة:</b><span class="ansbox" dir="ltr">${letters[it.a]} · ${esc(it.o[it.a])}</span></div>`
       +`<div class="beat"><b>ليه دي صح:</b> ${esc(it.wa)}</div>`
-      +`<div class="beat"><b>المصدر:</b> <span class="en">Bank question ${it.n} · ${esc(it.t)}</span></div>`;
+      +`<div class="beat"><b>المصدر:</b> <span dir="ltr" style="unicode-bidi:embed">Bank question ${it.n} · ${esc(it.t)}</span></div>`;
   }
   $('prev').disabled=S.i===0;
   $('next').textContent=(S.i===S.order.length-1)?'Finish':'Next ›';
