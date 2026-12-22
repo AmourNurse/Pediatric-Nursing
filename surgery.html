@@ -10,7 +10,7 @@
 html[data-theme="dark"]{--bg:#101614;--card:#17201d;--ink:#e8eee9;--muted:#93a39a;--line:#26332d;--brand:#7fb59a;--brand2:#5d9b7e;--ok:#8fd6ae;--okbg:#17301f;--bad:#f0a49e;--badbg:#33191a;--chip:#22302a}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Naskh Arabic","Segoe UI Arabic",sans-serif;-webkit-text-size-adjust:100%}
-.wrap{max-width:760px;margin:0 auto;padding:18px 16px 110px}
+.wrap{max-width:760px;margin:0 auto;padding:18px 16px 40px}
 header.top{display:flex;align-items:center;gap:10px;margin-bottom:4px}
 .brand{font-weight:800;letter-spacing:-.4px;font-size:22px}
 .brand span{color:var(--brand)}
@@ -48,8 +48,11 @@ header.top{display:flex;align-items:center;gap:10px;margin-bottom:4px}
 .ar.show{display:block}
 .ar .ao{margin:2px 0}
 .ar .aq{margin:0 0 6px;font-weight:650}
-.bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 16px;display:flex;gap:8px;justify-content:space-between;align-items:center}
-.bar .mid{color:var(--muted);font-size:13px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.iconbtn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 10px;font-size:15px;cursor:pointer;line-height:1}
+.spacer{flex:1}
+.meta{color:var(--muted);font-size:13px}
+.bar .mid{color:var(--muted);font-size:13px;white-space:nowrap}
 .big{font-size:34px;font-weight:800;color:var(--brand)}
 .dua{text-align:center;color:var(--muted);font-size:13.5px;margin:18px 0 0;direction:rtl;font-family:"Noto Naskh Arabic",Tahoma,sans-serif}
 .hide{display:none!important}
@@ -79,21 +82,24 @@ header.top{display:flex;align-items:center;gap:10px;margin-bottom:4px}
   </section>
 
   <section id="quiz" class="hide">
-    <div class="qhead"><span id="qmeta"></span><span id="qscore"></span></div>
+    <div class="bar">
+      <button class="iconbtn" onclick="home()" title="رجوع للرئيسية" aria-label="رجوع للرئيسية">←</button>
+      <span class="meta"><span id="qmeta"></span></span>
+      <div class="spacer"></div>
+      <span class="mid" id="pos"></span>
+      <span class="mid" id="qscore"></span>
+    </div>
     <div class="card">
       <div class="modes" id="modequiz"></div>
       <p class="qtext" id="qtext"></p>
       <div id="opts"></div>
       <div class="row" style="gap:8px;flex-wrap:wrap">
+        <button class="btn" id="prev" onclick="go(-1)">‹ السابق</button>
+        <button class="btn primary" id="next" onclick="go(1)">Next ›</button>
         <button class="btn ghost" id="arbtn" onclick="toggleAr()">عرض الترجمة</button>
       </div>
       <div class="ar" id="ar"></div>
       <div class="exp hide" id="exp"><div class="lbl">Why</div><div id="why"></div><div class="src" id="src"></div></div>
-    </div>
-    <div class="bar">
-      <button class="btn" id="prev" onclick="go(-1)">‹ Back</button>
-      <span class="mid" id="pos"></span>
-      <button class="btn primary" id="next" onclick="go(1)">Next ›</button>
     </div>
   </section>
 
