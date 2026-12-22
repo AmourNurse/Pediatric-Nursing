@@ -36,6 +36,9 @@ header.top{display:flex;align-items:center;gap:10px;margin-bottom:4px}
 .opt.bad{border-color:var(--bad);background:var(--badbg)}
 .opt.bad .k{background:var(--bad);color:#fff}
 .opt.dim{opacity:.55}
+.fb{margin:0 0 10px;font-size:14.5px;line-height:1.7;border-radius:10px;padding:9px 11px;background:var(--chip)}
+.fb.ok{background:var(--okbg);color:var(--ok);border:1px solid var(--ok)}
+.fb.bad{background:var(--badbg);color:var(--bad);border:1px solid var(--bad)}
 .modes{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 6px}
 .modes .btn{padding:7px 11px;font-size:13.5px;border-radius:10px}
 .modes .btn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
@@ -94,6 +97,7 @@ html[data-theme="dark"] .qtext .kw{background:#6b5716;color:#ffeeb0}
       <div class="modes" id="modequiz"></div>
       <p class="qtext" id="qtext"></p>
       <div id="opts"></div>
+      <div id="fb" class="fb hide" dir="rtl"></div>
       <div class="row" style="gap:8px;flex-wrap:wrap">
         <button class="btn" id="prev" onclick="go(-1)">‹ السابق</button>
         <button class="btn primary" id="next" onclick="go(1)">Next ›</button>
@@ -165,6 +169,13 @@ function paint(){
     const act=reveal?'':` onclick="pick(${oi})"`;
     return `<button class="${cls}"${act}><span class="k">${letters[pos]}</span><span>${esc(it.o[oi])}</span></button>`;
   }).join('');
+  const fbel=document.getElementById('fb');
+  if(MODE==='basm'&&cur.picked!==null){
+    const okp=(cur.picked===it.a);
+    fbel.className='fb '+(okp?'ok':'bad');
+    fbel.innerHTML=okp?`اخترت: <span dir="ltr">${esc(it.o[cur.picked])}</span> — إجابة صحيحة ✓`
+      :`اخترت: <span dir="ltr">${esc(it.o[cur.picked])}</span> — غلط ✗ · الصح: <span dir="ltr">${esc(it.o[it.a])}</span>`;
+  } else { fbel.className='fb hide'; fbel.innerHTML=''; }
   const showExp=reveal?(MODE==='study'):(cur.picked!==null);
   $('exp').classList.toggle('hide',!showExp);
   if(showExp){$('why').textContent=it.w;$('src').textContent=`Bank question ${it.n} · ${it.t}`;}
@@ -184,7 +195,7 @@ function pick(oi){
 }
 function toggleAr(){$('ar').classList.toggle('show');}
 let MODE=localStorage.getItem(KEY+'-mode')||'exam';
-const MODES=[['exam','وضع الامتحان'],['basm','وضع البصمجة'],['review','وضع الريفيو'],['study','وضع المذاكرة']];
+const MODES=[['study','Study mode'],['basm','وضع البصمجة'],['review','وضع الريفيو'],['exam','وضع الامتحان']];
 function renderModes(){const html=MODES.map(([k,l])=>`<button class="btn mode${MODE===k?' on':''}" onclick="setMode('${k}')">${l}</button>`).join('');['modehome','modequiz'].forEach(id=>{const el=document.getElementById(id);if(el)el.innerHTML=html;});}
 function setMode(m){MODE=m;localStorage.setItem(KEY+'-mode',m);renderModes();if(!document.getElementById('quiz').classList.contains('hide'))paint();}
 
