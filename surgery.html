@@ -61,6 +61,44 @@ html[data-theme="dark"] .qtext .kw{background:#6b5716;color:#ffeeb0}
 .dua{text-align:center;color:var(--muted);font-size:13.5px;margin:18px 0 0;direction:rtl;font-family:"Noto Naskh Arabic",Tahoma,sans-serif}
 .hide{display:none!important}
 @media(max-width:420px){.qtext{font-size:16px}}
+
+/* ---- banks.html design language ---- */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 4px}
+@media(max-width:430px){.grid{grid-template-columns:1fr}}
+.mode{display:flex;flex-direction:column;gap:3px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;cursor:pointer;box-shadow:var(--shadow);color:var(--ink);font-family:inherit}
+.mode b{font-size:15px}
+.mode small{color:var(--muted);font-size:12.5px;line-height:1.35}
+.mode:hover{border-color:var(--brand)}
+.mode.on{border-color:var(--brand);background:var(--chip);box-shadow:0 0 0 1px var(--brand) inset}
+.lec{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;margin-bottom:8px;color:var(--ink);box-shadow:var(--shadow);font-family:inherit}
+.lec .no{width:26px;height:26px;flex:0 0 26px;border-radius:8px;background:var(--brand);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.lec .t{flex:1;min-width:0}
+.lec .t b{display:block;font-size:14.5px;line-height:1.3}
+.lec .t small{color:var(--muted);font-size:12px}
+.lec .c{font-size:12px;color:var(--muted);white-space:nowrap}
+.qhead2{display:flex;align-items:center;gap:8px;margin-bottom:10px;font-size:11.5px;color:var(--muted);flex-wrap:wrap}
+.qhead2 .n{background:var(--brand);color:#fff;border-radius:7px;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:11.5px}
+.chip{background:var(--chip);border-radius:999px;padding:2px 9px}
+.arline{margin:0 0 12px;padding:10px 12px;border-radius:12px;background:var(--chip);direction:rtl;text-align:right;font-size:15px;line-height:1.7}
+.arline.hidden{display:none}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:transparent;border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin-bottom:8px;cursor:pointer;color:var(--ink);font-size:15px;line-height:1.4;font-family:inherit}
+.opt .l{font-weight:700;color:var(--muted);min-width:14px}
+.opt[data-state="ok"]{background:var(--okbg);border-color:var(--ok)}
+.opt[data-state="bad"]{background:var(--badbg);border-color:var(--bad)}
+.opt[data-state="dim"]{opacity:.55}
+.beats{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);direction:rtl;text-align:right;font-size:14.5px}
+.beat{margin-bottom:7px}
+.beat b{color:var(--brand)}
+.beat .en{direction:ltr;display:inline-block}
+.ansbox{display:inline-block;background:var(--brand);color:#fff;border-radius:6px;padding:0 8px;font-weight:700;font-size:13px;margin-inline-start:6px}
+.res{text-align:center;padding:22px 14px}
+.res .big{font-size:46px;font-weight:800;color:var(--brand);line-height:1}
+.res .lbl{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.hidden{display:none !important}
+#modequiz{grid-template-columns:repeat(4,1fr);gap:6px;margin:0 0 10px}
+#modequiz .mode{padding:7px 9px;box-shadow:none;border-radius:11px;align-items:center;text-align:center}
+#modequiz .mode b{font-size:12.5px;line-height:1.25}
+#modequiz .mode small{display:none}
 </style>
 </head>
 <body>
@@ -72,13 +110,11 @@ html[data-theme="dark"] .qtext .kw{background:#6b5716;color:#ffeeb0}
     <div class="card">
       <div style="font-weight:700;margin-bottom:2px">Pediatric surgery — 14 topics · 220 questions</div>
       <div style="color:var(--muted);font-size:13.5px">The whole bank, in the contents-page order. English questions as written, Arabic on demand.</div>
-      <div class="modes" id="modehome"></div>
+      <div class="grid" id="modehome"></div>
       <div class="row" style="margin-top:12px">
-        <button class="btn primary" onclick="startAll()">Start all · ابدأ الكل</button>
-        <button class="btn" onclick="toggleTheme()">Theme</button>
-      </div>
-      <div class="row" style="margin-top:8px">
-        <button class="btn" onclick="startExam()">Comprehensive exam · شامل · 60 Q</button>
+        <button class="btn" onclick="startAll()">Start all · ابدأ الكل</button>
+        <button class="btn ghost" onclick="startExam()">شامل · 60</button>
+        <button class="btn ghost" onclick="toggleTheme()">Theme</button>
       </div>
     </div>
     <div id="topics"></div>
@@ -88,33 +124,34 @@ html[data-theme="dark"] .qtext .kw{background:#6b5716;color:#ffeeb0}
   <section id="quiz" class="hide">
     <div class="bar">
       <button class="iconbtn" onclick="home()" title="رجوع للرئيسية" aria-label="رجوع للرئيسية">←</button>
-      <span class="meta"><span id="qmeta"></span></span>
+      <span class="meta" id="qmeta"></span>
       <div class="spacer"></div>
       <span class="mid" id="pos"></span>
       <span class="mid" id="qscore"></span>
+      <button class="iconbtn" id="arbtn" onclick="toggleAr()" aria-pressed="false" title="Arabic translation">ع</button>
     </div>
+    <div class="grid" id="modequiz"></div>
     <div class="card">
-      <div class="modes" id="modequiz"></div>
+      <div class="qhead2" id="qhead"></div>
       <p class="qtext" id="qtext"></p>
+      <div class="arline hidden" id="ar" dir="rtl"></div>
       <div id="opts"></div>
       <div id="fb" class="fb hide" dir="rtl"></div>
-      <div class="row" style="gap:8px;flex-wrap:wrap">
-        <button class="btn" id="prev" onclick="go(-1)">‹ السابق</button>
-        <button class="btn primary" id="next" onclick="go(1)">Next ›</button>
-        <button class="btn ghost" id="arbtn" onclick="toggleAr()">عرض الترجمة</button>
+      <div class="beats hidden" id="exp"></div>
+      <div class="row">
+        <button class="btn ghost" id="prev" onclick="go(-1)">‹ السابق</button>
+        <button class="btn" id="next" onclick="go(1)">Next ›</button>
       </div>
-      <div class="ar" id="ar"></div>
-      <div class="exp hide" id="exp"><div class="lbl">Why</div><div id="why"></div><div class="src" id="src"></div></div>
     </div>
   </section>
 
   <section id="done" class="hide">
-    <div class="card" style="text-align:center">
+    <div class="card res">
       <div class="big" id="final"></div>
-      <div style="color:var(--muted)" id="finalsub"></div>
+      <div class="lbl" id="finalsub"></div>
       <div class="row" style="justify-content:center;margin-top:14px">
-        <button class="btn primary" onclick="redoWrong()">Redo wrong · أعد الغلط</button>
-        <button class="btn" onclick="startAll()">Restart</button>
+        <button class="btn" onclick="redoWrong()">أعد الغلط · Redo wrong</button>
+        <button class="btn ghost" onclick="startAll()">Restart</button>
         <button class="btn ghost" onclick="home()">Home</button>
       </div>
     </div>
@@ -133,10 +170,11 @@ loadTheme();
 
 function renderTopics(){
   $('topics').innerHTML=DATA.topics.map((t,i)=>`
-    <div class="topic" onclick="startTopic(${i})">
-      <div><div class="tt">${esc(t.en)}</div><div class="ta">${t.ar}</div></div>
-      <div class="pill">${t.n}</div>
-    </div>`).join('');
+    <button class="lec" onclick="startTopic(${i})">
+      <span class="no">${i+1}</span>
+      <span class="t"><b>${esc(t.en)}</b><small>${t.ar}</small></span>
+      <span class="c">${t.n}</span>
+    </button>`).join('');
 }
 function idxFor(topic){return DATA.items.map((x,i)=>[x,i]).filter(([x])=>x.t===topic).map(([,i])=>i);}
 function startTopic(k){S={order:idxFor(DATA.topics[k].en),i:0,ans:{},wrong:[]};show();}
@@ -149,25 +187,30 @@ function shuffle(a,seed){let s=seed;const r=()=>{s=(s*9301+49297)%233280;return 
 function paint(){
   const qi=S.order[S.i];const it=DATA.items[qi];
   const st=S.ans[qi];
-  $('qmeta').textContent=(S.exam?'شامل · ':'')+`${it.t} · Q${it.n}`;
+  $('qmeta').innerHTML=(S.exam?'<span dir="rtl">شامل</span> · ':'')+`<span dir="ltr">${S.i+1} / ${S.order.length}</span> · ${esc(it.t)}`;
   $('pos').textContent=`${S.i+1} / ${S.order.length}`;
-  const done=Object.keys(S.ans).filter(k=>S.ans[k]&&S.ans[k].picked!==null).length;const right=Object.keys(S.ans).filter(k=>S.ans[k]&&S.ans[k].picked!==null&&S.ans[k].picked===DATA.items[k].a).length;
+  const done=Object.keys(S.ans).filter(k=>S.ans[k]&&S.ans[k].picked!==null).length;
+  const right=Object.keys(S.ans).filter(k=>S.ans[k]&&S.ans[k].picked!==null&&S.ans[k].picked===DATA.items[k].a).length;
   const reveal=(MODE==='review'||MODE==='study');
   $('qscore').textContent=reveal?'':`${right}/${done}`;
+  $('qhead').innerHTML=`<span class="n">${it.n}</span><span class="chip">${esc(it.t)}</span>`+(S.exam?'<span class="chip" dir="rtl">شامل</span>':'');
   const qraw=esc(it.q);let qshown=qraw;
   const bold=(MODE==='basm'||MODE==='study');
   if(bold&&it.k){const kk=esc(it.k),at=qraw.indexOf(kk);if(at>=0)qshown=qraw.slice(0,at)+'<b class="kw">'+kk+'</b>'+qraw.slice(at+kk.length);}
   $('qtext').innerHTML=qshown;
+  const ar=$('ar');ar.innerHTML=esc(it.qa);ar.className='arline'+(arOn?'':' hidden');
+  $('arbtn').setAttribute('aria-pressed',arOn?'true':'false');
   const perm=[0,1,2,3];if(st){st.perm=perm;}
   if(!st){S.ans[qi]={picked:null,perm:perm,checked:false};}
   const cur=S.ans[qi];
   const letters='ABCD';
   $('opts').innerHTML=cur.perm.map((oi,pos)=>{
-    let cls='opt';
-    if(reveal){ cls+=(oi===it.a)?' ok':' dim'; }
-    else if(cur.picked!==null){ if(oi===it.a)cls+=' ok'; else if(oi===cur.picked)cls+=' bad'; else cls+=' dim';}
+    let state='';
+    if(reveal){ state=(oi===it.a)?'ok':'dim'; }
+    else if(cur.picked!==null){ state=(oi===it.a)?'ok':(oi===cur.picked?'bad':'dim'); }
     const act=reveal?'':` onclick="pick(${oi})"`;
-    return `<button class="${cls}"${act}><span class="k">${letters[pos]}</span><span>${esc(it.o[oi])}</span></button>`;
+    const ds=state?` data-state="${state}"`:'';
+    return `<button class="opt"${ds}${act}><span class="l">${letters[pos]}</span><span>${esc(it.o[oi])}</span></button>`;
   }).join('');
   const fbel=document.getElementById('fb');
   if(MODE==='basm'&&cur.picked!==null){
@@ -177,10 +220,13 @@ function paint(){
       :`اخترت: <span dir="ltr">${esc(it.o[cur.picked])}</span> — غلط ✗ · الصح: <span dir="ltr">${esc(it.o[it.a])}</span>`;
   } else { fbel.className='fb hide'; fbel.innerHTML=''; }
   const showExp=reveal?(MODE==='study'):(cur.picked!==null);
-  $('exp').classList.toggle('hide',!showExp);
-  if(showExp){$('why').textContent=it.w;$('src').textContent=`Bank question ${it.n} · ${it.t}`;}
-  $('ar').innerHTML=`<div class="aq">${it.qa}</div>`;
-  $('ar').classList.remove('show');
+  const exp=$('exp');
+  exp.className='beats'+(showExp?'':' hidden');
+  if(showExp){
+    exp.innerHTML=`<div class="beat"><b>الإجابة الصحيحة:</b><span class="ansbox" dir="ltr">${letters[it.a]} · ${esc(it.o[it.a])}</span></div>`
+      +`<div class="beat"><b>ليه دي صح:</b> <span class="en">${esc(it.w)}</span></div>`
+      +`<div class="beat"><b>المصدر:</b> <span class="en">Bank question ${it.n} · ${esc(it.t)}</span></div>`;
+  }
   $('prev').disabled=S.i===0;
   $('next').textContent=(S.i===S.order.length-1)?'Finish':'Next ›';
 }
@@ -193,10 +239,12 @@ function pick(oi){
   else if(!S.wrong.includes(qi)) S.wrong.push(qi);
   paint();
 }
-function toggleAr(){$('ar').classList.toggle('show');}
+let arOn=localStorage.getItem(KEY+'-ar')==='1';
+function toggleAr(){arOn=!arOn;localStorage.setItem(KEY+'-ar',arOn?'1':'0');paint();}
 let MODE=localStorage.getItem(KEY+'-mode')||'exam';
 const MODES=[['study','Study mode'],['basm','وضع البصمجة'],['review','وضع الريفيو'],['exam','وضع الامتحان']];
-function renderModes(){const html=MODES.map(([k,l])=>`<button class="btn mode${MODE===k?' on':''}" onclick="setMode('${k}')">${l}</button>`).join('');['modehome','modequiz'].forEach(id=>{const el=document.getElementById(id);if(el)el.innerHTML=html;});}
+const MODEDESC={study:'السؤال + البصمة + الإجابة + الشرح',basm:'الكلمة الدالة في السؤال',review:'السؤال وإجابته فقط',exam:'تحل وتشوف النتيجة'};
+function renderModes(){const html=MODES.map(([k,l])=>`<button class="mode${MODE===k?' on':''}" onclick="setMode('${k}')"><b>${l}</b><small>${MODEDESC[k]}</small></button>`).join('');['modehome','modequiz'].forEach(id=>{const el=document.getElementById(id);if(el)el.innerHTML=html;});}
 function setMode(m){MODE=m;localStorage.setItem(KEY+'-mode',m);renderModes();if(!document.getElementById('quiz').classList.contains('hide'))paint();}
 
 function go(d){
