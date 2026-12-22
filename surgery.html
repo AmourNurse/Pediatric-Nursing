@@ -36,6 +36,9 @@ header.top{display:flex;align-items:center;gap:10px;margin-bottom:4px}
 .opt.bad{border-color:var(--bad);background:var(--badbg)}
 .opt.bad .k{background:var(--bad);color:#fff}
 .opt.dim{opacity:.55}
+.modes{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 6px}
+.modes .btn{padding:7px 11px;font-size:13.5px;border-radius:10px}
+.modes .btn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
 .kw{font-weight:800}
 .qtext .kw{font-weight:800;color:var(--brand)}
 .exp{margin-top:6px;border-top:1px dashed var(--line);padding-top:12px;font-size:14.5px;line-height:1.6}
@@ -62,6 +65,7 @@ header.top{display:flex;align-items:center;gap:10px;margin-bottom:4px}
     <div class="card">
       <div style="font-weight:700;margin-bottom:2px">Pediatric surgery — 14 topics · 220 questions</div>
       <div style="color:var(--muted);font-size:13.5px">The whole bank, in the contents-page order. English questions as written, Arabic on demand.</div>
+      <div class="modes" id="modehome"></div>
       <div class="row" style="margin-top:12px">
         <button class="btn primary" onclick="startAll()">Start all · ابدأ الكل</button>
         <button class="btn" onclick="toggleTheme()">Theme</button>
@@ -77,6 +81,7 @@ header.top{display:flex;align-items:center;gap:10px;margin-bottom:4px}
   <section id="quiz" class="hide">
     <div class="qhead"><span id="qmeta"></span><span id="qscore"></span></div>
     <div class="card">
+      <div class="modes" id="modequiz"></div>
       <p class="qtext" id="qtext"></p>
       <div id="opts"></div>
       <div class="row" style="gap:8px;flex-wrap:wrap">
@@ -137,7 +142,8 @@ function paint(){
   $('qmeta').textContent=(S.exam?'شامل · ':'')+`${it.t} · Q${it.n}`;
   $('pos').textContent=`${S.i+1} / ${S.order.length}`;
   const done=Object.keys(S.ans).filter(k=>S.ans[k]&&S.ans[k].picked!==null).length;const right=Object.keys(S.ans).filter(k=>S.ans[k]&&S.ans[k].picked!==null&&S.ans[k].picked===DATA.items[k].a).length;
-  $('qscore').textContent=`${right}/${done}`;
+  const reveal=(MODE==='review'||MODE==='study');
+  $('qscore').textContent=reveal?'':`${right}/${done}`;
   const qraw=esc(it.q);let qshown=qraw;
   if(boldOn&&it.k){const kk=esc(it.k),at=qraw.indexOf(kk);if(at>=0)qshown=qraw.slice(0,at)+'<b class="kw">'+kk+'</b>'+qraw.slice(at+kk.length);}
   $('qtext').innerHTML=qshown;
@@ -147,10 +153,12 @@ function paint(){
   const letters='ABCD';
   $('opts').innerHTML=cur.perm.map((oi,pos)=>{
     let cls='opt';
-    if(cur.picked!==null){ if(oi===it.a)cls+=' ok'; else if(oi===cur.picked)cls+=' bad'; else cls+=' dim';}
-    return `<button class="${cls}" onclick="pick(${oi})"><span class="k">${letters[pos]}</span><span>${esc(it.o[oi])}</span></button>`;
+    if(reveal){ cls+=(oi===it.a)?' ok':' dim'; }
+    else if(cur.picked!==null){ if(oi===it.a)cls+=' ok'; else if(oi===cur.picked)cls+=' bad'; else cls+=' dim';}
+    const act=reveal?'':` onclick="pick(${oi})"`;
+    return `<button class="${cls}"${act}><span class="k">${letters[pos]}</span><span>${esc(it.o[oi])}</span></button>`;
   }).join('');
-  const showExp=cur.picked!==null;
+  const showExp=reveal?(MODE==='study'):(cur.picked!==null);
   $('exp').classList.toggle('hide',!showExp);
   if(showExp){$('why').textContent=it.w;$('src').textContent=`Bank question ${it.n} · ${it.t}`;}
   $('ar').innerHTML=`<div class="aq">${it.qa}</div>`;
@@ -161,6 +169,7 @@ function paint(){
   $('next').textContent=(S.i===S.order.length-1)?'Finish':'Next ›';
 }
 function pick(oi){
+  if(MODE==='review'||MODE==='study')return;
   const qi=S.order[S.i];const it=DATA.items[qi];const cur=S.ans[qi];
   if(cur.picked!==null)return;
   cur.picked=oi;
@@ -169,13 +178,23 @@ function pick(oi){
   paint();
 }
 function toggleAr(){$('ar').classList.toggle('show');}
+let MODE=localStorage.getItem(KEY+'-mode')||'exam';
 let boldOn=localStorage.getItem(KEY+'-bold')!=='0';
+const MODES=[['exam','وضع الامتحان'],['basm','وضع البصمجة'],['review','وضع الريفيو'],['study','وضع المذاكرة']];
+function renderModes(){const html=MODES.map(([k,l])=>`<button class="btn mode${MODE===k?' on':''}" onclick="setMode('${k}')">${l}</button>`).join('');['modehome','modequiz'].forEach(id=>{const el=document.getElementById(id);if(el)el.innerHTML=html;});}
+function setMode(m){MODE=m;localStorage.setItem(KEY+'-mode',m);boldOn=(m==='basm'||m==='study');localStorage.setItem(KEY+'-bold',boldOn?'1':'0');renderModes();if(!document.getElementById('quiz').classList.contains('hide'))paint();}
 function toggleBold(){boldOn=!boldOn;localStorage.setItem(KEY+'-bold',boldOn?'1':'0');paint();}
 function go(d){
   if(d>0&&S.i===S.order.length-1){finish();return;}
   S.i=Math.max(0,Math.min(S.order.length-1,S.i+d));paint();
 }
 function finish(){
+  if(MODE==='review'||MODE==='study'){
+    $('quiz').classList.add('hide');$('done').classList.remove('hide');
+    $('final').textContent='تم';
+    $('finalsub').textContent=`${S.order.length} questions · ${MODE==='study'?'مذاكرة':'ريفيو'}`;
+    return;
+  }
   const isRight=qi=>S.ans[qi]&&S.ans[qi].picked!==null&&S.ans[qi].picked===DATA.items[qi].a;
   const right=S.order.filter(isRight).length;
   S.wrong=S.order.filter(qi=>!isRight(qi));
@@ -186,7 +205,7 @@ function finish(){
   const best=+(localStorage.getItem(KEY+'-best')||0);
   if(pct>best)localStorage.setItem(KEY+'-best',pct);
 }
-renderTopics();
+renderTopics();renderModes();
 </script>
 </body>
 </html>
