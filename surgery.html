@@ -107,6 +107,7 @@ html[data-theme="dark"] .qtext .kw{background:#6b5716;color:#ffeeb0}
 .wrongitem .wq{margin:4px 0 6px;font-size:13.5px}
 .wrongitem .wa{font-size:13px;color:var(--muted)}
 .wrongitem .wa div{margin-top:3px}
+.lec .rr{display:block;font-size:11.5px;margin-top:3px;color:var(--brand);font-weight:700}
 /* ---- chosen option in Exam mode: marked, never right/wrong ---- */
 .opt[data-state="sel"]{border-color:var(--brand);background:var(--chip);box-shadow:0 0 0 1px var(--brand) inset}
 .opt[data-state="sel"] .l{background:var(--brand);color:#fff}
@@ -197,11 +198,14 @@ function loadTheme(){const t=localStorage.getItem(KEY+'-theme');if(t)document.do
 function toggleTheme(){const cur=document.documentElement.dataset.theme==='dark'?'':'dark';document.documentElement.dataset.theme=cur;localStorage.setItem(KEY+'-theme',cur);const b=document.getElementById('themebtn');if(b)b.textContent=cur==='dark'?'☀':'☾';}
 loadTheme();
 
+let RES={};try{RES=JSON.parse(localStorage.getItem(KEY+'-res')||'{}');}catch(e){RES={};}
+function saveRes(){try{localStorage.setItem(KEY+'-res',JSON.stringify(RES));}catch(e){}}
+function resLine(k){const r=RES[k];if(!r)return '';return `<small class="rr">آخر مرة: ${r.r}/${r.t} · ${r.p}% · ${r.w} غلط</small>`;}
 function renderTopics(){
   $('topics').innerHTML=DATA.topics.map((t,i)=>`
     <button class="lec" onclick="startTopic(${i})">
       <span class="no">${i+1}</span>
-      <span class="t"><b>${esc(t.en)}</b><small>${t.ar}</small></span>
+      <span class="t"><b>${esc(t.en)}</b><small>${t.ar}</small>${resLine('t:'+t.en)}</span>
       <span class="c">${t.n}</span>
     </button>`).join('');
 }
@@ -209,25 +213,25 @@ function renderPairs(){
   $('pairs').innerHTML=(DATA.pairs||[]).map((p,i)=>`
     <button class="lec" onclick="startPair(${i})">
       <span class="no">${p.no}</span>
-      <span class="t"><b>${esc(p.en)}</b><small>${p.ar}</small></span>
+      <span class="t"><b>${esc(p.en)}</b><small>${p.ar}</small>${resLine('p:'+p.no)}</span>
       <span class="c">${p.ids.length}</span>
     </button>`).join('');
 }
-function startPair(k){S={order:DATA.pairs[k].ids.slice(),i:0,ans:{},wrong:[],label:'جوز '+DATA.pairs[k].no};show();}
+function startPair(k){S={order:DATA.pairs[k].ids.slice(),i:0,ans:{},wrong:[],label:'جوز '+DATA.pairs[k].no,statKey:'p:'+DATA.pairs[k].no};show();}
 function idxFor(topic){return DATA.items.map((x,i)=>[x,i]).filter(([x])=>x.t===topic).map(([,i])=>i);}
-function startTopic(k){S={order:idxFor(DATA.topics[k].en),i:0,ans:{},wrong:[],label:DATA.topics[k].en};show();}
-function startAll(){S={order:DATA.items.map((x,i)=>i),i:0,ans:{},wrong:[],label:'كل البنك'};show();}
-function startExam(){S={order:DATA.exam.slice(),i:0,ans:{},wrong:[],exam:true,label:'شامل 60'};show();}
+function startTopic(k){S={order:idxFor(DATA.topics[k].en),i:0,ans:{},wrong:[],label:DATA.topics[k].en,statKey:'t:'+DATA.topics[k].en};show();}
+function startAll(){S={order:DATA.items.map((x,i)=>i),i:0,ans:{},wrong:[],label:'كل البنك',statKey:'all'};show();}
+function startExam(){S={order:DATA.exam.slice(),i:0,ans:{},wrong:[],exam:true,label:'شامل 60',statKey:'exam'};show();}
 function startFlagged(){if(!WRONG.length){alert('مفيش أسئلة غلطت فيها لسه');return;}S={order:WRONG.slice(),i:0,ans:{},wrong:[],label:'الغلط'};show();}
 function redoWrong(){if(!S.wrong.length){alert('No wrong answers 🎉');return;}S={order:S.wrong.slice(),i:0,ans:{},wrong:[]};show();}
-function home(){stopTimer();$('home').classList.remove('hide');$('quiz').classList.add('hide');$('done').classList.add('hide');renderResume();renderModes();}
+function home(){stopTimer();$('home').classList.remove('hide');$('quiz').classList.add('hide');$('done').classList.add('hide');renderTopics();renderPairs();renderResume();renderModes();}
 function show(){$('home').classList.add('hide');$('done').classList.add('hide');$('quiz').classList.remove('hide');if(MODE==='exam')startTimer();else stopTimer();paint();}
 function shuffle(a,seed){let s=seed;const r=()=>{s=(s*9301+49297)%233280;return s/233280;};for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 function paint(){
   const qi=S.order[S.i];const it=DATA.items[qi];
   const st=S.ans[qi];
   const reading=(MODE==='reveal'||MODE==='flagged');
-  const bold=(MODE!=='exam');
+  const bold=(MODE==='reveal'||MODE==='flagged');
   $('qmeta').innerHTML=(S.exam?'<span dir="rtl">شامل</span> · ':'')+`<span dir="ltr">${S.i+1} / ${S.order.length}</span> · ${esc(it.t)}`;
   $('pos').textContent=`${S.i+1} / ${S.order.length}`;
   const done=Object.keys(S.ans).filter(k=>S.ans[k]&&S.ans[k].picked!==null).length;
@@ -295,7 +299,7 @@ let timerId=null,t0=0;
 function startTimer(){stopTimer();t0=Date.now();const el=document.getElementById('timer');if(!el)return;el.classList.remove('hidden');el.textContent='0:00';timerId=setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);el.textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');},1000);}
 function stopTimer(){if(timerId){clearInterval(timerId);timerId=null;}const el=document.getElementById('timer');if(el)el.classList.add('hidden');}
 const MODES=[['study','Study'],['exam','Exam'],['reveal','Reveal'],['flagged','Review flagged']];
-function saveSession(){try{if(!S||!S.order||!S.order.length){return;}const ans={};Object.keys(S.ans).forEach(k=>{const a=S.ans[k];if(a&&a.picked!==null){ans[k]={picked:a.picked};}});localStorage.setItem(KEY+'-sess',JSON.stringify({order:S.order,i:S.i,ans:ans,exam:!!S.exam,label:S.label||''}));}catch(e){}}
+function saveSession(){try{if(!S||!S.order||!S.order.length){return;}const ans={};Object.keys(S.ans).forEach(k=>{const a=S.ans[k];if(a&&a.picked!==null){ans[k]={picked:a.picked};}});localStorage.setItem(KEY+'-sess',JSON.stringify({order:S.order,i:S.i,ans:ans,exam:!!S.exam,label:S.label||'',statKey:S.statKey||''}));}catch(e){}}
 function loadSession(){try{return JSON.parse(localStorage.getItem(KEY+'-sess')||'null');}catch(e){return null;}}
 function clearSession(){localStorage.removeItem(KEY+'-sess');}
 function sessionStats(sv){const ans=sv.ans||{};const done=Object.keys(ans).length;let right=0;Object.keys(ans).forEach(k=>{if(ans[k].picked===DATA.items[k].a)right++;});return {done:done,right:right,pct:done?Math.round(right/done*100):0};}
@@ -311,7 +315,7 @@ function renderResume(){
       <button class="btn ghost" onclick="clearSession();renderResume();">ابدأ من جديد</button>
     </div></div>`;
 }
-function resumeSession(){const sv=loadSession();if(!sv)return;const ans={};sv.order.forEach((qi,idx)=>{const a=(sv.ans||{})[qi];ans[qi]={picked:(a&&typeof a.picked==='number')?a.picked:null,perm:[0,1,2,3],checked:false};});S={order:sv.order,i:Math.min(sv.i||0,sv.order.length-1),ans:ans,wrong:[],exam:!!sv.exam,label:sv.label||''};show();}
+function resumeSession(){const sv=loadSession();if(!sv)return;const ans={};sv.order.forEach((qi,idx)=>{const a=(sv.ans||{})[qi];ans[qi]={picked:(a&&typeof a.picked==='number')?a.picked:null,perm:[0,1,2,3],checked:false};});S={order:sv.order,i:Math.min(sv.i||0,sv.order.length-1),ans:ans,wrong:[],exam:!!sv.exam,label:sv.label||'',statKey:sv.statKey||''};show();}
 const MODEDESC={study:'Answer, then the reason straight away',exam:'Timer running, nothing revealed until you finish',reveal:'The answer and the explanation from the start',flagged:'Only the questions you got wrong'};
 function renderModes(){const n=(typeof WRONG!=='undefined'?WRONG.length:0);const html=MODES.map(([k,l])=>{const d=(k==='flagged')?(n?`Only the questions you got wrong (${n})`:'Only the questions you got wrong'):MODEDESC[k];return `<button class="mode${MODE===k?' on':''}" onclick="setMode('${k}')"><b>${l}</b><small>${d}</small></button>`;}).join('');const el=document.getElementById('modehome');if(el)el.innerHTML=html;}
 function setMode(m){MODE=m;localStorage.setItem(KEY+'-mode',m);renderModes();
@@ -358,6 +362,8 @@ function finish(){
     $('motLine').classList.toggle('hide',!S.exam);
     const best=+(localStorage.getItem(KEY+'-best')||0);
     if(pct>best)localStorage.setItem(KEY+'-best',pct);
+    const sk=S.statKey||'';
+    if(sk){RES[sk]={r:right,t:S.order.length,p:pct,w:S.wrong.length,ts:Date.now()};saveRes();renderTopics();renderPairs();}
     if(wl){
       wl.innerHTML=S.wrong.length?('<div class="wlhead" dir="rtl" style="text-align:right">الأسئلة اللي غلطت فيها — كلها محفوظة في المراجعة</div>'+S.wrong.map(qi=>{
         const it=DATA.items[qi];const a=S.ans[qi]||{};
