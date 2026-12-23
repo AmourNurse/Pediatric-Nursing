@@ -253,6 +253,7 @@ function pick(oi){
   saveWrong();
   paint();
 }
+let arOn=localStorage.getItem(KEY+'-ar')==='1';
 function toggleAr(){arOn=!arOn;localStorage.setItem(KEY+'-ar',arOn?'1':'0');paint();}
 let MODE=localStorage.getItem(KEY+'-mode')||'study';
 if(['study','exam','reveal','flagged'].indexOf(MODE)<0) MODE=(MODE==='review'?'reveal':'study');
