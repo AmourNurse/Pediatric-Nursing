@@ -100,6 +100,28 @@ html[data-theme="dark"] .qtext .kw{background:#6b5716;color:#ffeeb0}
 #modequiz .mode b{font-size:12.5px;line-height:1.25}
 #modequiz .mode small{display:none}
 .timer{font-variant-numeric:tabular-nums;font-weight:700;color:var(--brand);font-size:14px;background:var(--chip);padding:4px 10px;border-radius:999px}
+/* ---- wrong list ---- */
+.list{display:flex;flex-direction:column;gap:8px}
+.wlhead{font-size:13px;color:var(--muted);margin-bottom:2px}
+.wrongitem{border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px;background:var(--bg)}
+.wrongitem .wq{margin:4px 0 6px;font-size:13.5px}
+.wrongitem .wa{font-size:13px;color:var(--muted)}
+.wrongitem .wa div{margin-top:3px}
+/* ---- chosen option in Exam mode: marked, never right/wrong ---- */
+.opt[data-state="sel"]{border-color:var(--brand);background:var(--chip);box-shadow:0 0 0 1px var(--brand) inset}
+.opt[data-state="sel"] .l{background:var(--brand);color:#fff}
+.opt .picky{margin-inline-start:auto;align-self:center;font-size:11.5px;font-weight:700;color:#fff;background:var(--brand);border-radius:999px;padding:2px 9px;white-space:nowrap}
+.mot{font-size:13.5px;color:var(--muted);margin:10px 0 0;direction:rtl}
+/* ---- dua + ayah cards, banks.html style ---- */
+.duacard{position:relative;margin:14px auto 0;max-width:620px;padding:16px 16px 14px;border:1px solid var(--line);border-radius:16px;background:var(--card);text-align:center;box-shadow:var(--shadow)}
+.duacard .dua{position:relative;direction:rtl;font-family:"Noto Naskh Arabic","Traditional Arabic","Segoe UI Arabic",Georgia,serif;font-size:19px;line-height:2.15;font-weight:600;color:var(--brand);padding:0 4px}
+.duacard.home{margin:14px 0 0;padding:11px 13px}
+.duacard.home .dua{font-size:16px;line-height:1.95}
+.duacard .dua.short{margin-top:10px;padding-top:9px;border-top:1px solid var(--line);font-size:16px;line-height:1.9;color:var(--muted)}
+.ayahcard{position:relative;margin:14px auto 0;max-width:620px;padding:22px 20px 15px;border:1px solid var(--line);border-radius:16px;background:var(--card);text-align:center;box-shadow:var(--shadow)}
+.ayahcard::before{content:"";position:absolute;inset:5px;border:1px solid #b45309;border-radius:11px;opacity:.4;pointer-events:none}
+.ayahcard .verse{position:relative;direction:rtl;font-family:"Noto Naskh Arabic","Traditional Arabic","Segoe UI Arabic",Georgia,serif;font-size:21px;line-height:2.1;font-weight:600;color:var(--brand);padding:0 6px}
+.ayahcard .cite{position:relative;display:inline-block;margin-top:10px;padding-top:8px;border-top:1px solid var(--line);direction:rtl;font-size:12.5px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -121,7 +143,7 @@ html[data-theme="dark"] .qtext .kw{background:#6b5716;color:#ffeeb0}
     <h2 style="font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:22px 0 10px">Paired sets · مجموعات مزدوجة</h2>
     <div id="pairs"></div>
     <div id="topics"></div>
-    <p class="dua">اللهم لا سهل إلا ما جعلته سهلاً</p>
+    <div class="duacard home" dir="rtl"><div class="dua">اللهم إني توكلت عليك، وفوضت أمري إليك، لا ملجأ ولا منجى منك إلا إليك، اللهم افتح عليّ فتوح العارفين، وعلّمني ما ينفعني، وانفعني بما علمتني، وذكّرني ما نسيت، ويسّر لي الإجابة، وارزقني التوفيق والسداد.</div></div>
   </section>
 
   <section id="quiz" class="hide">
@@ -152,13 +174,16 @@ html[data-theme="dark"] .qtext .kw{background:#6b5716;color:#ffeeb0}
     <div class="card res">
       <div class="big" id="final"></div>
       <div class="lbl" id="finalsub"></div>
-      <div id="wronglist" class="list" style="text-align:left;margin-top:14px"></div>
+      <p class="mot hide" id="motLine" dir="rtl">كل غلطة هنا بتوفر عليك غلطة في الامتحان — راجعها وارجع تاني.</p>
       <div class="row" style="justify-content:center;margin-top:14px">
-        <button class="btn" onclick="redoWrong()">أعد الغلط · Redo wrong</button>
+        <button class="btn" id="btnRedo" onclick="redoWrong()">أعد الغلط · Redo wrong</button>
         <button class="btn ghost" onclick="startAll()">Restart</button>
         <button class="btn ghost" onclick="home()">Home</button>
       </div>
     </div>
+    <div class="duacard" id="duaCard" dir="rtl"><div class="dua" id="duaText">اللهم إني أسألك فهم النبيين، وحفظ المرسلين والملائكة المقربين، اللهم اجعل هذه سنة عامرة بذكرك، وقلوبنا بخشيتك، وأسرارنا بطاعتك، إنك على كل شيء قدير</div><div class="dua short hidden" id="shortDua"></div></div>
+    <div class="ayahcard" id="ayahCard" dir="rtl"><div class="verse" id="ayahText"></div><div class="cite" id="ayahCite"></div></div>
+    <div class="card hide" id="wlwrap" style="margin-top:12px"><div id="wronglist" class="list" style="text-align:left"></div></div>
     <p class="dua">ربنا يوفقك يا عمرو 🤍</p>
   </section>
 </div>
@@ -195,7 +220,7 @@ function startAll(){S={order:DATA.items.map((x,i)=>i),i:0,ans:{},wrong:[],label:
 function startExam(){S={order:DATA.exam.slice(),i:0,ans:{},wrong:[],exam:true,label:'شامل 60'};show();}
 function startFlagged(){if(!WRONG.length){alert('مفيش أسئلة غلطت فيها لسه');return;}S={order:WRONG.slice(),i:0,ans:{},wrong:[],label:'الغلط'};show();}
 function redoWrong(){if(!S.wrong.length){alert('No wrong answers 🎉');return;}S={order:S.wrong.slice(),i:0,ans:{},wrong:[]};show();}
-function home(){stopTimer();$('home').classList.remove('hide');$('quiz').classList.add('hide');$('done').classList.add('hide');renderResume();}
+function home(){stopTimer();$('home').classList.remove('hide');$('quiz').classList.add('hide');$('done').classList.add('hide');renderResume();renderModes();}
 function show(){$('home').classList.add('hide');$('done').classList.add('hide');$('quiz').classList.remove('hide');if(MODE==='exam')startTimer();else stopTimer();paint();}
 function shuffle(a,seed){let s=seed;const r=()=>{s=(s*9301+49297)%233280;return s/233280;};for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 function paint(){
@@ -207,7 +232,7 @@ function paint(){
   $('pos').textContent=`${S.i+1} / ${S.order.length}`;
   const done=Object.keys(S.ans).filter(k=>S.ans[k]&&S.ans[k].picked!==null).length;
   const right=Object.keys(S.ans).filter(k=>S.ans[k]&&S.ans[k].picked!==null&&S.ans[k].picked===DATA.items[k].a).length;
-  $('qscore').textContent=reading?'':(done?`${right}/${done} · ${Math.round(right/done*100)}%`:`0/0`);
+  $('qscore').textContent=reading?'':(MODE==='exam'?`${done}/${S.order.length} · محلول`:(done?`${right}/${done} · ${Math.round(right/done*100)}%`:`0/0`));
   $('qhead').innerHTML=`<span class="n">${it.n}</span><span class="chip">${esc(it.t)}</span>`+(S.exam?'<span class="chip" dir="rtl">شامل</span>':'');
   const qraw=esc(it.q);let qshown=qraw;
   if(bold&&it.k){const kk=esc(it.k),at=qraw.indexOf(kk);if(at>=0)qshown=qraw.slice(0,at)+'<b class="kw">'+kk+'</b>'+qraw.slice(at+kk.length);}
@@ -220,11 +245,13 @@ function paint(){
   const letters='ABCD';
   $('opts').innerHTML=cur.perm.map((oi,pos)=>{
     let state='';
-    if(reading){ state=(oi===it.a)?'ok':'dim'; }
+    if(reading){ state=(oi===it.a)?'ok':((cur.picked!==null&&oi===cur.picked)?'bad':'dim'); }
     else if(MODE==='study'&&cur.picked!==null){ state=(oi===it.a)?'ok':(oi===cur.picked?'bad':'dim'); }
+    else if(MODE==='exam'&&cur.picked!==null&&oi===cur.picked){ state='sel'; }
     const act=reading?'':` onclick="pick(${oi})"`;
     const ds=state?` data-state="${state}"`:'';
-    return `<button class="opt"${ds}${act}><span class="l">${letters[pos]}</span><span>${esc(it.o[oi])}</span></button>`;
+    const mk=(state==='sel')?'<span class="picky">اختيارك</span>':'';
+    return `<button class="opt"${ds}${act}><span class="l">${letters[pos]}</span><span>${esc(it.o[oi])}</span>${mk}</button>`;
   }).join('');
   const fbel=document.getElementById('fb');
   if(MODE==='study'&&cur.picked!==null){
@@ -248,14 +275,15 @@ function paint(){
 }
 function pick(oi){
   if(MODE!=='study'&&MODE!=='exam')return;
-  const qi=S.order[S.i];const it=DATA.items[qi];const cur=S.ans[qi];
-  if(cur.picked!==null)return;
+  const qi=S.order[S.i];const it=DATA.items[qi];
+  const cur=S.ans[qi]||(S.ans[qi]={picked:null,perm:[0,1,2,3],checked:false});
+  if(cur.picked!==null&&MODE!=='exam')return;
   cur.picked=oi;
   const ok=(oi===it.a);
-  if(ok){ if(!S.wrong.includes(qi))S.wrong=S.wrong.filter(x=>x!==qi); WRONG=WRONG.filter(x=>x!==qi); }
+  if(ok){ S.wrong=S.wrong.filter(x=>x!==qi); WRONG=WRONG.filter(x=>x!==qi); }
   else { if(!S.wrong.includes(qi)) S.wrong.push(qi); if(!WRONG.includes(qi)) WRONG.push(qi); }
   saveWrong();
-  paint();saveSession();
+  paint();saveSession();renderModes();
 }
 let arOn=localStorage.getItem(KEY+'-ar')==='1';
 function toggleAr(){arOn=!arOn;localStorage.setItem(KEY+'-ar',arOn?'1':'0');paint();}
@@ -285,7 +313,7 @@ function renderResume(){
 }
 function resumeSession(){const sv=loadSession();if(!sv)return;const ans={};sv.order.forEach((qi,idx)=>{const a=(sv.ans||{})[qi];ans[qi]={picked:(a&&typeof a.picked==='number')?a.picked:null,perm:[0,1,2,3],checked:false};});S={order:sv.order,i:Math.min(sv.i||0,sv.order.length-1),ans:ans,wrong:[],exam:!!sv.exam,label:sv.label||''};show();}
 const MODEDESC={study:'Answer, then the reason straight away',exam:'Timer running, nothing revealed until you finish',reveal:'The answer and the explanation from the start',flagged:'Only the questions you got wrong'};
-function renderModes(){const html=MODES.map(([k,l])=>`<button class="mode${MODE===k?' on':''}" onclick="setMode('${k}')"><b>${l}</b><small>${MODEDESC[k]}</small></button>`).join('');const el=document.getElementById('modehome');if(el)el.innerHTML=html;}
+function renderModes(){const n=(typeof WRONG!=='undefined'?WRONG.length:0);const html=MODES.map(([k,l])=>{const d=(k==='flagged')?(n?`Only the questions you got wrong (${n})`:'Only the questions you got wrong'):MODEDESC[k];return `<button class="mode${MODE===k?' on':''}" onclick="setMode('${k}')"><b>${l}</b><small>${d}</small></button>`;}).join('');const el=document.getElementById('modehome');if(el)el.innerHTML=html;}
 function setMode(m){MODE=m;localStorage.setItem(KEY+'-mode',m);renderModes();
   const inQuiz=!document.getElementById('quiz').classList.contains('hide');
   if(m==='flagged'&&!inQuiz){startFlagged();return;}
@@ -295,27 +323,57 @@ function go(d){
   if(d>0&&S.i===S.order.length-1){finish();return;}
   S.i=Math.max(0,Math.min(S.order.length-1,S.i+d));paint();saveSession();
 }
+const SHORT_DUAS=['رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي','رَبِّ زِدْنِي عِلْمًا','اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا، وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلًا'];
+const AYAT=[{"t":"﴿وَقُل رَّبِّ زِدْنِي عِلْمًا﴾","c":"سورة طه · الآية ١١٤"},{"t":"﴿يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ﴾","c":"سورة المجادلة · الآية ١١"},{"t":"﴿فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۞ إِنَّ مَعَ الْعُسْرِ يُسْرًا﴾","c":"سورة الشرح · الآيتان ٥-٦"},{"t":"﴿وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا ۞ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ﴾","c":"سورة الطلاق · الآيتان ٢-٣"}];
+function renderDoneExtras(){
+  let di=+(localStorage.getItem(KEY+'-duai')||0);if(isNaN(di))di=0;
+  const sd=document.getElementById('shortDua');
+  if(sd){sd.textContent=SHORT_DUAS[di%SHORT_DUAS.length];sd.classList.remove('hidden');}
+  const ac=document.getElementById('ayahCard');
+  if(ac){const ay=AYAT[di%AYAT.length];document.getElementById('ayahText').textContent=ay.t;document.getElementById('ayahCite').textContent=ay.c;ac.classList.remove('hidden');}
+  try{localStorage.setItem(KEY+'-duai',String(di+1));}catch(e){}
+}
 function finish(){
   stopTimer();
   const reading=(MODE==='reveal'||MODE==='flagged');
+  $('quiz').classList.add('hide');$('done').classList.remove('hide');
+  const wl=document.getElementById('wronglist');
+  const ww=document.getElementById('wlwrap');
   if(reading){
-    $('quiz').classList.add('hide');$('done').classList.remove('hide');
     $('final').textContent='تم';
     $('finalsub').textContent=`${S.order.length} questions · ${MODE==='flagged'?'Review flagged':'Reveal'}`;
-    return;
+    $('motLine').classList.add('hide');
+    if(wl)wl.innerHTML='';
+    if(ww)ww.classList.add('hide');
+    document.getElementById('btnRedo').textContent='أعد الغلط · Redo wrong';
+  } else {
+    const isRight=qi=>S.ans[qi]&&S.ans[qi].picked!==null&&S.ans[qi].picked===DATA.items[qi].a;
+    const right=S.order.filter(isRight).length;
+    S.wrong=S.order.filter(qi=>!isRight(qi));
+    S.wrong.forEach(qi=>{if(!WRONG.includes(qi))WRONG.push(qi);});
+    saveWrong();
+    const pct=Math.round(right/S.order.length*100);
+    $('final').textContent=pct+'%';
+    $('finalsub').textContent=`${right} / ${S.order.length} صح · ${S.wrong.length} غلط`;
+    $('motLine').classList.toggle('hide',!S.exam);
+    const best=+(localStorage.getItem(KEY+'-best')||0);
+    if(pct>best)localStorage.setItem(KEY+'-best',pct);
+    if(wl){
+      wl.innerHTML=S.wrong.length?('<div class="wlhead" dir="rtl" style="text-align:right">الأسئلة اللي غلطت فيها — كلها محفوظة في المراجعة</div>'+S.wrong.map(qi=>{
+        const it=DATA.items[qi];const a=S.ans[qi]||{};
+        const you=(a.picked!==null&&a.picked!==undefined)?esc(it.o[a.picked]):'متحلّش';
+        return `<div class="wrongitem"><b>Q${it.n}</b> · ${esc(it.t)}<div class="wq">${esc(it.q)}</div>`+
+          `<div class="wa"><div><b>الصح:</b> <span dir="ltr">${esc(it.o[it.a])}</span></div>`+
+          `<div><b>اخترت:</b> <span dir="ltr" style="color:var(--bad)">${you}</span></div></div></div>`;
+      }).join('')):'<div class="wrongitem" style="text-align:center">مفيش غلط 🎉</div>';
+    }
+    if(ww)ww.classList.remove('hide');
+    document.getElementById('btnRedo').textContent=`أعد الغلط (${S.wrong.length}) · Redo wrong`;
   }
-  const isRight=qi=>S.ans[qi]&&S.ans[qi].picked!==null&&S.ans[qi].picked===DATA.items[qi].a;
-  const right=S.order.filter(isRight).length;
-  S.wrong=S.order.filter(qi=>!isRight(qi));
-  const pct=Math.round(right/S.order.length*100);
-  $('quiz').classList.add('hide');$('done').classList.remove('hide');
-  $('final').textContent=pct+'%';
-  $('finalsub').textContent=`${right} / ${S.order.length} correct · ${S.wrong.length} to redo`;
-  const best=+(localStorage.getItem(KEY+'-best')||0);
-  if(pct>best)localStorage.setItem(KEY+'-best',pct);
-  const wl=document.getElementById('wronglist');
-  if(wl){wl.innerHTML=S.wrong.length?('<div style="font-size:13px;color:var(--muted);margin-bottom:6px">الأسئلة اللي غلطت فيها</div>'+S.wrong.map(qi=>`<div class="wrongitem"><b>Q${DATA.items[qi].n}</b> · ${esc(DATA.items[qi].t)}</div>`).join('')):'';}
+  renderDoneExtras();
+  renderModes();
   clearSession();
+  window.scrollTo(0,0);
 }
 renderTopics();renderPairs();renderModes();renderResume();
 </script>
